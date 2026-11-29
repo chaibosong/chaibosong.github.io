@@ -1,9 +1,7 @@
-main:
-  - title: 个人简介
-    url: "#about-me"
-  - title: 教育经历
-    url: "#education"
-  - title: 论文与项目
-    url: "#publications"
-  - title: 近期动态
-    url: "#news"
+languages:
+  - lang: zh-CN
+    label: 中文
+    href: index.html
+  - lang: en
+    label: English
+    href: en.html

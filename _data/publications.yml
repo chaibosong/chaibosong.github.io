@@ -1,0 +1,16 @@
+# 两种语言共用此列表。把 main: [] 改为 main: 后，按下面的缩进添加论文。
+# title 填论文原题。title_zh 和 title_en 为可选译名，缺省时展示原题。
+main: []
+#   - title: "Original paper title"
+#     title_zh: "论文的中文译名"
+#     authors: "作者列表"
+#     conference: "期刊或会议名称，年份"
+#     conference_short: "会议简称"
+#     image: "assets/img/paper.jpg"
+#     pdf: "assets/files/paper.pdf"
+#     code: "https://github.com/OWNER/REPOSITORY"
+#     page: "https://example.org/project/"
+#     doi: "https://doi.org/替换为真实DOI"
+#     bibtex: "assets/files/paper.bib"
+#     notes_zh: "中文备注"
+#     notes_en: "English note"

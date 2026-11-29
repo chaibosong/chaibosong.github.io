@@ -1,0 +1,44 @@
+{% assign ui = site.data.ui[page.lang] %}
+{% assign short_lang = page.lang | split: '-' | first %}
+{% assign title_key = 'title_' | append: short_lang %}
+{% assign venue_key = 'conference_' | append: short_lang %}
+{% assign notes_key = 'notes_' | append: short_lang %}
+{% assign papers = site.data.publications.main %}
+{% if papers.size > 0 %}
+<h2 id="publications" class="publications-heading">{{ ui.publications }}</h2>
+<div class="publications">
+  <ol class="bibliography">
+    {% for paper in papers %}
+    {% assign paper_title = paper[title_key] | default: paper.title %}
+    {% assign venue = paper[venue_key] | default: paper.conference %}
+    {% assign notes = paper[notes_key] | default: paper.notes %}
+    <li>
+      <div class="pub-row">
+        {% if paper.image or paper.conference_short %}
+        <div class="col-sm-3 abbr{% unless paper.image %} no-teaser{% endunless %}">
+          {% if paper.image %}<img class="teaser" src="{{ paper.image | escape }}" alt="" loading="lazy">{% endif %}
+          {% if paper.conference_short %}<abbr class="badge{% unless paper.image %} badge-static{% endunless %}" title="{{ venue | strip_html | escape }}">{{ paper.conference_short | escape }}</abbr>{% endif %}
+        </div>
+        {% endif %}
+        <div class="col-sm-9">
+          <div class="title">{% if paper.pdf %}<a href="{{ paper.pdf | escape }}">{{ paper_title | escape }}</a>{% else %}{{ paper_title | escape }}{% endif %}</div>
+          {% if paper.authors %}<div class="author">{{ paper.authors }}</div>{% endif %}
+          {% if venue %}<div class="periodical"><em>{{ venue }}</em></div>{% endif %}
+          <div class="links">
+            {% if paper.pdf %}<a class="btn" href="{{ paper.pdf | escape }}">PDF</a>{% endif %}
+            {% if paper.code %}<a class="btn" href="{{ paper.code | escape }}">{{ ui.code }}</a>{% endif %}
+            {% if paper.page %}<a class="btn" href="{{ paper.page | escape }}">{{ ui.project_page }}</a>{% endif %}
+            {% if paper.doi %}<a class="btn" href="{{ paper.doi | escape }}">DOI</a>{% endif %}
+            {% if paper.bibtex %}<a class="btn" href="{{ paper.bibtex | escape }}">BibTeX</a>{% endif %}
+            {% if notes %}<em class="notes">{{ notes | escape }}</em>{% endif %}
+          </div>
+        </div>
+      </div>
+    </li>
+    {% endfor %}
+  </ol>
+</div>
+{% else %}
+<h2 id="publications">{{ ui.publications }}</h2>
+<p>{{ ui.empty_publications }}</p>
+{% endif %}

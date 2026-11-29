@@ -1,61 +1,65 @@
+{%- assign author = site.author -%}
+{%- assign ui = site.data.ui[page.lang] -%}
+{%- assign site_title = site.title -%}
+{%- assign description = site.description -%}
+{%- assign position = author.position -%}
+{%- assign affiliation = author.affiliation -%}
+{%- assign cv = author.cv -%}
+{%- if page.lang == 'en' -%}
+  {%- assign site_title = site.title_en | default: site.title -%}
+  {%- assign description = site.description_en | default: site.description -%}
+  {%- assign position = author.position_en | default: author.position -%}
+  {%- assign affiliation = author.affiliation_en | default: author.affiliation -%}
+  {%- assign cv = author.cv_en | default: author.cv -%}
+{%- endif -%}
 <!doctype html>
-<html lang="{{ site.lang | default: 'zh-CN' | escape }}">
+<html lang="{{ page.lang | escape }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="{{ site.description | escape }}">
-  <title>{{ site.author.name | escape }} · {{ site.title | escape }}</title>
+  <meta name="description" content="{{ description | escape }}">
+  <title>{{ author.name | escape }} · {{ site_title | escape }}</title>
+  {% for language in site.data.navigation.languages %}
+  <link rel="alternate" hreflang="{{ language.lang }}" href="{{ language.href }}">
+  {% endfor %}
+  <link rel="alternate" hreflang="x-default" href="index.html">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="icon" type="image/png" media="(prefers-color-scheme: dark)" href="assets/img/favicon-dark.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/publications.css">
   <link rel="stylesheet" href="assets/homepage.css">
 </head>
-<body id="top">
-  <a class="skip" href="#content">跳到正文</a>
-  <header class="masthead">
-    <div class="masthead-inner">
-      <a class="site-title" href="#top">{{ site.title | escape }}</a>
-      <nav aria-label="主页导航">
-        {% for item in site.data.navigation.main %}
-        <a href="{{ item.url | escape }}">{{ item.title | escape }}</a>
+<body>
+  <a class="skip-link" href="#content">{{ ui.skip }}</a>
+  <div class="wrapper">
+    <header>
+      {% if author.avatar %}
+      <span class="image avatar"><img src="{{ author.avatar | escape }}" alt="" width="128" height="128"></span>
+      {% endif %}
+      <h1>{{ author.name | escape }}</h1>
+      <p class="profile-caption">{{ site_title | escape }}</p>
+      {% if position %}<p class="profile-detail">{{ position | escape }}</p>{% endif %}
+      {% if affiliation %}
+      <p class="profile-detail">{% if author.affiliation_link %}<a href="{{ author.affiliation_link | escape }}">{{ affiliation | escape }}</a>{% else %}{{ affiliation | escape }}{% endif %}</p>
+      {% endif %}
+      {% if author.email %}<p class="profile-detail"><a href="mailto:{{ author.email | escape }}">{{ author.email | escape }}</a></p>{% endif %}
+      {% if author.github or author.scholar or cv %}
+      <nav class="profile-links" aria-label="{{ ui.profile_links }}">
+        {% if author.github %}<a href="https://github.com/{{ author.github | escape }}">GitHub</a>{% endif %}
+        {% if author.scholar %}<a href="{{ author.scholar | escape }}">Google Scholar</a>{% endif %}
+        {% if cv %}<a href="{{ cv | escape }}">{{ ui.cv }}</a>{% endif %}
+      </nav>
+      {% endif %}
+      <nav class="language-switch" aria-label="{{ ui.language }}">
+        {% for language in site.data.navigation.languages %}
+        <a href="{{ language.href }}" lang="{{ language.lang }}" hreflang="{{ language.lang }}"{% if page.lang == language.lang %} aria-current="page"{% endif %}>{{ language.label }}</a>
         {% endfor %}
       </nav>
-    </div>
-  </header>
-
-  {% assign author = site.author %}
-  <div class="columns">
-    <aside class="profile" aria-label="作者资料">
-      <div class="portrait">
-        {% if author.avatar and author.avatar != empty %}
-        <img src="{{ author.avatar | escape }}" alt="{{ author.name | escape }}的照片" width="120" height="120">
-        {% else %}
-        <span aria-hidden="true">{{ author.name | slice: 0 | escape }}</span>
-        {% endif %}
-      </div>
-      <div class="identity">
-        <h1>{{ author.name | escape }}</h1>
-        {% if author.affiliation and author.affiliation != empty %}
-        <p class="affiliation">{{ author.affiliation | escape }}</p>
-        {% endif %}
-        <p class="description">{{ site.description | escape }}</p>
-        <div class="profile-links">
-          {% if author.email and author.email != empty %}
-          <a href="mailto:{{ author.email | escape }}">电子邮箱</a>
-          {% endif %}
-          {% if author.github and author.github != empty %}
-          <a href="https://github.com/{{ author.github | escape }}">GitHub</a>
-          {% endif %}
-          {% if author.scholar and author.scholar != empty %}
-          <a href="{{ author.scholar | escape }}">Google Scholar</a>
-          {% endif %}
-          {% if author.cv and author.cv != empty %}
-          <a href="{{ author.cv | escape }}">个人简历（PDF）</a>
-          {% endif %}
-        </div>
-      </div>
-    </aside>
-
-    <main id="content" class="content" tabindex="-1">
+    </header>
+    <section id="content" role="main" tabindex="-1">
       {{ content }}
-    </main>
+      <p class="theme-credit">{{ ui.theme }} · <a href="https://github.com/yaoyao-liu/minimal-light" lang="en">Minimal Light</a></p>
+    </section>
   </div>
 </body>
 </html>
