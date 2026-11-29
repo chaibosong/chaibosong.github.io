@@ -28,6 +28,9 @@ lang: en
 
 {% include education.html %}
 
+## Challenge Award
+{: #challenge-award }
+
 {% include publications.html %}
 
 ## Projects

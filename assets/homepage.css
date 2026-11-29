@@ -48,6 +48,7 @@ body {
   font-size: 1.03rem;
   line-height: 1.2;
   font-weight: 550;
+  white-space: nowrap;
 }
 .section-index-link::after {
   content: "";
@@ -197,12 +198,18 @@ a:focus-visible, section:focus-visible, .news-panel:focus-visible { outline: 2px
   .section-index { margin: -1rem -1rem 1.4rem; }
   .profile-photo { width: min(100%, 8rem); }
 }
-@media (max-width: 630px) {
+@media (max-width: 700px) {
   :root { --section-index-height: 2.8rem; }
   .section-index-home { display: none; }
   .section-index-inner { width: calc(100% - 1.5rem); min-height: 2.75rem; justify-content: center; }
-  .section-index-links { width: 100%; max-width: 25rem; justify-content: space-between; gap: 0 .25rem; }
+  .section-index-links { width: 100%; max-width: 32rem; justify-content: space-between; gap: 0 .25rem; }
   .section-index-link { font-size: clamp(.88rem, 3.85vw, 1rem); }
+}
+@media (max-width: 510px) {
+  :root { --section-index-height: 5rem; }
+  .section-index-links { display: grid; grid-template-columns: repeat(3, minmax(max-content, 1fr)); }
+  .section-index-link { min-height: 2.5rem; justify-content: center; }
+  .section-index-link::after { inset-inline: 14%; }
 }
 @media (prefers-reduced-motion: no-preference) {
   .section-index-link::after { transition: transform .14s ease; }

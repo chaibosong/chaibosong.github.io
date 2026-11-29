@@ -4,6 +4,7 @@ sections:
   - {id: about-me, label: Biography}
   - {id: news, label: News}
   - {id: education, label: Education}
+  - {id: challenge-award, label: Challenge Award}
   - {id: publications, label: Publications}
   - {id: projects, label: Projects}
 profile_links: Profile links

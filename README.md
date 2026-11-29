@@ -6,7 +6,7 @@
 
 | 内容 | 文件 |
 | --- | --- |
-| 英文简介、章节顺序和项目 | `_pages/en.md` |
+| 英文简介、Challenge Award 获奖记录、章节顺序和项目 | `_pages/en.md` |
 | 可滚动的 News 动态 | `_data/news.yml` |
 | 教育经历、研究助理经历和单位标志 | `_data/education.yml` |
 | 署名、单位、照片、邮箱、简历 | `_config.yml` |
