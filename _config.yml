@@ -1,0 +1,22 @@
+title: 个人学术主页
+lang: zh-CN
+description: 学习经历、论文与研究项目
+
+author:
+  name: chaibs
+  # 填写要公开的资料，留空的项目会自动隐藏。
+  affiliation:
+  email:
+  github:       # 填自己的 GitHub 登录名
+  scholar:      # 填 Google Scholar 个人资料的完整网址
+  avatar:       # 例如 portrait.jpg，和本文件放在一起
+  cv:           # 例如 cv.pdf，和本文件放在一起
+
+include:
+  - _pages
+exclude:
+  - README.md
+  - LICENSE
+markdown: kramdown
+kramdown:
+  input: GFM

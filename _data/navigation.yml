@@ -1,0 +1,9 @@
+main:
+  - title: 个人简介
+    url: "#about-me"
+  - title: 教育经历
+    url: "#education"
+  - title: 论文与项目
+    url: "#publications"
+  - title: 近期动态
+    url: "#news"

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="{{ site.lang | default: 'zh-CN' | escape }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{ site.description | escape }}">
+  <title>{{ site.author.name | escape }} · {{ site.title | escape }}</title>
+  <link rel="stylesheet" href="assets/homepage.css">
+</head>
+<body id="top">
+  <a class="skip" href="#content">跳到正文</a>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="site-title" href="#top">{{ site.title | escape }}</a>
+      <nav aria-label="主页导航">
+        {% for item in site.data.navigation.main %}
+        <a href="{{ item.url | escape }}">{{ item.title | escape }}</a>
+        {% endfor %}
+      </nav>
+    </div>
+  </header>
+
+  {% assign author = site.author %}
+  <div class="columns">
+    <aside class="profile" aria-label="作者资料">
+      <div class="portrait">
+        {% if author.avatar and author.avatar != empty %}
+        <img src="{{ author.avatar | escape }}" alt="{{ author.name | escape }}的照片" width="120" height="120">
+        {% else %}
+        <span aria-hidden="true">{{ author.name | slice: 0 | escape }}</span>
+        {% endif %}
+      </div>
+      <div class="identity">
+        <h1>{{ author.name | escape }}</h1>
+        {% if author.affiliation and author.affiliation != empty %}
+        <p class="affiliation">{{ author.affiliation | escape }}</p>
+        {% endif %}
+        <p class="description">{{ site.description | escape }}</p>
+        <div class="profile-links">
+          {% if author.email and author.email != empty %}
+          <a href="mailto:{{ author.email | escape }}">电子邮箱</a>
+          {% endif %}
+          {% if author.github and author.github != empty %}
+          <a href="https://github.com/{{ author.github | escape }}">GitHub</a>
+          {% endif %}
+          {% if author.scholar and author.scholar != empty %}
+          <a href="{{ author.scholar | escape }}">Google Scholar</a>
+          {% endif %}
+          {% if author.cv and author.cv != empty %}
+          <a href="{{ author.cv | escape }}">个人简历（PDF）</a>
+          {% endif %}
+        </div>
+      </div>
+    </aside>
+
+    <main id="content" class="content" tabindex="-1">
+      {{ content }}
+    </main>
+  </div>
+</body>
+</html>

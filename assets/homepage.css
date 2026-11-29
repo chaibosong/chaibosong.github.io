@@ -1,0 +1,71 @@
+:root {
+  color-scheme: light;
+  --ink: #172f39;
+  --text: #324952;
+  --muted: #526b71;
+  --accent: #235e64;
+  --rule: #d5e2e1;
+  --serif: "Crimson Text", "Noto Serif CJK SC", "Songti SC", "SimSun", Georgia, serif;
+  font-family: "DM Sans", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  line-height: 1.7;
+  color: var(--text);
+  background: #fafcfc;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: var(--accent); text-underline-offset: .24em; }
+a:hover { text-decoration: underline; }
+a:focus-visible, main:focus-visible { outline: 3px solid #286b8a; outline-offset: 4px; }
+.skip { position: absolute; left: 1rem; top: -7rem; z-index: 2; background: white; padding: .5rem 1rem; }
+.skip:focus { top: .5rem; }
+
+.masthead { background: white; border-top: 4px solid var(--accent); border-bottom: 1px solid var(--rule); }
+.masthead-inner, .columns { width: min(67rem, calc(100% - 3rem)); margin-inline: auto; }
+.masthead-inner { min-height: 4.5rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem 2rem; }
+.site-title { font-family: var(--serif); font-weight: 700; font-size: 1.32rem; letter-spacing: .06em; color: var(--ink); text-decoration: none; }
+nav { display: flex; align-items: center; flex-wrap: wrap; gap: .25rem clamp(.85rem, 3vw, 2rem); }
+nav a { display: inline-block; padding-block: .5rem; color: var(--text); text-decoration: none; font-size: .9375rem; }
+
+.columns { display: grid; grid-template-columns: minmax(12rem, 15rem) minmax(0, 1fr); gap: clamp(2rem, 6vw, 5rem); align-items: start; padding-block: clamp(2.2rem, 5.5vw, 4.7rem) 5rem; }
+.profile { position: sticky; top: 2rem; min-width: 0; padding: .35rem 0 1.5rem; }
+.portrait { width: 7.5rem; aspect-ratio: 1; border-radius: 50%; overflow: hidden; display: grid; place-items: center; background: #e3eeed; border: 1px solid #c2d5d3; color: var(--accent); }
+.portrait span { font: italic 5rem/.95 "Crimson Text", Georgia, serif; }
+.portrait img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.identity { min-width: 0; }
+.identity h1 { font: 600 clamp(2.3rem, 4.8vw, 3.2rem)/1.15 var(--serif); letter-spacing: -.035em; color: var(--ink); margin: 1.1rem 0 .5rem; overflow-wrap: anywhere; }
+.identity p { margin: .35rem 0 0; overflow-wrap: anywhere; }
+.description { color: var(--muted); }
+.profile-links { display: flex; flex-wrap: wrap; gap: 0 1rem; font-size: .9375rem; }
+.profile-links a { margin-top: .7rem; }
+
+.content { min-width: 0; background: white; border: 1px solid var(--rule); padding: clamp(1.35rem, 4vw, 3.1rem); font-size: 1.0625rem; overflow-wrap: anywhere; }
+.content h2 { font: 700 clamp(1.45rem, 3.5vw, 1.9rem)/1.4 var(--serif); letter-spacing: .035em; color: var(--ink); border-top: 1px solid var(--rule); margin: 2rem 0 .8rem; padding-top: 1.55rem; scroll-margin-top: 1rem; }
+.content h2:first-child { margin-top: 0; border: 0; padding-top: 0; }
+.content h3 { margin: 1rem 0 .25rem; color: var(--accent); font-size: 1.08rem; }
+.content p { margin: .45rem 0 1rem; }
+.content ul { padding-left: 1.35rem; }
+.content ul:last-child, .content p:last-child { margin-bottom: 0; }
+.content li::marker { color: var(--accent); }
+.content img { max-width: 100%; height: auto; }
+
+@media (max-width: 48rem) {
+  .masthead-inner, .columns { width: min(100% - 2rem, 41rem); }
+  .masthead-inner { flex-direction: column; align-items: flex-start; gap: .25rem; padding-block: .75rem .4rem; }
+  .columns { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; padding-block: 1.6rem 2.5rem; }
+  .profile { position: static; display: flex; align-items: center; gap: 1rem; padding: 0; }
+  .portrait { width: 4.75rem; flex: 0 0 auto; }
+  .portrait span { font-size: 3.15rem; }
+  .identity h1 { margin: 0 0 .2rem; font-size: 2rem; }
+  .description { font-size: .9375rem; }
+}
+
+@media print {
+  .masthead, .skip { display: none; }
+  :root { background: white; }
+  .columns { display: block; width: 100%; padding: 0; }
+  .profile { position: static; }
+  .portrait { display: none; }
+  .content { padding: 0; border: 0; }
+  .content h2, .content h3 { break-after: avoid; }
+}
