@@ -135,6 +135,8 @@ main:
     url: "https://ieeexplore.ieee.org/abstract/document/10673131/"
     doi: "https://doi.org/10.1109/CIS-RAM61939.2024.10673131"
     bibtex: "assets/files/chai-cis-ram-2024.bib"
+    image: "assets/img/publications/cis-ram.png"
+    image_alt: "Framework of Domain Adaptation for Infrared-Radar Cross-Scene Multimodal Detection."
 
   - title: "Enhanced Cascade R-CNN for Multiscale Object Detection in Dense Scenes From SAR Images"
     authors: "<strong>Bosong Chai</strong>, Xuan Nie, Qifan Zhou, Xingyu Zhou"
