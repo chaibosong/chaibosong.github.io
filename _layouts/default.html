@@ -1,28 +1,12 @@
 {%- assign author = site.author -%}
-{%- assign ui = site.data.ui[page.lang] -%}
-{%- assign site_title = site.title -%}
-{%- assign description = site.description -%}
-{%- assign position = author.position -%}
-{%- assign affiliation = author.affiliation -%}
-{%- assign cv = author.cv -%}
-{%- if page.lang == 'en' -%}
-  {%- assign site_title = site.title_en | default: site.title -%}
-  {%- assign description = site.description_en | default: site.description -%}
-  {%- assign position = author.position_en | default: author.position -%}
-  {%- assign affiliation = author.affiliation_en | default: author.affiliation -%}
-  {%- assign cv = author.cv_en | default: author.cv -%}
-{%- endif -%}
+{%- assign ui = site.data.ui -%}
 <!doctype html>
-<html lang="{{ page.lang | escape }}">
+<html lang="{{ site.lang | escape }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="{{ description | escape }}">
-  <title>{{ author.name | escape }} · {{ site_title | escape }}</title>
-  {% for language in site.data.navigation.languages %}
-  <link rel="alternate" hreflang="{{ language.lang }}" href="{{ language.href }}">
-  {% endfor %}
-  <link rel="alternate" hreflang="x-default" href="index.html">
+  <meta name="description" content="{{ site.description | escape }}">
+  <title>{{ author.name | escape }} · {{ site.title | escape }}</title>
   <link rel="icon" type="image/png" href="assets/img/favicon.png">
   <link rel="icon" type="image/png" media="(prefers-color-scheme: dark)" href="assets/img/favicon-dark.png">
   <link rel="stylesheet" href="assets/css/style.css">
@@ -34,27 +18,21 @@
   <div class="wrapper">
     <header>
       {% if author.avatar %}
-      <span class="image avatar"><img src="{{ author.avatar | escape }}" alt="" width="128" height="128"></span>
+      <img class="profile-photo" src="{{ author.avatar | escape }}" alt="{{ author.avatar_alt | escape }}"{% if author.avatar_width and author.avatar_height %} width="{{ author.avatar_width }}" height="{{ author.avatar_height }}"{% endif %}>
       {% endif %}
       <h1>{{ author.name | escape }}</h1>
-      <p class="profile-caption">{{ site_title | escape }}</p>
-      {% if position %}<p class="profile-detail">{{ position | escape }}</p>{% endif %}
-      {% if affiliation %}
-      <p class="profile-detail">{% if author.affiliation_link %}<a href="{{ author.affiliation_link | escape }}">{{ affiliation | escape }}</a>{% else %}{{ affiliation | escape }}{% endif %}</p>
+      {% if author.position %}<p class="profile-detail">{{ author.position | escape }}</p>{% endif %}
+      {% if author.affiliation %}
+      <p class="profile-detail">{% if author.affiliation_link %}<a href="{{ author.affiliation_link | escape }}">{{ author.affiliation | escape }}</a>{% else %}{{ author.affiliation | escape }}{% endif %}</p>
       {% endif %}
       {% if author.email %}<p class="profile-detail"><a href="mailto:{{ author.email | escape }}">{{ author.email | escape }}</a></p>{% endif %}
-      {% if author.github or author.scholar or cv %}
+      {% if author.github or author.scholar or author.cv %}
       <nav class="profile-links" aria-label="{{ ui.profile_links }}">
         {% if author.github %}<a href="https://github.com/{{ author.github | escape }}">GitHub</a>{% endif %}
         {% if author.scholar %}<a href="{{ author.scholar | escape }}">Google Scholar</a>{% endif %}
-        {% if cv %}<a href="{{ cv | escape }}">{{ ui.cv }}</a>{% endif %}
+        {% if author.cv %}<a href="{{ author.cv | escape }}">{{ ui.cv }}</a>{% endif %}
       </nav>
       {% endif %}
-      <nav class="language-switch" aria-label="{{ ui.language }}">
-        {% for language in site.data.navigation.languages %}
-        <a href="{{ language.href }}" lang="{{ language.lang }}" hreflang="{{ language.lang }}"{% if page.lang == language.lang %} aria-current="page"{% endif %}>{{ language.label }}</a>
-        {% endfor %}
-      </nav>
     </header>
     <section id="content" role="main" tabindex="-1">
       {{ content }}

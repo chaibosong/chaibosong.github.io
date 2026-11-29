@@ -1,39 +1,19 @@
 - logo: assets/img/institutions/zhejiang-university.png
-  zh-CN:
-    institution: 浙江大学
-    dates: 2023 年至今
-    detail: 计算机科学与技术学院，博士在读。
-  en:
-    institution: Zhejiang University
-    dates: 2023–present
-    detail: Doctoral studies, College of Computer Science and Technology.
+  institution: Zhejiang University
+  dates: 2023–present
+  detail: Doctoral studies, College of Computer Science and Technology.
 
 - logo: assets/img/institutions/northwestern-polytechnical-university.png
-  zh-CN:
-    institution: 西北工业大学
-    dates: 2020–2023 年
-    detail: 软件工程硕士。
-  en:
-    institution: Northwestern Polytechnical University
-    dates: 2020–2023
-    detail: Master’s degree in software engineering.
+  institution: Northwestern Polytechnical University
+  dates: 2020–2023
+  detail: Master’s degree in software engineering.
 
 - logo: assets/img/institutions/astar.png
-  zh-CN:
-    institution: 新加坡科技研究局（A*STAR）
-    dates: 2021 年 9 月至 2022 年 3 月
-    detail: 硕士期间担任研究助理，为期半年，导师为 Weimin Huang。
-  en:
-    institution: Agency for Science, Technology and Research (A*STAR), Singapore
-    dates: September 2021 – March 2022
-    detail: Six-month research assistantship under the supervision of Weimin Huang during Chai’s master’s studies.
+  institution: Agency for Science, Technology and Research (A*STAR), Singapore
+  dates: September 2021 – March 2022
+  detail: Six-month research assistantship under the supervision of Weimin Huang during Chai’s master’s studies.
 
 - logo: assets/img/institutions/lanzhou-university.png
-  zh-CN:
-    institution: 兰州大学
-    dates: 2015–2019 年
-    detail: 获理学学士学位，本科期间同时修读应用心理学双学位课程。
-  en:
-    institution: Lanzhou University
-    dates: 2015–2019
-    detail: Earned a Bachelor of Science and pursued a second undergraduate degree in applied psychology.
+  institution: Lanzhou University
+  dates: 2015–2019
+  detail: Earned a Bachelor of Science and pursued a second undergraduate degree in applied psychology.

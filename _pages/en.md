@@ -1,13 +1,27 @@
 ---
 layout: default
-permalink: /en.html
+permalink: /
 lang: en
 ---
 
 ## Biography
 {: #about-me }
 
-**Bosong Chai** (柴博松, born 1996) is a fourth-year PhD student in the College of Computer Science and Technology at Zhejiang University. Chai conducts doctoral research at the State Key Laboratory of Brain-Machine Intelligence under the joint supervision of Qian Zheng and Gang Pan.
+**Bosong Chai** (柴博松, born 1996) is a fourth-year Ph.D. candidate in the College of Computer Science and Technology at Zhejiang University. Chai conducts doctoral research at the <strong class="lab-name">State Key Laboratory of Brain-Machine Intelligence</strong> under the joint supervision of Qian Zheng and Gang Pan.
+
+## News
+{: #news }
+
+<div class="news-panel" role="region" aria-labelledby="news" tabindex="0">
+  <ul class="news-list">
+    {% for update in site.data.news %}
+    <li>
+      <time datetime="{{ update.date | escape }}">{{ update.label | escape }}</time>
+      <div>{{ update.text | markdownify }}</div>
+    </li>
+    {% endfor %}
+  </ul>
+</div>
 
 ## Education
 {: #education }
@@ -16,14 +30,7 @@ lang: en
 
 {% include publications.html %}
 
-## News
-{: #news }
-
-- **November 2026** · I finished the first draft of my homepage in Chinese and English.
-
 ## Projects
 {: #projects }
 
-### Bilingual academic homepage
-
-I built this site with Jekyll and Minimal Light. Both versions draw from the same publication list, so the PDF, code, and project links stay in sync.
+I built this site with Jekyll and the Minimal Light theme.

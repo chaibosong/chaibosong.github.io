@@ -1,23 +1,20 @@
-title: 个人学术主页
-title_en: Academic homepage
-lang: zh-CN
-description: 柴博松的个人学术主页，收录教育经历、研究经历与发表论文。
-description_en: Academic biography, education, research experience, and publications of Bosong Chai at Zhejiang University.
+title: Academic homepage
+lang: en
+description: Academic biography, education, research experience, and publications of Bosong Chai at Zhejiang University.
 
 author:
-  name: chaibs
-  avatar: assets/img/avatar.png
-  # 选填。单位、职位或简历有英文版本时，可以填在对应的 _en 字段。
-  position: 博士研究生
-  position_en: PhD student
-  affiliation: 浙江大学
-  affiliation_en: Zhejiang University
+  name: Bosong Chai
+  avatar: 20261120121755_85_441.jpg
+  avatar_alt: Portrait of Bosong Chai
+  avatar_width: 3532
+  avatar_height: 5179
+  position: Ph.D. Candidate
+  affiliation: Zhejiang University
   affiliation_link:
   email:
   github:       # 自己的 GitHub 登录名
   scholar:      # Google Scholar 个人资料的完整网址
   cv:           # 例如 assets/files/cv.pdf
-  cv_en:
 
 include:
   - _pages

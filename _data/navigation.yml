@@ -1,7 +1,0 @@
-languages:
-  - lang: zh-CN
-    label: 中文
-    href: index.html
-  - lang: en
-    label: English
-    href: en.html

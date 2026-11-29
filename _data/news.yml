@@ -1,0 +1,27 @@
+- date: "2026-11"
+  label: Nov 2026
+  text: I completed the first draft of this academic homepage.
+
+- date: "2026-10"
+  label: Oct 2026
+  text: Our [study of aero-engine degradation and remaining useful life](#a-two-stage-degradation-aware-model-for-coupled-early-degradation-onset-detection-and-remaining-useful-life-prediction-of-aero-engines) appeared in *Advanced Engineering Informatics*.
+
+- date: "2025-10"
+  label: Oct 2025
+  text: Our paper [Efficient Spiking Point Mamba for Point Cloud Analysis](#efficient-spiking-point-mamba-for-point-cloud-analysis) appeared in the proceedings of ICCV 2025.
+
+- date: "2025-04-11"
+  label: Apr 2025
+  text: Our paper [Spiking Point Transformer for Point Cloud Classification](#spiking-point-transformer-for-point-cloud-classification) appeared in the proceedings of AAAI 2025.
+
+- date: "2023"
+  label: "2023"
+  text: I began my Ph.D. at Zhejiang University under the supervision of Qian Zheng and Gang Pan.
+
+- date: "2022-03"
+  label: Mar 2022
+  text: I completed a six-month research assistantship with Weimin Huang at A*STAR in Singapore.
+
+- date: "2020"
+  label: "2020"
+  text: I began my master’s studies in software engineering at Northwestern Polytechnical University.
