@@ -134,6 +134,8 @@ a:focus-visible, section:focus-visible, .news-panel:focus-visible { outline: 2px
 }
 .education-list h3 { margin: 0; font-size: 1.16rem; line-height: 1.25; }
 .education-list p { margin: .1rem 0 0; line-height: 1.4; }
+.education-meta { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 1rem; }
+.education-note { font-size: .95rem; }
 .education-dates { color: #536474; font-size: .94rem; font-variant-numeric: tabular-nums; }
 .publications .pub-row.with-media {
   display: grid;
@@ -210,6 +212,15 @@ a:focus-visible, section:focus-visible, .news-panel:focus-visible { outline: 2px
   .section-index-links { display: grid; grid-template-columns: repeat(3, minmax(max-content, 1fr)); }
   .section-index-link { min-height: 2.5rem; justify-content: center; }
   .section-index-link::after { inset-inline: 14%; }
+}
+@media (max-width: 600px) {
+  .education-meta { display: block; }
+}
+@media screen {
+  /* Let the final headings scroll below the sticky navigation when opened by link. */
+  #content:has(> #challenge:target, > #award:target) {
+    padding-bottom: max(2rem, calc(100vh - var(--section-index-height) - 4rem));
+  }
 }
 @media (prefers-reduced-motion: no-preference) {
   .section-index-link::after { transition: transform .14s ease; }

@@ -7,7 +7,7 @@ lang: en
 ## Biography
 {: #about-me }
 
-**Bosong Chai** (柴博松, born 1996) is a fourth-year Ph.D. candidate in the College of Computer Science and Technology at Zhejiang University. Chai conducts doctoral research at the <strong class="lab-name">State Key Laboratory of Brain-Machine Intelligence</strong> under the joint supervision of Qian Zheng and Gang Pan.
+I am **Bosong Chai** (柴博松, born 1996), a fourth-year Ph.D. Candidate in the College of Computer Science and Technology at Zhejiang University. I conduct my research at the <strong class="lab-name">State Key Laboratory of Brain-Machine Intelligence</strong> under the joint supervision of Qian Zheng and Gang Pan.
 
 ## News
 {: #news }
@@ -28,12 +28,10 @@ lang: en
 
 {% include education.html %}
 
-## Challenge Award
-{: #challenge-award }
-
 {% include publications.html %}
 
-## Projects
-{: #projects }
+## Challenge
+{: #challenge }
 
-I built this site with Jekyll and the Minimal Light theme.
+## Award
+{: #award }

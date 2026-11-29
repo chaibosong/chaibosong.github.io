@@ -6,13 +6,13 @@
 
 | 内容 | 文件 |
 | --- | --- |
-| 英文简介、Challenge Award 获奖记录、章节顺序和项目 | `_pages/en.md` |
+| 英文简介、Challenge 竞赛经历、Award 获奖记录和章节顺序 | `_pages/en.md` |
 | 可滚动的 News 动态 | `_data/news.yml` |
 | 教育经历、研究助理经历和单位标志 | `_data/education.yml` |
 | 署名、单位、照片、邮箱、简历 | `_config.yml` |
 | 论文、架构图、PDF 和代码链接 | `_data/publications.yml` |
 | 期刊、会议类型和有出处的分区、等级、影响因子 | `_data/venue_metrics.yml` |
-| 按钮和界面文字 | `_data/ui.yml` |
+| 顶部导航的名称和顺序、按钮文字 | `_data/ui.yml` |
 
 添加动态时，在 `_data/news.yml` 顶部复制一个条目，填写日期、显示用日期和英文正文。正文支持 Markdown 链接。个人照片直接引用仓库顶层的 `20261120121755_85_441.jpg`，按原图比例完整显示。以后更换照片时，在 `_config.yml` 中修改图片路径和原始宽高。
 
