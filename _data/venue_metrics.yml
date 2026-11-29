@@ -1,0 +1,83 @@
+cas_year: 2025
+jcr_year: 2025
+ccf_year: 2026
+ccf_catalogue: "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F"
+jcr_table: "https://uefiscdi.gov.ro/resource-832709-JCR-2025.iunie-2026.site.pdf"
+venues:
+  ACM MM:
+    kind: Conference
+    ccf: A
+    ccf_page: 47
+  Findings:
+    kind: Conference
+  AEI:
+    kind: Journal
+    index: SCIE
+    ccf: B
+    ccf_page: 33
+    cas_zone: 1
+    cas_subject: "Engineering & Technology"
+    cas_source: "https://topj.lib.whu.edu.cn/show.asp?cat=esi&id=268"
+    jif: "11.5"
+    jif_source: "https://shop.elsevier.com/journals/advanced-engineering-informatics/1474-0346"
+    jcr:
+      - {quartile: Q1, subject: "Computer Science, Artificial Intelligence", page: 145}
+      - {quartile: Q1, subject: "Engineering, Multidisciplinary", page: 326}
+  ICCV:
+    kind: Conference
+    ccf: A
+    ccf_page: 57
+  AAAI:
+    kind: Conference
+    ccf: A
+    ccf_page: 57
+  "C&IS":
+    kind: Journal
+    index: SCIE
+    cas_zone: 3
+    cas_subject: "Computer Science"
+    cas_source: "https://topj.lib.whu.edu.cn/show.asp?cat=sci&id=4164"
+    jif: "4.5"
+    jif_source: "https://link.springer.com/journal/40747"
+    jcr:
+      - {quartile: Q2, subject: "Computer Science, Artificial Intelligence", page: 147}
+  BSPC:
+    kind: Journal
+    index: SCIE
+    cas_zone: 2
+    cas_subject: "Medicine"
+    cas_source: "https://teacher.gdut.edu.cn/dengjiehang/zh_CN/lwcg/110190/content/11272.htm"
+    jif: "5.7"
+    jif_source: "https://shop.elsevier.com/journals/biomedical-signal-processing-and-control/1746-8094"
+    jcr:
+      - {quartile: Q2, subject: "Engineering, Biomedical", page: 284}
+  PR:
+    kind: Journal
+    index: SCIE
+    ccf: B
+    ccf_page: 53
+    cas_zone: 1
+    cas_subject: "Computer Science"
+    cas_source: "https://dj.gzu.edu.cn/2025/0630/c10367a254618/page.htm"
+    jif: "9.1"
+    jif_source: "https://shop.elsevier.com/journals/pattern-recognition/0031-3203"
+    jcr:
+      - {quartile: Q1, subject: "Computer Science, Artificial Intelligence", page: 154}
+      - {quartile: Q1, subject: "Engineering, Electrical & Electronic", page: 308}
+  CIS-RAM:
+    kind: Conference
+    caa: B
+    caa_year: 2024
+    caa_source: "https://www.caa.org.cn/Uploads/image/file/20260129/20260129160146_77907.pdf#page=13"
+  "Sensors J.":
+    kind: Journal
+    index: SCIE
+    cas_zone: 3
+    cas_subject: "Multidisciplinary Journals"
+    cas_source: "https://topj.lib.whu.edu.cn/show.asp?cat=zk&id=13100"
+    jif: "4.5"
+    jif_source: "https://open.ieee.org/wp-content/uploads/IEEE-Title-List-September-2026-CAPES.pdf#page=2"
+    jcr:
+      - {quartile: Q1, subject: "Instruments & Instrumentation", page: 479}
+      - {quartile: Q2, subject: "Engineering, Electrical & Electronic", page: 302}
+      - {quartile: Q2, subject: "Physics, Applied", page: 752}

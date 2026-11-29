@@ -1,34 +1,49 @@
 {% assign ui = site.data.ui %}
 {% assign papers = site.data.publications.main %}
+{% assign metrics = site.data.venue_metrics %}
 {% if papers.size > 0 %}
 <h2 id="publications" class="publications-heading">{{ ui.publications }}</h2>
 <div class="publications">
   <ol class="bibliography">
     {% for paper in papers %}
     {% assign title_url = paper.url | default: paper.pdf %}
+    {% assign venue = metrics.venues[paper.conference_short] %}
     <li id="{{ paper.title | slugify | escape }}">
       <div class="pub-row{% if paper.image or paper.conference_short %} with-media{% endif %}">
         <div class="col-sm-9">
           <div class="title">{% if title_url %}<a href="{{ title_url | escape }}">{{ paper.title | escape }}</a>{% else %}{{ paper.title | escape }}{% endif %}</div>
           {% if paper.authors %}<div class="author">{{ paper.authors }}</div>{% endif %}
           {% if paper.conference %}<div class="periodical"><em>{{ paper.conference }}</em></div>{% endif %}
+          {% if venue.kind %}
+          <div class="venue-tags" role="group" aria-label="Publication type and venue metrics">
+            <span class="venue-tag kind-{{ venue.kind | downcase }}">{{ venue.kind }}{% if venue.index %} · {{ venue.index }}{% endif %}</span>
+            {% if venue.ccf %}<a class="venue-tag grade" href="{{ metrics.ccf_catalogue | escape }}#page={{ venue.ccf_page }}" title="CCF {{ metrics.ccf_year }}, seventh edition">CCF {{ venue.ccf }}</a>{% endif %}
+            {% if venue.caa %}<a class="venue-tag grade" href="{{ venue.caa_source | escape }}" title="Chinese Association of Automation · {{ venue.caa_year }} conference directory">CAA {{ venue.caa }}</a>{% endif %}
+            {% if venue.cas_zone %}<a class="venue-tag cas" href="{{ venue.cas_source | escape }}" title="Chinese Academy of Sciences journal ranking, {{ metrics.cas_year }} · {{ venue.cas_subject | escape }}">CAS Zone {{ venue.cas_zone }}</a>{% endif %}
+            {% if venue.jcr %}<a class="venue-tag quartile" href="{{ metrics.jcr_table | escape }}#page={{ venue.jcr.first.page }}" title="{{ metrics.jcr_year }} JCR · {% for category in venue.jcr %}{{ category.quartile }} ({{ category.subject | escape }}){% unless forloop.last %} · {% endunless %}{% endfor %}">JCR {{ venue.jcr | map: 'quartile' | uniq | join: '/' }}</a>{% endif %}
+            {% if venue.jif %}<a class="venue-tag impact" href="{{ venue.jif_source | escape }}" title="{{ metrics.jcr_year }} Journal Impact Factor">JIF {{ venue.jif }}</a>{% endif %}
+          </div>
+          {% endif %}
           <div class="links">
             {% if paper.pdf %}<a class="btn" href="{{ paper.pdf | escape }}">PDF</a>{% endif %}
             {% if paper.code %}<a class="btn" href="{{ paper.code | escape }}">{{ ui.code }}</a>{% endif %}
             {% if paper.page %}<a class="btn" href="{{ paper.page | escape }}">{{ ui.project_page }}</a>{% endif %}
             {% if paper.bibtex %}<a class="btn" href="{{ paper.bibtex | escape }}">BibTeX</a>{% endif %}
             {% if paper.doi %}<a class="btn" href="{{ paper.doi | escape }}">DOI</a>{% endif %}
+            {% if paper.equal_contribution %}<em class="notes">* Equal contribution.</em>{% endif %}
             {% if paper.notes %}<em class="notes">{{ paper.notes | escape }}</em>{% endif %}
           </div>
         </div>
         {% if paper.image or paper.conference_short %}
         <div class="publication-media{% if paper.image %} has-image{% endif %}">
           {% if paper.image %}
-          <figure class="publication-figure">
+          <figure class="publication-figure" itemscope itemtype="https://schema.org/ImageObject">
             <a href="{{ paper.image | escape }}" aria-label="Open full-size figure for {{ paper.title | escape }}">
-              <img src="{{ paper.image | escape }}" alt="{{ paper.image_alt | default: paper.title | escape }}" loading="lazy" decoding="async"{% if paper.image_width and paper.image_height %} width="{{ paper.image_width }}" height="{{ paper.image_height }}"{% endif %}>
+              <img itemprop="contentUrl" src="{{ paper.image | escape }}" alt="{{ paper.image_alt | default: paper.title | escape }}" loading="lazy" decoding="async"{% if paper.image_width and paper.image_height %} width="{{ paper.image_width }}" height="{{ paper.image_height }}"{% endif %}>
             </a>
-            {% if paper.image_caption %}<figcaption>{{ paper.image_caption | escape }}</figcaption>{% endif %}
+            {% if paper.image_caption %}<meta itemprop="caption" content="{{ paper.image_caption | escape }}">{% endif %}
+            {% if paper.image_source %}<link itemprop="isBasedOn" href="{{ paper.image_source | escape }}">{% endif %}
+            {% if paper.image_license %}<link itemprop="license" href="{{ paper.image_license | escape }}">{% endif %}
           </figure>
           {% endif %}
           {% if paper.conference_short %}<abbr class="badge venue-badge" title="{{ paper.conference | strip_html | escape }}">{{ paper.conference_short | escape }}</abbr>{% endif %}

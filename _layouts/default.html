@@ -12,9 +12,18 @@
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/publications.css">
   <link rel="stylesheet" href="assets/homepage.css">
+  <script src="assets/navigation.js" defer></script>
 </head>
-<body>
+<body id="top">
   <a class="skip-link" href="#content">{{ ui.skip }}</a>
+  <nav class="section-index" aria-label="{{ ui.page_navigation | escape }}">
+    <div class="section-index-inner">
+      <a class="section-index-home" href="#top">{{ author.name | escape }}</a>
+      <div class="section-index-links">
+        {% for item in ui.sections %}<a class="section-index-link" href="#{{ item.id | escape }}">{{ item.label | escape }}</a>{% endfor %}
+      </div>
+    </div>
+  </nav>
   <div class="wrapper">
     <header>
       {% if author.avatar %}

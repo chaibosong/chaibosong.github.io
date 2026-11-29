@@ -11,13 +11,20 @@
 | 教育经历、研究助理经历和单位标志 | `_data/education.yml` |
 | 署名、单位、照片、邮箱、简历 | `_config.yml` |
 | 论文、架构图、PDF 和代码链接 | `_data/publications.yml` |
+| 期刊、会议类型和有出处的分区、等级、影响因子 | `_data/venue_metrics.yml` |
 | 按钮和界面文字 | `_data/ui.yml` |
 
 添加动态时，在 `_data/news.yml` 顶部复制一个条目，填写日期、显示用日期和英文正文。正文支持 Markdown 链接。个人照片直接引用仓库顶层的 `20261120121755_85_441.jpg`，按原图比例完整显示。以后更换照片时，在 `_config.yml` 中修改图片路径和原始宽高。
 
 ## 添加一篇论文
 
-打开 `_data/publications.yml`，在现有论文下方另起一个 `- title:` 条目，缩进与现有条目对齐。`title` 填正式发表的题目，`url` 填出版方的论文页面。可选的 `image`、`image_alt` 和 `image_caption` 分别填写配图路径、图片说明和图注。网页上可以点击配图打开原尺寸图片。
+打开 `_data/publications.yml`，在现有论文下方另起一个 `- title:` 条目，缩进与现有条目对齐。`title` 填正式发表的题目，`url` 填出版方的论文页面。把原文框架图放在 `assets/img/publications/`，分别在 `image`、`image_alt`、`image_caption` 和 `image_source` 填写图片路径、英文说明、原文图号和出处。点击缩略图可以放大。图号和出处保存在页面的图片元数据中。
+
+共同第一作者姓名后加 `<sup>*</sup>`，在该条目填写 `equal_contribution: true`，页面会统一显示 *\* Equal contribution.*。通讯作者用 † 单独标注。
+
+论文的 `conference_short` 对应 `_data/venue_metrics.yml` 里的期刊或会议简称。点击论文旁的指标标签可以打开对应来源。目前采用 2025 年中科院大类分区、2025 年 JIF 和 JCR 学科分区，以及 2026 年发布的 CCF 第七版目录。
+
+CIS-RAM 的 `CAA B` 对应中国自动化学会推荐国际学术会议 B 类，见 2024 年目录第 13 页。[中国自动化学会推荐学术会议目录](https://www.caa.org.cn/Uploads/image/file/20260129/20260129160146_77907.pdf#page=13)
 
 ```yaml
 main:
@@ -44,5 +51,9 @@ main:
 SPT 架构图取自 Wu、Chai 等人在 AAAI 2025 发表的论文第 3 页 Figure 1。网页保留了完整图例，点击图片可查看细节。[AAAI 正式论文，第 3 页](https://ojs.aaai.org/index.php/AAAI/article/download/35459/37614#page=3)
 
 SPM 架构图取自 Wu、Chai 等人在 ICCV 2025 发表的论文第 3 页 Figure 2。[ICCV 正式论文，第 3 页](https://openaccess.thecvf.com/content/ICCV2025/papers/Wu_Efficient_Spiking_Point_Mamba_for_Point_Cloud_Analysis_ICCV_2025_paper.pdf#page=3)
+
+航空发动机论文使用 Elsevier 提供的 Figure 1，SAR 论文使用 IEEE 在该文首页刊出的图形摘要。两张图均保存了出版方的原始 JPEG 文件。[Elsevier Figure 1](https://ars.els-cdn.com/content/image/1-s2.0-S1474034626005471-gr1_lrg.jpg) · [IEEE 图形摘要](https://ieeexplore.ieee.org/ielx7/7361/10558706/10517355/graphical_abstract/jsen-gagraphic-3393750.jpg)
+
+其余框架图的原文链接和图号保存在每篇论文的 `image_source` 与 `image_caption` 中。Zhou、Chai 等人的机械故障诊断论文使用出版社 PDF 内的原始 Figure 12，作者以 CC BY 4.0 授权发表。[Springer 原图](https://link.springer.com/article/10.1007/s40747-025-02061-x/figures/12) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 教育经历中的标志保存在 `assets/img/institutions/`。三所学校的校标图来自学术机构标志资料页，A*STAR 图形来自机构官网。[浙江大学校标](https://www.urongda.com/logos/4133010335) · [西北工业大学校标](https://www.urongda.com/logos/4161010699) · [兰州大学校标](https://www.urongda.com/logos/4162010730) · [A*STAR 机构标志](https://www.a-star.edu.sg/about)

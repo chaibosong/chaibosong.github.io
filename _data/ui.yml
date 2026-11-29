@@ -1,4 +1,11 @@
 skip: Skip to content
+page_navigation: Page sections
+sections:
+  - {id: about-me, label: Biography}
+  - {id: news, label: News}
+  - {id: education, label: Education}
+  - {id: publications, label: Publications}
+  - {id: projects, label: Projects}
 profile_links: Profile links
 cv: CV
 publications: Publications

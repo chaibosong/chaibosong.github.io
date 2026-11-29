@@ -1,14 +1,53 @@
 # Add each publication as a new item under main.
 main:
+  - title: "Beyond Chain-of-Thought: Rewrite as a Universal Interface for Generative Multimodal Embeddings"
+    authors: "Peixi Wu, Ke Mei, Feipeng Ma, <strong>Bosong Chai</strong>, Zhibin Lan, Chenxi Zhao, Shannan Yan, Jie Chen, Zhangchi Hu, Yansong Peng, Bo Lin, Junjie Zhou, Dacheng Yin, Tianyi Wang, Fengyun Rao, Jing Lv, Hebei Li, Xiaoyan Sun"
+    conference: "Proceedings of the 34th ACM International Conference on Multimedia (ACM MM), pp. 11652–11661 (2026)."
+    conference_short: "ACM MM"
+    url: "https://doi.org/10.1145/3767308.3835070"
+    pdf: "https://arxiv.org/pdf/2604.22280"
+    code: "https://github.com/PeppaWu/RIME"
+    doi: "https://doi.org/10.1145/3767308.3835070"
+    bibtex: "assets/files/wu-mm-2026.bib"
+    image: "assets/img/publications/rime-framework.png"
+    image_alt: "RIME framework showing rewrite-driven training, cross-mode alignment, and reinforcement learning."
+    image_caption: "Fig. 3. RIME framework."
+    image_source: "https://arxiv.org/pdf/2604.22280#page=4"
+    image_width: 1976
+    image_height: 1420
+
+  - title: "LaME: Learning to Think in Latent Space for Multimodal Embedding via Information Bottleneck"
+    authors: "Peixi Wu, Biao Yang, Feipeng Ma, <strong>Bosong Chai</strong>, Bo Lin, Wei Yuan, Fan Yang, Tingting Gao, Hebei Li, Xiaoyan Sun"
+    conference: "Findings of the Association for Computational Linguistics: EMNLP 2026, pp. 21317–21329 (2026)."
+    conference_short: "Findings"
+    url: "https://aclanthology.org/2026.findings-emnlp.1008/"
+    pdf: "https://aclanthology.org/2026.findings-emnlp.1008.pdf"
+    code: "https://github.com/PeppaWu/LaME"
+    doi: "https://doi.org/10.18653/2026.findings-emnlp.1008"
+    bibtex: "assets/files/wu-lame-2026.bib"
+    image: "assets/img/publications/lame-framework.png"
+    image_alt: "LaME architecture and two-stage training, with reason tokens between the multimodal language model and its two output heads."
+    image_caption: "Fig. 3. LaME framework."
+    image_source: "https://aclanthology.org/2026.findings-emnlp.1008.pdf#page=4"
+    image_width: 1832
+    image_height: 1008
+
   - title: "A two-stage degradation-aware model for coupled early degradation onset detection and remaining useful life prediction of aero-engines"
-    authors: "Qifan Zhou, Xiongfei Liu, Chenchao Tang, Yingqing Guo, <strong>Bosong Chai</strong><sup>†</sup>"
+    authors: "Qifan Zhou<sup>*</sup>, Xiongfei Liu<sup>*</sup>, Chenchao Tang, Yingqing Guo, <strong>Bosong Chai</strong><sup>†</sup>"
     conference: "Advanced Engineering Informatics, vol. 75, article 104855 (2026)."
     conference_short: "AEI"
     url: "https://www.sciencedirect.com/science/article/pii/S1474034626005471"
     doi: "https://doi.org/10.1016/j.aei.2026.104855"
     bibtex: "assets/files/zhou-aei-2026.bib"
     # Author roles: https://api.openalex.org/works/W7162848729?select=authorships,corresponding_author_ids
+    equal_contribution: true
     notes: "† Corresponding author."
+    image: "assets/img/publications/aei-framework.jpg"
+    image_alt: "The authors’ framework for estimating the remaining useful life of an aero-engine from sensor measurements."
+    image_caption: "Fig. 1. Research framework."
+    image_source: "https://ars.els-cdn.com/content/image/1-s2.0-S1474034626005471-gr1_lrg.jpg"
+    image_width: 3072
+    image_height: 1496
 
   - title: "Efficient Spiking Point Mamba for Point Cloud Analysis"
     authors: "Peixi Wu<sup>*</sup>, <strong>Bosong Chai</strong><sup>*</sup>, Menghua Zheng, Wei Li, Zhangchi Hu, Jie Chen, Zheyu Zhang, Hebei Li, Xiaoyan Sun"
@@ -19,12 +58,30 @@ main:
     code: "https://github.com/PeppaWu/SPM"
     doi: "https://doi.org/10.1109/ICCV51701.2025.02449"
     bibtex: "assets/files/wu-chai-iccv-2025.bib"
-    notes: "* Joint first authors."
+    equal_contribution: true
     image: "assets/img/publications/spm-framework.png"
     image_alt: "The Spiking Point Mamba architecture, with detail panels for hierarchical dynamic encoding, the spiking embedding layer, and the spiking Mamba block."
     image_caption: "Fig. 2. SPM architecture."
+    image_source: "https://openaccess.thecvf.com/content/ICCV2025/papers/Wu_Efficient_Spiking_Point_Mamba_for_Point_Cloud_Analysis_ICCV_2025_paper.pdf#page=3"
     image_width: 1948
     image_height: 1064
+
+  - title: "Enhancing multimodal fault diagnosis in mechanical systems via mixture of experts"
+    authors: "Qifan Zhou<sup>*</sup>, <strong>Bosong Chai</strong><sup>*</sup>, Chenchao Tang, Yingqing Guo, Kun Wang, Wangyu Wu, Boqian Cao, Yun Ye"
+    conference: "Complex & Intelligent Systems, vol. 11, no. 10, article 425 (2025)."
+    conference_short: "C&IS"
+    url: "https://link.springer.com/article/10.1007/s40747-025-02061-x"
+    doi: "https://doi.org/10.1007/s40747-025-02061-x"
+    pdf: "https://link.springer.com/content/pdf/10.1007/s40747-025-02061-x.pdf"
+    bibtex: "assets/files/zhou-chai-cis-2025.bib"
+    equal_contribution: true
+    image: "assets/img/publications/moe-framework.jpeg"
+    image_alt: "The paper’s fault-diagnosis pipeline, from sensing and data preparation through multimodal expert models to diagnosis."
+    image_caption: "Fig. 12. Fault diagnosis framework."
+    image_source: "https://link.springer.com/article/10.1007/s40747-025-02061-x/figures/12"
+    image_license: "https://creativecommons.org/licenses/by/4.0/"
+    image_width: 2032
+    image_height: 1963
 
   - title: "Spiking Point Transformer for Point Cloud Classification"
     authors: "Peixi Wu<sup>*</sup>, <strong>Bosong Chai</strong><sup>*</sup>, Hebei Li, Menghua Zheng, Yansong Peng, Zeyu Wang, Xuan Nie, Yueyi Zhang, Xiaoyan Sun"
@@ -35,12 +92,41 @@ main:
     doi: "https://doi.org/10.1609/aaai.v39i20.35459"
     code: "https://github.com/PeppaWu/SPT"
     bibtex: "assets/files/wu-chai-aaai-2025.bib"
-    notes: "* Equal contribution."
+    equal_contribution: true
     image: "assets/img/publications/spt-framework.png"
     image_alt: "The SPT pipeline encodes a point cloud with Q-SDE, passes it through spiking transformer blocks, and predicts its class. Insets show the sampling queue and the attention block."
     image_caption: "Fig. 1. SPT architecture."
+    image_source: "https://ojs.aaai.org/index.php/AAAI/article/download/35459/37614#page=3"
     image_width: 2028
     image_height: 1140
+
+  - title: "Improved Cascade-RCNN for automatic detection of coronary artery plaque in multi-angle fusion CPR images"
+    authors: "Xuan Nie, <strong>Bosong Chai</strong>, Kun Zhang, Chen Liu, Zhongxian Li, Rennian Huang, Qianru Wei, Minggang Huang, Weimin Huang"
+    conference: "Biomedical Signal Processing and Control, vol. 99, article 106880 (2025)."
+    conference_short: "BSPC"
+    url: "https://www.sciencedirect.com/science/article/pii/S1746809424009388"
+    doi: "https://doi.org/10.1016/j.bspc.2024.106880"
+    bibtex: "assets/files/nie-bspc-2025.bib"
+    image: "assets/img/publications/cpr-framework.jpg"
+    image_alt: "Network for detecting coronary artery plaque in multi-angle fusion CPR images, including the attention module and detection heads."
+    image_caption: "Fig. 9. Plaque detection network."
+    image_source: "https://ars.els-cdn.com/content/image/1-s2.0-S1746809424009388-gr9_lrg.jpg"
+    image_width: 2833
+    image_height: 1625
+
+  - title: "DM-GAN: CNN hybrid vits for training GANs under limited data"
+    authors: "Longquan Yan, Ruixiang Yan, <strong>Bosong Chai</strong>, Guohua Geng, Pengbo Zhou, Jian Gao"
+    conference: "Pattern Recognition, vol. 156, article 110810 (2024)."
+    conference_short: "PR"
+    url: "https://www.sciencedirect.com/science/article/pii/S0031320324005612"
+    doi: "https://doi.org/10.1016/j.patcog.2024.110810"
+    bibtex: "assets/files/yan-pr-2024.bib"
+    image: "assets/img/publications/dmgan-framework.jpg"
+    image_alt: "DM-GAN architecture showing the generator, its skip connections, and the discriminator."
+    image_caption: "Fig. 1. DM-GAN architecture."
+    image_source: "https://ars.els-cdn.com/content/image/1-s2.0-S0031320324005612-gr1_lrg.jpg"
+    image_width: 2036
+    image_height: 1195
 
   - title: "Domain Adaptation for Infrared-Radar Cross-Scene Multimodal Detection"
     authors: "<strong>Bosong Chai</strong>, Qian Zheng, Xuan Nie, Jianchao Jia, Gang Pan"
@@ -57,3 +143,9 @@ main:
     url: "https://ieeexplore.ieee.org/abstract/document/10517355/"
     doi: "https://doi.org/10.1109/JSEN.2024.3393750"
     bibtex: "assets/files/chai-sensors-2024.bib"
+    image: "assets/img/publications/sensors-framework.jpg"
+    image_alt: "The authors’ graphical abstract showing the backbone, feature pyramid, and cascade detector in their Enhanced Cascade R-CNN."
+    image_caption: "Graphical abstract. Model architecture."
+    image_source: "https://ieeexplore.ieee.org/ielx7/7361/10558706/10517355/graphical_abstract/jsen-gagraphic-3393750.jpg"
+    image_width: 660
+    image_height: 295
