@@ -4,27 +4,22 @@ permalink: /en.html
 lang: en
 ---
 
-## About me
+## Biography
 {: #about-me }
 
-Hello, I’m **{{ site.author.name }}**. Welcome to my homepage. Here I share my education, research projects, and recent updates.
+**Bosong Chai** (柴博松, born 1996) is a fourth-year PhD student in the College of Computer Science and Technology at Zhejiang University. Chai conducts doctoral research at the State Key Laboratory of Brain-Machine Intelligence under the joint supervision of Qian Zheng and Gang Pan.
 
 ## Education
 {: #education }
 
-I’m putting together a summary of my education.
+{% include education.html %}
 
-{% comment %}
-Replace the sentence above with your own education, most recent first.
-- **Dates** · University · Field of study · Degree
-{% endcomment %}
+{% include publications.html %}
 
 ## News
 {: #news }
 
 - **November 2026** · I finished the first draft of my homepage in Chinese and English.
-
-{% include publications.html %}
 
 ## Projects
 {: #projects }

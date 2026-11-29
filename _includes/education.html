@@ -1,0 +1,13 @@
+<ul class="education-list" aria-labelledby="education">
+  {% for entry in site.data.education %}
+  {% assign item = entry[page.lang] %}
+  <li>
+    <img class="institution-logo" src="{{ entry.logo | escape }}" alt="" width="64" height="64">
+    <div>
+      <h3>{{ item.institution | escape }}</h3>
+      <p class="education-dates">{{ item.dates | escape }}</p>
+      <p>{{ item.detail | escape }}</p>
+    </div>
+  </li>
+  {% endfor %}
+</ul>

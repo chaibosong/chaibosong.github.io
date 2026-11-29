@@ -7,24 +7,19 @@ lang: zh-CN
 ## 个人简介
 {: #about-me }
 
-你好，我是 **{{ site.author.name }}**。欢迎来到我的个人主页！这里记录我的学习经历、研究项目和近期动态。
+**柴博松**，1996 年生，现为浙江大学计算机科学与技术学院四年级博士研究生。在脑机智能全国重点实验室开展博士研究，导师为郑乾和潘纲。
 
 ## 教育经历
 {: #education }
 
-教育经历整理中。
+{% include education.html %}
 
-{% comment %}
-可以把上一行换为自己的教育经历，最近的放在最前。
-- **起止年月**　学校名称 · 专业 · 学位
-{% endcomment %}
+{% include publications.html %}
 
 ## 近期动态
 {: #news }
 
 - **2026 年 11 月**　完成了个人主页的中英文初稿。
-
-{% include publications.html %}
 
 ## 项目
 {: #projects }

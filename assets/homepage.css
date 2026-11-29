@@ -40,6 +40,28 @@ a:focus-visible, section:focus-visible { outline: 2px solid #14689a; outline-off
 .skip-link { position: absolute; left: 1rem; top: -6rem; z-index: 1; padding: .5rem 1rem; background: #fff; }
 .skip-link:focus { top: .5rem; }
 #content h2 { line-height: 1.25; }
+.education-list { list-style: none; padding: 0; margin: 0 0 2rem; }
+.education-list li {
+  display: grid;
+  grid-template-columns: 4rem minmax(0, 1fr);
+  align-items: start;
+  gap: 1rem;
+}
+.education-list li + li { margin-top: 1.2rem; }
+.institution-logo {
+  width: 4rem;
+  height: 4rem;
+  box-sizing: border-box;
+  padding: .25rem;
+  object-fit: contain;
+  border-radius: .35rem;
+  background-color: #fff;
+}
+.education-list h3 { margin: 0; font-size: 1.16rem; line-height: 1.25; }
+.education-list p { margin: .1rem 0 0; line-height: 1.4; }
+.education-dates { color: #536474; font-size: .94rem; font-variant-numeric: tabular-nums; }
+.publications .original-title { font-style: italic; }
+.publications .author strong { font-weight: 700; }
 .theme-credit { margin-top: 2.2rem; font-size: .875rem; }
 .publications .pub-row > .col-sm-9 { min-width: 0; overflow-wrap: anywhere; }
 .publications .pub-row > .col-sm-9:only-child { padding-left: 0; }
@@ -58,6 +80,7 @@ a:focus-visible, section:focus-visible { outline: 2px solid #14689a; outline-off
   body { background: #20212b; color: #dadbdf; }
   a { color: #60c0ec; }
   a:hover { color: #a3deff; }
+  .education-dates { color: #b8c4d1; }
   .language-switch a[aria-current="page"] { color: #81cefa; }
   .skip-link { background: #20212b; }
 }

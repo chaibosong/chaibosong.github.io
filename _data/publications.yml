@@ -1,16 +1,14 @@
-# 两种语言共用此列表。把 main: [] 改为 main: 后，按下面的缩进添加论文。
-# title 填论文原题。title_zh 和 title_en 为可选译名，缺省时展示原题。
-main: []
-#   - title: "Original paper title"
-#     title_zh: "论文的中文译名"
-#     authors: "作者列表"
-#     conference: "期刊或会议名称，年份"
-#     conference_short: "会议简称"
-#     image: "assets/img/paper.jpg"
-#     pdf: "assets/files/paper.pdf"
-#     code: "https://github.com/OWNER/REPOSITORY"
-#     page: "https://example.org/project/"
-#     doi: "https://doi.org/替换为真实DOI"
-#     bibtex: "assets/files/paper.bib"
-#     notes_zh: "中文备注"
-#     notes_en: "English note"
+# 中英文页面共用此列表。添加论文时，在 main 下按同样的缩进另起一条。
+main:
+  - title: "Spiking Point Transformer for Point Cloud Classification"
+    title_lang: en
+    title_zh: "面向点云分类的脉冲点云 Transformer"
+    authors: "Peixi Wu<sup>*</sup>, <strong>Bosong Chai</strong><sup>*</sup>, Hebei Li, Menghua Zheng, Yansong Peng, Zeyu Wang, Xuan Nie, Yueyi Zhang, Xiaoyan Sun"
+    conference: "Proceedings of the AAAI Conference on Artificial Intelligence, vol. 39, no. 20, pp. 21563–21571 (2025)."
+    conference_zh: "第 39 届 AAAI 人工智能会议（2025），第 39 卷第 20 期，第 21563–21571 页。"
+    url: "https://ojs.aaai.org/index.php/AAAI/article/view/35459"
+    pdf: "https://ojs.aaai.org/index.php/AAAI/article/download/35459/37614"
+    doi: "https://doi.org/10.1609/aaai.v39i20.35459"
+    code: "https://github.com/PeppaWu/SPT"
+    notes_zh: "* 两位作者贡献相同。"
+    notes_en: "* Equal contribution."

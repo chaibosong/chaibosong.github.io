@@ -3,7 +3,7 @@ zh-CN:
   language: 选择语言
   profile_links: 个人链接
   cv: 个人简历
-  publications: 代表性论文
+  publications: 发表论文
   empty_publications: 论文清单整理中。
   code: 代码
   project_page: 项目页
@@ -13,7 +13,7 @@ en:
   language: Choose a language
   profile_links: Profile links
   cv: CV
-  publications: Selected publications
+  publications: Publications
   empty_publications: The publication list is being prepared.
   code: Code
   project_page: Project page

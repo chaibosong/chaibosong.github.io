@@ -10,6 +10,7 @@
   <ol class="bibliography">
     {% for paper in papers %}
     {% assign paper_title = paper[title_key] | default: paper.title %}
+    {% assign title_url = paper.url | default: paper.pdf %}
     {% assign venue = paper[venue_key] | default: paper.conference %}
     {% assign notes = paper[notes_key] | default: paper.notes %}
     <li>
@@ -21,7 +22,8 @@
         </div>
         {% endif %}
         <div class="col-sm-9">
-          <div class="title">{% if paper.pdf %}<a href="{{ paper.pdf | escape }}">{{ paper_title | escape }}</a>{% else %}{{ paper_title | escape }}{% endif %}</div>
+          <div class="title">{% if title_url %}<a href="{{ title_url | escape }}">{{ paper_title | escape }}</a>{% else %}{{ paper_title | escape }}{% endif %}</div>
+          {% if paper.title and paper_title != paper.title %}<div class="original-title"{% if paper.title_lang %} lang="{{ paper.title_lang | escape }}"{% endif %}>{{ paper.title | escape }}</div>{% endif %}
           {% if paper.authors %}<div class="author">{{ paper.authors }}</div>{% endif %}
           {% if venue %}<div class="periodical"><em>{{ venue }}</em></div>{% endif %}
           <div class="links">
