@@ -1,3 +1,19 @@
+// Load the visitor counter only on the public homepage, never during local preview.
+(() => {
+  const widget = document.querySelector("[data-visitor-host]");
+  if (!widget || location.hostname !== widget.dataset.visitorHost) return;
+  const image = widget.querySelector("img[data-src]");
+  image.addEventListener("error", () => {
+    widget.querySelector(".visitor-map-link").hidden = true;
+    const note = widget.querySelector(".visitor-map-note");
+    note.textContent = "Visitor map is temporarily unavailable.";
+    note.hidden = false;
+  }, {once: true});
+  image.src = image.dataset.src;
+  widget.querySelector(".visitor-map-link").hidden = false;
+  widget.querySelector(".visitor-map-note").hidden = true;
+})();
+
 (() => {
   const index = document.querySelector(".section-index");
   if (!index) return;

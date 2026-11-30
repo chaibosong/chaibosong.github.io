@@ -35,16 +35,18 @@
       <p class="profile-detail">{% if author.affiliation_link %}<a href="{{ author.affiliation_link | escape }}">{{ author.affiliation | escape }}</a>{% else %}{{ author.affiliation | escape }}{% endif %}</p>
       {% endif %}
       {% if author.email %}<p class="profile-detail"><a href="mailto:{{ author.email | escape }}">{{ author.email | escape }}</a></p>{% endif %}
-      {% if author.github or author.scholar or author.cv %}
+      {% if author.github or author.scholar or author.orcid or author.cv %}
       <nav class="profile-links" aria-label="{{ ui.profile_links }}">
         {% if author.github %}<a href="https://github.com/{{ author.github | escape }}">GitHub</a>{% endif %}
         {% if author.scholar %}<a href="{{ author.scholar | escape }}">Google Scholar</a>{% endif %}
+        {% if author.orcid %}<a href="{{ author.orcid | escape }}" aria-label="ORCID profile">ORCID</a>{% endif %}
         {% if author.cv %}<a href="{{ author.cv | escape }}">{{ ui.cv }}</a>{% endif %}
       </nav>
       {% endif %}
     </header>
     <section id="content" role="main" tabindex="-1">
       {{ content }}
+      {% include visitors.html %}
     </section>
   </div>
 </body>

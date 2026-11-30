@@ -9,13 +9,17 @@
 | 英文简介、Award 获奖记录和章节顺序 | `_pages/en.md` |
 | 可滚动的 News 动态 | `_data/news.yml` |
 | 教育经历、研究助理经历和单位标志 | `_data/education.yml` |
-| 署名、单位、照片、邮箱、简历 | `_config.yml` |
+| 署名、单位、照片、邮箱、简历、Google Scholar 和 ORCID 链接 | `_config.yml` |
+| Google Scholar 引用次数、h-index、i10-index 快照 | `_data/research_metrics.yml` |
+| MapMyVisitors 访客地图图片地址、统计页地址 | `_config.yml` 中的 `visitors` |
 | 论文、架构图、PDF 和代码链接 | `_data/publications.yml` |
 | 已授权专利、发明人、授权公告号、首次公开日期和授权日期 | `_data/patents.yml` |
 | 期刊、会议类型和有出处的分区、等级、影响因子 | `_data/venue_metrics.yml` |
 | 顶部导航的名称和顺序、按钮文字 | `_data/ui.yml` |
 
 添加动态时，在 `_data/news.yml` 顶部复制一个条目，填写日期、显示用日期和英文正文。正文支持 Markdown 链接。个人照片直接引用仓库顶层的 `20261120121755_85_441.jpg`，按原图比例完整显示。以后更换照片时，在 `_config.yml` 中修改图片路径和原始宽高。
+
+Biography 中的「20 余篇」论文总量按本人提供的信息表述，不由当前展示的论文条目数推算。期刊审稿经历也融入 Biography，不另设 Service 栏目，不表示编委身份。引用指标来自本人于 2026-11-30 提供的 Google Scholar 截图（354 次引用、h-index 11、i10-index 13），Biography 简写为 300+ citations、h-index 11、i10-index 13，Google Scholar 链接提示说明记录月份；点击可查看最新数据，不自动更新。左侧 ORCID 链接为 `https://orcid.org/my-orcid?orcid=0000-0002-7554-0373`。
 
 News 中的论文作者身份优先写 `Co-first author` 或 `Corresponding author`，不再重复作者位次；其他作者才写具体位次。硕士毕业动态为 June 2023；2023 年兰大黄河论坛动态使用用户指定的[国际在线电脑版专题报道](https://news.cri.cn/n/20231215/d54d2729-ddf8-44e3-88f8-6df3e8a7b789.html)，包含论坛现场照片和参会人员合照。英文名称参照兰州大学资源环境学院[2024 届官方英文公告](https://geoscience.lzu.edu.cn/info/1102/7060.htm)中的 `Lanzhou University Young Scholars "Yellow River Forum"`，参加年份保留 2023；名称来源不作为 2023 年参会证明。
 
@@ -50,6 +54,8 @@ main:
 将示例替换为实际资料。没有配图或链接时可以省略相应字段。
 
 ## 本地预览和发布
+
+访客地图使用与参考主页相同的 MapMyVisitors，已为 `https://chaibosong.github.io/` 创建独立地图，统计页为 `https://mapmyvisitors.com/web/1c9rx`。图片和统计页地址保存在 `_config.yml` 的 `visitors.map_image_url`、`visitors.statistics_url`。本地预览使用 `assets/img/visitors-map-preview.png` 这一官方地图快照，不向统计服务发送计数请求；发布后仅在 `chaibosong.github.io` 域名下加载实时地图。访客计数从接入后开始，不代表上线以来的全部历史流量。
 
 双击 `_site/index.html` 可以查看已经生成的主页。要在修改源码时同步预览，在装有 Ruby 和 Bundler 的电脑上，从本文件夹运行 `bundle install`，再运行 `bundle exec jekyll serve`，打开终端显示的本地网址。
 

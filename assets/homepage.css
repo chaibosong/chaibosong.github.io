@@ -85,8 +85,13 @@ a:focus-visible, section:focus-visible, .news-panel:focus-visible, .publication-
 .skip-link { position: absolute; left: 1rem; top: -6rem; z-index: 1; padding: .5rem 1rem; background: #fff; }
 .skip-link:focus { top: .5rem; }
 #content h2 { line-height: 1.25; }
-#about-me + p { text-align: justify; text-align-last: left; }
+#publications.publications-heading { margin-bottom: 1rem; }
+#about-me + p, #about-me + p + p { text-align: justify; text-align-last: left; }
 #content > #award { margin-top: 2.5rem; }
+.visitor-map { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid #dce4e9; text-align: center; }
+.visitor-map-link:not([hidden]) { display: block; max-width: 25rem; margin: 0 auto; }
+.visitor-map img { display: block; width: 100%; height: auto; }
+.visitor-map-note { margin: 0; color: #536474; font-size: .94rem; }
 .award-entry + .award-entry { margin-top: 1.5rem; }
 .award-entry h3 { margin: 0 0 .35rem; font-size: 1.16rem; line-height: 1.35; }
 .award-entry p { margin: .25rem 0; }
@@ -278,6 +283,8 @@ a:focus-visible, section:focus-visible, .news-panel:focus-visible, .publication-
   .lab-name { color: #86d8cd; }
   .publications .title a { color: #75c6ed; }
   .publication-group-title { color: #cad2df; border-color: #394351; }
+  .visitor-map { border-color: #394351; }
+  .visitor-map-note { color: #b8c4d1; }
   .education-dates, .news-list time, .patent-meta, .award-meta { color: #b8c4d1; }
   .news-panel, .publication-panel { --scroll-thumb: #92a6ba; --scroll-track: #343b48; }
   .skip-link { background: #20212b; }
