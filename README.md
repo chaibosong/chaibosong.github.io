@@ -11,7 +11,7 @@
 | 教育经历、研究助理经历和单位标志 | `_data/education.yml` |
 | 署名、单位、照片、邮箱、简历 | `_config.yml` |
 | 论文、架构图、PDF 和代码链接 | `_data/publications.yml` |
-| 已授权专利、发明人、授权公告号和日期 | `_data/patents.yml` |
+| 已授权专利、发明人、授权公告号、首次公开日期和授权日期 | `_data/patents.yml` |
 | 期刊、会议类型和有出处的分区、等级、影响因子 | `_data/venue_metrics.yml` |
 | 顶部导航的名称和顺序、按钮文字 | `_data/ui.yml` |
 
