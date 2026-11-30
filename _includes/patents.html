@@ -1,0 +1,11 @@
+{% if site.data.patents.size > 0 %}
+<ol class="patent-list" aria-labelledby="patents">
+  {% for patent in site.data.patents %}
+  <li id="{{ patent.number | downcase | escape }}">
+    <div class="title"><a href="{{ patent.url | escape }}">{{ patent.title | escape }}</a>{% if patent.language %} (<strong class="language-note">in {{ patent.language | escape }}</strong>){% endif %}</div>
+    <div class="author">{{ patent.inventors }}</div>
+    <p class="patent-meta">{{ patent.number | escape }} · Granted <time datetime="{{ patent.grant_date | escape }}">{{ patent.grant_date | date: "%b %-d, %Y" }}</time> · {{ patent.assignee | escape }}</p>
+  </li>
+  {% endfor %}
+</ol>
+{% endif %}

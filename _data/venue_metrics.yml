@@ -4,6 +4,17 @@ ccf_year: 2026
 ccf_catalogue: "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F"
 jcr_table: "https://uefiscdi.gov.ro/resource-832709-JCR-2025.iunie-2026.site.pdf"
 venues:
+  "J. BUAA":
+    kind: Journal
+    index: EI
+    core: PKU Core
+    core_description: Peking University Chinese Core Journals catalogue
+    core_source: "https://bhxb.buaa.edu.cn/bhzk/news/qikanjianjie.htm"
+  "J. XUPT":
+    kind: Journal
+    core: CSTPCD
+    core_description: Chinese Science and Technology Core Journals
+    core_source: "https://xayd.cbpt.cnki.net/portal/journal/portal/client/news/b6520e80acc649ff3b2bf4eaedb05b82"
   ACM MM:
     kind: Conference
     ccf: A

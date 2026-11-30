@@ -137,6 +137,20 @@ a:focus-visible, section:focus-visible, .news-panel:focus-visible { outline: 2px
 .education-meta { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 1rem; }
 .education-note { font-size: .95rem; }
 .education-dates { color: #536474; font-size: .94rem; font-variant-numeric: tabular-nums; }
+.publication-group + .publication-group { margin-top: 2rem; }
+.publication-group-title {
+  margin: 0 0 1.25rem;
+  padding-bottom: .45rem;
+  border-bottom: 1px solid #dce4e9;
+  color: #405467;
+  font-size: 1.2rem;
+  line-height: 1.3;
+}
+.patent-list { list-style: none; margin: 0; padding: 0; }
+.patent-list > li + li { margin-top: 1.35rem; }
+.patent-list .title { font-weight: 700; }
+.publications .language-note { font-weight: 700; }
+.patent-meta { margin: .2rem 0 0; color: #536474; font-size: .94rem; }
 .publications .pub-row.with-media {
   display: grid;
   grid-template-columns: 9.5rem minmax(0, 1fr);
@@ -172,7 +186,6 @@ a:focus-visible, section:focus-visible, .news-panel:focus-visible { outline: 2px
 }
 .publications .title a { color: #1477a5; }
 .publications .author strong { font-weight: 700; }
-.theme-credit { margin-top: 2.2rem; font-size: .875rem; }
 .publications .pub-row > .col-sm-9 { min-width: 0; overflow-wrap: anywhere; }
 .publications .pub-row > .col-sm-9:only-child { padding-left: 0; }
 .publications .links { display: flex; align-items: center; flex-wrap: wrap; gap: .35rem; margin-top: .25rem; }
@@ -240,7 +253,8 @@ a:focus-visible, section:focus-visible, .news-panel:focus-visible { outline: 2px
   a:hover { color: #a3deff; }
   .lab-name { color: #86d8cd; }
   .publications .title a { color: #75c6ed; }
-  .education-dates, .news-list time { color: #b8c4d1; }
+  .publication-group-title { color: #cad2df; border-color: #394351; }
+  .education-dates, .news-list time, .patent-meta { color: #b8c4d1; }
   .news-panel { --scroll-thumb: #92a6ba; --scroll-track: #343b48; }
   .skip-link { background: #20212b; }
   .venue-tag.kind-journal { background: #213d37; color: #b4eadc; }

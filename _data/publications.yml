@@ -49,6 +49,22 @@ main:
     image_width: 3072
     image_height: 1496
 
+  - title: "Large-Scale Multi-Agent Reinforcement Learning with Observation Reshaping and Curriculum"
+    title_zh: "融合观测重塑与课程学习的大规模多智能体深度强化学习框架"
+    authors: "Gengfeng Zheng, Xin Zhang, Quan Zhang, Wei Pan, <strong>Bosong Chai</strong>, Qingsong Yao"
+    conference: "Journal of Beijing University of Aeronautics and Astronautics, online first, April 2, 2026 (<strong class='language-note'>in Chinese</strong>)."
+    conference_short: "J. BUAA"
+    url: "https://bhxb.buaa.edu.cn/bhzk/cn/article/doi/10.13700/j.bh.1001-5965.2025.0548"
+    pdf: "https://bhxb.buaa.edu.cn/bhzk/cn/article/pdf/preview/10.13700/j.bh.1001-5965.2025.0548.pdf"
+    doi: "https://doi.org/10.13700/j.bh.1001-5965.2025.0548"
+    bibtex: "assets/files/zheng-buaa-2026.bib"
+    image: "assets/img/publications/rl-framework.png"
+    image_alt: "Original framework figure for large-scale multi-agent reinforcement learning with observation reshaping and curriculum learning."
+    image_caption: "Fig. 2. A large-scale multi-agent curriculum learning algorithm model based on RNN."
+    image_source: "https://bhxb.buaa.edu.cn/bhzk/cn/article/pdf/preview/10.13700/j.bh.1001-5965.2025.0548.pdf#page=7"
+    image_width: 988
+    image_height: 548
+
   - title: "Efficient Spiking Point Mamba for Point Cloud Analysis"
     authors: "Peixi Wu<sup>*</sup>, <strong>Bosong Chai</strong><sup>*</sup>, Menghua Zheng, Wei Li, Zhangchi Hu, Jie Chen, Zheyu Zhang, Hebei Li, Xiaoyan Sun"
     conference: "Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV), pp. 26393–26403 (2025)."
@@ -151,3 +167,12 @@ main:
     image_source: "https://ieeexplore.ieee.org/ielx7/7361/10558706/10517355/graphical_abstract/jsen-gagraphic-3393750.jpg"
     image_width: 660
     image_height: 295
+
+  - title: "Data fusion object detection network based on bidirectional feature pyramid"
+    title_zh: "基于双向特征金字塔的数据融合目标检测网络"
+    authors: "Haojun Zhang, Jianfeng Guo, Jinzhong Zhang, <strong>Bosong Chai</strong>, Shimeng Hou, Xuecheng Zhang"
+    conference: "Journal of Xi’an University of Posts and Telecommunications, vol. 28, no. 1, pp. 92–103 (2023, <strong class='language-note'>in Chinese</strong>)."
+    conference_short: "J. XUPT"
+    url: "https://xayd.cbpt.cnki.net/portal/journal/portal/client/paper/d64b1f7499feb520a00ca0c87f0b5507"
+    doi: "https://doi.org/10.13682/j.issn.2095-6533.2023.01.011"
+    bibtex: "assets/files/zhang-xupt-2023.bib"

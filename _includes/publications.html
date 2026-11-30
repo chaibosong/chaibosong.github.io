@@ -1,13 +1,13 @@
 {% assign ui = site.data.ui %}
 {% assign papers = site.data.publications.main %}
 {% assign metrics = site.data.venue_metrics %}
-{% if papers.size > 0 %}
-<h2 id="publications" class="publications-heading">{{ ui.publications }}</h2>
-<div class="publications">
-  <ol class="bibliography">
+{% assign conference_entries = "" %}
+{% assign journal_entries = "" %}
+{% assign other_entries = "" %}
     {% for paper in papers %}
     {% assign title_url = paper.url | default: paper.pdf %}
     {% assign venue = metrics.venues[paper.conference_short] %}
+    {% capture entry %}
     <li id="{{ paper.title | slugify | escape }}">
       <div class="pub-row{% if paper.image or paper.conference_short %} with-media{% endif %}">
         <div class="col-sm-9">
@@ -17,6 +17,7 @@
           {% if venue.kind %}
           <div class="venue-tags" role="group" aria-label="Publication type and venue metrics">
             <span class="venue-tag kind-{{ venue.kind | downcase }}">{{ venue.kind }}{% if venue.index %} · {{ venue.index }}{% endif %}</span>
+            {% if venue.core %}<a class="venue-tag grade" href="{{ venue.core_source | escape }}" title="{{ venue.core_description | escape }}">{{ venue.core }}</a>{% endif %}
             {% if venue.ccf %}<a class="venue-tag grade" href="{{ metrics.ccf_catalogue | escape }}#page={{ venue.ccf_page }}" title="CCF {{ metrics.ccf_year }}, seventh edition">CCF {{ venue.ccf }}</a>{% endif %}
             {% if venue.caa %}<a class="venue-tag grade" href="{{ venue.caa_source | escape }}" title="Chinese Association of Automation · {{ venue.caa_year }} conference directory">CAA {{ venue.caa }}</a>{% endif %}
             {% if venue.cas_zone %}<a class="venue-tag cas" href="{{ venue.cas_source | escape }}" title="Chinese Academy of Sciences journal ranking, {{ metrics.cas_year }} · {{ venue.cas_subject | escape }}">CAS Zone {{ venue.cas_zone }}</a>{% endif %}
@@ -51,10 +52,42 @@
         {% endif %}
       </div>
     </li>
+    {% endcapture %}
+    {% case venue.kind %}
+      {% when "Conference" %}
+        {% assign conference_entries = conference_entries | append: entry %}
+      {% when "Journal" %}
+        {% assign journal_entries = journal_entries | append: entry %}
+      {% else %}
+        {% assign other_entries = other_entries | append: entry %}
+    {% endcase %}
     {% endfor %}
-  </ol>
+
+<h2 id="publications" class="publications-heading">{{ ui.publications }}</h2>
+<div class="publications">
+  {% if papers.size == 0 %}
+  <p>{{ ui.empty_publications }}</p>
+  {% endif %}
+  {% if conference_entries != empty %}
+  <div class="publication-group">
+    <h3 id="conference-papers" class="publication-group-title">Conference Papers</h3>
+    <ol class="bibliography" aria-labelledby="conference-papers">{{ conference_entries }}</ol>
+  </div>
+  {% endif %}
+  {% if journal_entries != empty %}
+  <div class="publication-group">
+    <h3 id="journal-articles" class="publication-group-title">Journal Articles</h3>
+    <ol class="bibliography" aria-labelledby="journal-articles">{{ journal_entries }}</ol>
+  </div>
+  {% endif %}
+  {% if other_entries != empty %}
+  <div class="publication-group">
+    <h3 id="other-publications" class="publication-group-title">Other Publications</h3>
+    <ol class="bibliography" aria-labelledby="other-publications">{{ other_entries }}</ol>
+  </div>
+  {% endif %}
+  <div class="publication-group">
+    <h3 id="patents" class="publication-group-title">Patents</h3>
+    {% include patents.html %}
+  </div>
 </div>
-{% else %}
-<h2 id="publications">{{ ui.publications }}</h2>
-<p>{{ ui.empty_publications }}</p>
-{% endif %}

@@ -11,6 +11,7 @@
 | 教育经历、研究助理经历和单位标志 | `_data/education.yml` |
 | 署名、单位、照片、邮箱、简历 | `_config.yml` |
 | 论文、架构图、PDF 和代码链接 | `_data/publications.yml` |
+| 已授权专利、发明人、授权公告号和日期 | `_data/patents.yml` |
 | 期刊、会议类型和有出处的分区、等级、影响因子 | `_data/venue_metrics.yml` |
 | 顶部导航的名称和顺序、按钮文字 | `_data/ui.yml` |
 
@@ -22,7 +23,7 @@
 
 共同第一作者姓名后加 `<sup>*</sup>`，在该条目填写 `equal_contribution: true`，页面会统一显示 *\* Equal contribution.*。通讯作者用 † 单独标注。
 
-论文的 `conference_short` 对应 `_data/venue_metrics.yml` 里的期刊或会议简称。点击论文旁的指标标签可以打开对应来源。目前采用 2025 年中科院大类分区、2025 年 JIF 和 JCR 学科分区，以及 2026 年发布的 CCF 第七版目录。
+论文的 `conference_short` 对应 `_data/venue_metrics.yml` 里的期刊或会议简称。页面按该条目的 `kind: Conference` 或 `kind: Journal` 自动归入 Conference Papers 或 Journal Articles。点击论文旁的指标标签可以打开对应来源。目前采用 2025 年中科院大类分区、2025 年 JIF 和 JCR 学科分区，以及 2026 年发布的 CCF 第七版目录。
 
 CIS-RAM 的 `CAA B` 对应中国自动化学会推荐国际学术会议 B 类，见 2024 年目录第 13 页。[中国自动化学会推荐学术会议目录](https://www.caa.org.cn/Uploads/image/file/20260129/20260129160146_77907.pdf#page=13)
 
