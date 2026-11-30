@@ -85,7 +85,7 @@ a:focus-visible, section:focus-visible, .news-panel:focus-visible { outline: 2px
 .skip-link { position: absolute; left: 1rem; top: -6rem; z-index: 1; padding: .5rem 1rem; background: #fff; }
 .skip-link:focus { top: .5rem; }
 #content h2 { line-height: 1.25; }
-#content > #challenge, #content > #award { margin-top: 2.5rem; }
+#content > #award { margin-top: 2.5rem; }
 .lab-name { color: #006d67; font-weight: 700; }
 .news-panel {
   --scroll-thumb: #758b9e;
@@ -221,18 +221,12 @@ a:focus-visible, section:focus-visible, .news-panel:focus-visible { outline: 2px
   .section-index-links { width: 100%; max-width: 32rem; justify-content: space-between; gap: 0 .25rem; }
   .section-index-link { font-size: clamp(.88rem, 3.85vw, 1rem); }
 }
-@media (max-width: 510px) {
-  :root { --section-index-height: 5rem; }
-  .section-index-links { display: grid; grid-template-columns: repeat(3, minmax(max-content, 1fr)); }
-  .section-index-link { min-height: 2.5rem; justify-content: center; }
-  .section-index-link::after { inset-inline: 14%; }
-}
 @media (max-width: 600px) {
   .education-meta { display: block; }
 }
 @media screen {
-  /* Let the final headings scroll below the sticky navigation when opened by link. */
-  #content:has(> #challenge:target, > #award:target) {
+  /* Let the final heading scroll below the sticky navigation when opened by link. */
+  #content:has(> #award:target) {
     padding-bottom: max(2rem, calc(100vh - var(--section-index-height) - 4rem));
   }
 }

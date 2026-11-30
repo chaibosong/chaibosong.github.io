@@ -32,8 +32,5 @@ My research interests include brain-inspired computing, post-training of large m
 
 {% include publications.html %}
 
-## Challenge
-{: #challenge }
-
 ## Award
 {: #award }
