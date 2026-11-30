@@ -7,7 +7,7 @@ lang: en
 ## Biography
 {: #about-me }
 
-I am **Bosong Chai**, a Ph.D. Candidate in the College of Computer Science and Technology at Zhejiang University. I conduct my research at the <strong class="lab-name">State Key Laboratory of Brain-Machine Intelligence</strong> under the joint supervision of Qian Zheng and Gang Pan. I received my master’s degree in Software Engineering from the School of Software at Northwestern Polytechnical University and my Bachelor of Science degree from the School of Information Science and Engineering at Lanzhou University. I also worked as a Research Assistant at the Institute for Infocomm Research (I²R), A*STAR, Singapore, under the supervision of Weimin Huang. My research interests include brain-inspired computing, post-training of large models, spiking neural networks, and computer vision.
+I am **Bosong Chai**, a Ph.D. Candidate in the College of Computer Science and Technology at Zhejiang University. I conduct my research at the <strong class="lab-name">State Key Laboratory of Brain-Machine Intelligence</strong> under the joint supervision of Qian Zheng and Gang Pan. I received my master’s degree in Software Engineering from the School of Software at Northwestern Polytechnical University and my Bachelor of Science degree from the School of Information Science and Engineering at Lanzhou University. I also worked as a Research Assistant at the Institute for Infocomm Research (I²R), A*STAR, Singapore, under the supervision of Weimin Huang. My research interests include brain-inspired computing, large model post-training, spiking neural networks, and computer vision.
 
 ## News
 {: #news }
