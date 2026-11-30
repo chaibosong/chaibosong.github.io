@@ -41,6 +41,18 @@ I am **Bosong Chai** (柴博松, born 1996), a fourth-year Ph.D. Candidate in th
 </div>
 
 <div class="award-entry">
+  <h3>Outstanding Graduate Student</h3>
+  <p>Zhejiang University</p>
+  <p class="award-meta">Academic year 2023–2024</p>
+</div>
+
+<div class="award-entry">
+  <h3>First-Class Academic Scholarship</h3>
+  <p>Northwestern Polytechnical University</p>
+  <p class="award-meta">Academic year 2022–2023</p>
+</div>
+
+<div class="award-entry">
   <h3>National First Prize in the 17th “Challenge Cup” Special Track</h3>
   <p>National College Students’ Extracurricular Academic Science and Technology Competition, “Jiebang Guashuai” Special Track.</p>
   <p>Project · Aoxiang Operations and Maintenance Management Software</p>
