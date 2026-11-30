@@ -55,7 +55,7 @@ I am **Bosong Chai**, a Ph.D. Candidate in the College of Computer Science and T
 <div class="award-entry">
   <h3>Amazon Web Services AI for Good 2022</h3>
   <p><strong>Third Prize</strong> · Remote Sensing Optical Image Object Detection Challenge</p>
-  <p class="award-meta"><time datetime="2022">2022</time> · Prize: RMB 10,000 · <a href="https://challenge.datacastle.cn/v3/news-detail.html?id=180">Link</a></p>
+  <p class="award-meta"><time datetime="2022">2022</time> · <strong>Team Leader</strong> · Prize: RMB 10,000 · <a href="https://challenge.datacastle.cn/v3/news-detail.html?id=180">Link</a></p>
 </div>
 
 <div class="award-entry">
