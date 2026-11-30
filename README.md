@@ -55,13 +55,13 @@ main:
 
 ## 本地预览和发布
 
-访客统计使用 **Live Flag Counter**，只接入一个图片计数器。主页直接显示世界地图，有访客的国家用青绿色高亮，悬停可查看该国访客数量；地图下方显示独立访客数、浏览量和国家数。[实时统计页面](https://liveflagcounter.com/stats/tK2060VI)保留访问时间等详细记录。统计图片以一个不可见的 1 像素元素完成计数，不再展示旗帜列表。
+访客统计使用 **Live Flag Counter**，只接入一个图片计数器。主页直接显示世界地图，有访客的国家使用固定的多色配色，图例列出对应国家，悬停可查看该国访客数量；地图下方显示独立访客数、浏览量和国家数。[实时统计页面](https://liveflagcounter.com/stats/tK2060VI)保留访问时间等详细记录。统计图片以一个不可见的 1 像素元素完成计数，不再展示旗帜列表。
 
 服务端设置为仅统计来源域名 `chaibosong.github.io`，本地预览不增加公开站点的计数。页面只发送一次计数图片请求，不依赖第三方 JavaScript。计数方式为每位访问者只计一次，另行累计浏览量；统计时区为 Asia/Shanghai。新记录从 2026-11-30 切换时开始，旧服务的历史记录没有合并。
 
 地图直接读取实时国家级汇总数据：打开页面后先等待计数图片加载，再请求最新统计；页面处于可见状态时每 30 秒刷新一次，切回页面时也会刷新。API 位于 `https://bosong-visitor-stats.mysticpelican16.chatgpt.site/api/visitors`，只转发公开的国家汇总，使用 `no-store`，不传递访客 IP、Cookie 或登录信息。接口源码保存在 `C:/Users/HP/Desktop/gpt/homepage-visitor-api`，由 Sites 托管；电脑关机不影响。读取汇总不增加浏览量，本地与线上读取同一个接口。
 
-地图下方显示最近成功读取数据的具体时间。接口暂时不可用时保留有效数据并显示 `Last available update`，不会把旧数据标成最新。`assets/visitor-stats.json` 和内嵌地图仅作为备用快照；GitHub Actions 每小时更新该快照。需要更新本地备用快照时运行 `python scripts/update_visitors.py`，再构建主页。新加坡由于在简化地图中没有轮廓，以国家位置圆点表示。
+地图下方显示最近成功读取数据的具体时间。接口暂时不可用时保留有效数据并显示 `Last available update`，不会把旧数据标成最新。`assets/visitor-stats.json` 和内嵌地图仅作为备用快照；GitHub Actions 每小时更新该快照。需要更新本地备用快照时运行 `python scripts/update_visitors.py`，再构建主页。新加坡由于在简化地图中没有轮廓，以国家位置圆点表示。国家颜色保存在 `_data/visitor_colors.json`，采用 12 色配色；未访问国家保持浅灰色。
 
 国家由服务商根据访问者的公网 IP 识别；使用代理时显示的是代理出口所在国家，并不代表访客的实际位置。本方案展示国家级统计，不提供精确城市定位。[管理入口](https://liveflagcounter.com/edit/tK2060VI)需要创建时生成的私人编辑密钥；不要将密钥加入源码仓库。
 

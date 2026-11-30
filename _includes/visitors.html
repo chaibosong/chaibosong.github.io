@@ -9,11 +9,17 @@
       <desc id="visitor-world-desc">Countries with recorded visitors are highlighted in teal. Locations are approximate at country level.</desc>
       {% for entry in site.data.world_map.paths %}
       {% assign code = entry[0] %}{% assign shape = entry[1] %}{% assign country = stats.countries | where: "code", code | first %}
-      <path class="visitor-country{% if country.visitors > 0 %} is-visited{% endif %}" data-country="{{ code }}" data-name="{{ shape.name | escape }}" d="{{ shape.path }}"><title>{{ shape.name | escape }}{% if country.visitors > 0 %} · {{ country.visitors }} visitor{% if country.visitors != 1 %}s{% endif %}{% endif %}</title></path>
+      <path class="visitor-country{% if country.visitors > 0 %} is-visited{% endif %}" data-country="{{ code }}" data-name="{{ shape.name | escape }}" data-color="{{ site.data.visitor_colors[code] }}" style="--visitor-color: {{ site.data.visitor_colors[code] }}" d="{{ shape.path }}"><title>{{ shape.name | escape }}{% if country.visitors > 0 %} · {{ country.visitors }} visitor{% if country.visitors != 1 %}s{% endif %}{% endif %}</title></path>
       {% endfor %}
       {% assign singapore = stats.countries | where: "code", "SG" | first %}
-      <circle class="visitor-country visitor-country-marker{% if singapore.visitors > 0 %} is-visited{% endif %}" data-country="SG" data-name="Singapore" cx="680.92" cy="281.51" r="3.5"><title>Singapore{% if singapore.visitors > 0 %} · {{ singapore.visitors }} visitor{% if singapore.visitors != 1 %}s{% endif %}{% endif %}</title></circle>
+      <circle class="visitor-country visitor-country-marker{% if singapore.visitors > 0 %} is-visited{% endif %}" data-country="SG" data-name="Singapore" data-color="{{ site.data.visitor_colors.SG }}" style="--visitor-color: {{ site.data.visitor_colors.SG }}" cx="680.92" cy="281.51" r="4"><title>Singapore{% if singapore.visitors > 0 %} · {{ singapore.visitors }} visitor{% if singapore.visitors != 1 %}s{% endif %}{% endif %}</title></circle>
     </svg>
+    <div class="visitor-map-legend" aria-label="Visitor countries">
+      {% assign legend_countries = stats.countries | sort: "name" %}
+      {% for country in legend_countries %}{% if country.visitors > 0 %}
+      <span class="visitor-legend-item"><i aria-hidden="true" style="background-color: {{ site.data.visitor_colors[country.code] | default: '#8c88a8' }}"></i>{{ country.name | escape }}</span>
+      {% endif %}{% endfor %}
+    </div>
     <div class="visitor-map-summary" aria-label="Visitor totals">
       <span><strong data-visitor-total="visitors">{{ stats.totals.visitors }}</strong> <span data-visitor-label="visitors">visitor{% if stats.totals.visitors != 1 %}s{% endif %}</span></span>
       <span><strong data-visitor-total="pageviews">{{ stats.totals.pageviews }}</strong> <span data-visitor-label="pageviews">view{% if stats.totals.pageviews != 1 %}s{% endif %}</span></span>

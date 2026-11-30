@@ -29,6 +29,20 @@
       shape.classList.toggle("is-visited", count > 0);
       shape.querySelector("title").textContent = shape.dataset.name + (count > 0 ? ` · ${number.format(count)} visitor${count === 1 ? "" : "s"}` : "");
     }
+    const legend = root.querySelector(".visitor-map-legend");
+    const items = [...countries.values()].filter(country => country.visitors > 0)
+      .sort((a, b) => String(a.name).localeCompare(String(b.name)))
+      .map(country => {
+        const item = document.createElement("span");
+        item.className = "visitor-legend-item";
+        const swatch = document.createElement("i");
+        swatch.setAttribute("aria-hidden", "true");
+        const shape = root.querySelector(`[data-country="${country.code}"]`);
+        swatch.style.backgroundColor = shape?.dataset.color || "#8c88a8";
+        item.append(swatch, document.createTextNode(String(country.name || country.code)));
+        return item;
+      });
+    legend.replaceChildren(...items);
     const labels = {
       visitors: data.totals.visitors === 1 ? "visitor" : "visitors",
       pageviews: data.totals.pageviews === 1 ? "view" : "views",

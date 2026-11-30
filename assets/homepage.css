@@ -105,9 +105,12 @@ a:focus-visible, section:focus-visible, .news-panel:focus-visible, .publication-
 .visitor-map-card { max-width: 34rem; margin: 0 auto; padding: 1rem 1rem .8rem; border: 1px solid #e3ebef; border-radius: 12px; background: linear-gradient(155deg, #fbfdfe, #f5f9fb); }
 .visitor-world { display: block; width: 100%; height: auto; }
 .visitor-country { fill: #d5e1e8; stroke: #fff; stroke-width: .75; stroke-linejoin: round; }
-.visitor-country.is-visited { fill: #168b8b; }
-.visitor-country.is-visited:hover { fill: #086a70; }
+.visitor-country.is-visited { fill: var(--visitor-color, #438fc4); }
+.visitor-country.is-visited:hover { filter: brightness(.88); }
 .visitor-country-marker:not(.is-visited) { visibility: hidden; }
+.visitor-map-legend { display: flex; flex-wrap: wrap; justify-content: center; gap: .35rem 1rem; max-height: 5rem; overflow-y: auto; margin-top: .8rem; color: #61717d; font-size: .8rem; }
+.visitor-legend-item { display: inline-flex; align-items: center; gap: .35rem; white-space: nowrap; }
+.visitor-legend-item i { display: inline-block; width: .55rem; height: .55rem; border-radius: 50%; flex-shrink: 0; }
 .visitor-map-summary { display: flex; justify-content: center; flex-wrap: wrap; gap: .4rem 1.65rem; margin-top: .7rem; padding-top: .7rem; border-top: 1px solid #e0e9ed; color: #61717d; font-size: .9rem; font-variant-numeric: tabular-nums; }
 .visitor-map-summary strong { color: #173b55; font-weight: 600; }
 .visitor-map-note { margin: .7rem 0 0; color: #7a8893; font-size: .78rem; }
@@ -307,8 +310,9 @@ a:focus-visible, section:focus-visible, .news-panel:focus-visible, .publication-
   .visitor-map-note { color: #b8c4d1; }
   .visitor-map-card { border-color: #394351; background: #252b34; }
   .visitor-country { fill: #465463; stroke: #252b34; }
-  .visitor-country.is-visited { fill: #70c9bf; }
-  .visitor-country.is-visited:hover { fill: #a3e4dc; }
+  .visitor-country.is-visited { fill: var(--visitor-color, #438fc4); }
+  .visitor-country.is-visited:hover { filter: brightness(1.2); }
+  .visitor-map-legend { color: #b8c4d1; }
   .visitor-map-summary { border-color: #394351; color: #b8c4d1; }
   .visitor-map-summary strong { color: #e2edf5; }
   .education-dates, .news-list time, .patent-meta, .award-meta { color: #b8c4d1; }
