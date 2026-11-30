@@ -1,13 +1,3 @@
-// Keep the statistics link available if the counter image is blocked.
-// Counting is handled by the image provider, restricted to the public domain.
-(() => {
-  const image = document.querySelector(".visitor-map-image");
-  if (!image) return;
-  const hideImage = () => { image.closest(".visitor-map-link").hidden = true; };
-  image.addEventListener("error", hideImage, {once: true});
-  if (image.complete && image.naturalWidth === 0) hideImage();
-})();
-
 (() => {
   const index = document.querySelector(".section-index");
   if (!index) return;

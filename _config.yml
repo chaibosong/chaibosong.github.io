@@ -22,6 +22,7 @@ visitors:
   hostname: chaibosong.github.io
   image_url: https://liveflagcounter.com/c/tK2060VI.png
   statistics_url: https://liveflagcounter.com/stats/tK2060VI
+  snapshot_url: https://chaibosong.github.io/assets/visitor-stats.json
 
 include:
   - _pages
@@ -32,6 +33,7 @@ exclude:
   - Gemfile.lock
   - "978-981-96-6951-6_20.pdf"
   - vendor/
+  - scripts/
 markdown: kramdown
 kramdown:
   input: GFM

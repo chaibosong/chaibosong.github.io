@@ -1,0 +1,16 @@
+{
+  "updated_at": "2026-11-30T11:11:37+00:00",
+  "totals": {
+    "visitors": 1,
+    "pageviews": 7,
+    "countries": 1
+  },
+  "countries": [
+    {
+      "code": "JP",
+      "name": "Japan",
+      "visitors": 1,
+      "pageviews": 7
+    }
+  ]
+}

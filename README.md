@@ -55,22 +55,23 @@ main:
 
 ## 本地预览和发布
 
-访客统计使用 **Live Flag Counter**，只接入一个图片计数器。主页显示访问国家、独立访客数和浏览量；点击下方链接可查看世界地图、访问时间和统计详情：[统计页面](https://liveflagcounter.com/stats/tK2060VI)。图片和统计页地址保存在 `_config.yml` 的 `visitors.image_url`、`visitors.statistics_url`。即使图片加载失败，统计详情链接仍会显示。
+访客统计使用 **Live Flag Counter**，只接入一个图片计数器。主页直接显示世界地图，有访客的国家用青绿色高亮，悬停可查看该国访客数量；地图下方显示独立访客数、浏览量和国家数。[实时统计页面](https://liveflagcounter.com/stats/tK2060VI)保留访问时间等详细记录。统计图片以一个不可见的 1 像素元素完成计数，不再展示旗帜列表。
 
-服务端设置为仅统计来源域名 `chaibosong.github.io`，本地预览显示同一组件但不增加公开站点的计数。页面通过图片原生加载统计，不依赖第三方 JavaScript，也不重复加载计数请求。计数方式为每位访问者只计一次，另行累计浏览量；统计时区为 Asia/Shanghai。新记录从 2026-11-30 切换时开始，旧服务的历史记录没有合并。
+服务端设置为仅统计来源域名 `chaibosong.github.io`，本地预览不增加公开站点的计数。页面只发送一次计数图片请求，不依赖第三方 JavaScript。计数方式为每位访问者只计一次，另行累计浏览量；统计时区为 Asia/Shanghai。新记录从 2026-11-30 切换时开始，旧服务的历史记录没有合并。
+
+地图使用真实的国家级汇总快照。`.github/workflows/pages.yml` 在每次推送、手动运行及每小时第 17 分钟调用 `scripts/update_visitors.py`，读取公开统计 API 后重新部署。GitHub 定时任务可能延迟；页面显示快照日期，并提供实时统计入口。本地预览与线上均读取 `assets/visitor-stats.json`；本地联网时还会加载线上最新快照，离线时保留本地地图。需要手动更新本地快照时运行 `python scripts/update_visitors.py`，再构建主页。公开仓库长期无活动时 GitHub 可能停用定时任务，可在 Actions 中重新启用。
 
 国家由服务商根据访问者的公网 IP 识别；使用代理时显示的是代理出口所在国家，并不代表访客的实际位置。本方案展示国家级统计，不提供精确城市定位。[管理入口](https://liveflagcounter.com/edit/tK2060VI)需要创建时生成的私人编辑密钥；不要将密钥加入源码仓库。
 
 双击 `_site/index.html` 可以查看已经生成的主页。要在修改源码时同步预览，在装有 Ruby 和 Bundler 的电脑上，从本文件夹运行 `bundle install`，再运行 `bundle exec jekyll serve`，打开终端显示的本地网址。
 
-主页已配置到 [https://chaibosong.github.io/](https://chaibosong.github.io/)。源码仓库为 [chaibosong/chaibosong.github.io](https://github.com/chaibosong/chaibosong.github.io)，[Pages 设置](https://github.com/chaibosong/chaibosong.github.io/settings/pages)从 **main → /(root)** 发布并启用 HTTPS。以后在本文件夹编辑内容，提交并推送到 main，GitHub Pages 会自动更新网页。[查看构建状态](https://github.com/chaibosong/chaibosong.github.io/actions)。
+主页已配置到 [https://chaibosong.github.io/](https://chaibosong.github.io/)。源码仓库为 [chaibosong/chaibosong.github.io](https://github.com/chaibosong/chaibosong.github.io)，[Pages 设置](https://github.com/chaibosong/chaibosong.github.io/settings/pages)的发布来源为 **GitHub Actions**，并启用 HTTPS。以后在本文件夹编辑内容，提交并推送到 main，**Deploy homepage** 工作流会自动更新网页。[查看构建状态](https://github.com/chaibosong/chaibosong.github.io/actions/workflows/pages.yml)。
 
 ## 访问、暂停与恢复主页
 
 - 日常访问：打开 [https://chaibosong.github.io/](https://chaibosong.github.io/)，关掉电脑也不影响网页访问。
-- 暂停公开访问：打开该仓库的 [Settings → Pages](https://github.com/chaibosong/chaibosong.github.io/settings/pages)，在已发布网址旁的菜单中选择 **Unpublish site**。这会撤下网页，保留仓库设置和源码。
-- 恢复访问：确认 **Settings → Pages** 仍从 **main / (root)** 发布，再向 `main` 提交并推送一次修改，GitHub 会重新构建和部署。若只是重新上线，可以使用 `git commit --allow-empty -m "Republish homepage"` 后 `git push`。
-- 暂停期间若再次推送发布分支，可能触发自动重新上线；因此准备恢复前不要向发布分支推送。
+- 暂停公开访问：先打开 [Actions → Deploy homepage](https://github.com/chaibosong/chaibosong.github.io/actions/workflows/pages.yml)，在右上角菜单选择 **Disable workflow**，并取消仍在运行的部署；然后打开 [Settings → Pages](https://github.com/chaibosong/chaibosong.github.io/settings/pages)，选择 **Unpublish site**。这样每小时的地图更新不会自动重新发布网站。
+- 恢复访问：在上述工作流页面选择 **Enable workflow**，然后点击 **Run workflow**，分支选 `main`。Settings → Pages 的发布来源保持 **GitHub Actions**。
 - 取消发布只关闭网页网址，不隐藏公开仓库中的源码。若也需要隐藏个人资料的源文件，需要同时调整仓库可见性。
 - 本地查看不受上线状态影响，仍可双击 `_site/index.html`。
 
@@ -79,6 +80,8 @@ main:
 ## 主题来源
 
 本项目沿用了 Minimal Light 的双栏布局和论文样式。模板和字体各自的许可随源文件保留在 `assets/licenses/` 与 `assets/fonts/`。[上游版本 3786d5d](https://github.com/yaoyao-liu/minimal-light/tree/3786d5d480d2cfb1e384ae83bf43752998d78f80)
+
+访客世界地图的国家轮廓来自 [jsvectormap 1.7.0](https://github.com/themustafaomar/jsvectormap) 的 `dist/maps/world.js`，转换为 `_data/world_map.json`，以站内 SVG 渲染，不加载外部地图库脚本。MIT 许可保存在 `assets/licenses/jsvectormap.txt`。
 
 SPT 架构图取自 Wu、Chai 等人在 AAAI 2025 发表的论文第 3 页 Figure 1。网页保留了完整图例，点击图片可查看细节。[AAAI 正式论文，第 3 页](https://ojs.aaai.org/index.php/AAAI/article/download/35459/37614#page=3)
 
