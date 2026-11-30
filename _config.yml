@@ -23,6 +23,7 @@ exclude:
   - LICENSE
   - Gemfile
   - Gemfile.lock
+  - "978-981-96-6951-6_20.pdf"
   - vendor/
 markdown: kramdown
 kramdown:

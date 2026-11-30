@@ -55,6 +55,17 @@ main:
 
 使用自己的 GitHub 账号新建名为 `登录名.github.io` 的公开仓库，登录名使用小写。把本文件夹里的源码提交到 `main`，在仓库的 **Settings → Pages** 选择 **Deploy from a branch → main → /(root)**。以后将更改推送到这个分支，GitHub Pages 会重建主页。发布完成后，**Visit site** 会给出公开网址。[GitHub Pages 发布说明](https://docs.github.com/zh/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 
+## 访问、暂停与恢复主页
+
+- 日常访问：打开发布后提供的 `https://用户名.github.io/`，关掉电脑也不影响网页访问。
+- 暂停公开访问：打开该仓库的 **Settings → Pages**，在已发布网址旁的菜单中选择 **Unpublish site**。这会撤下网页，保留仓库设置和源码。
+- 恢复访问：确认 **Settings → Pages** 仍从 **main / (root)** 发布，再向 `main` 提交并推送一次修改，GitHub 会重新构建和部署。若只是重新上线，可以使用 `git commit --allow-empty -m "Republish homepage"` 后 `git push`。
+- 暂停期间若再次推送发布分支，可能触发自动重新上线；因此准备恢复前不要向发布分支推送。
+- 取消发布只关闭网页网址，不隐藏公开仓库中的源码。若也需要隐藏个人资料的源文件，需要同时调整仓库可见性。
+- 本地查看不受上线状态影响，仍可双击 `_site/index.html`。
+
+[GitHub 官方取消发布与恢复说明](https://docs.github.com/en/pages/getting-started-with-github-pages/unpublishing-a-github-pages-site)
+
 ## 主题来源
 
 本项目沿用了 Minimal Light 的双栏布局和论文样式。模板和字体各自的许可随源文件保留在 `assets/licenses/` 与 `assets/fonts/`。[上游版本 3786d5d](https://github.com/yaoyao-liu/minimal-light/tree/3786d5d480d2cfb1e384ae83bf43752998d78f80)
