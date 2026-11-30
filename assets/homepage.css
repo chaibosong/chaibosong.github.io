@@ -95,7 +95,7 @@ a:focus-visible, section:focus-visible, .news-panel:focus-visible { outline: 2px
 .news-panel {
   --scroll-thumb: #758b9e;
   --scroll-track: #edf1f5;
-  max-height: 12rem;
+  max-height: 18rem;
   overflow-y: scroll;
   scrollbar-gutter: stable;
   scrollbar-color: var(--scroll-thumb) var(--scroll-track);

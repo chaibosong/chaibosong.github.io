@@ -4,6 +4,9 @@
     <img class="institution-logo" src="{{ item.logo | escape }}" alt="" width="64" height="64">
     <div>
       <h3>{{ item.institution | escape }}</h3>
+      {% if item.department %}
+      <p class="education-department">{% if item.department_url %}<a href="{{ item.department_url | escape }}">{{ item.department | escape }}</a>{% else %}{{ item.department | escape }}{% endif %}</p>
+      {% endif %}
       <div class="education-meta">
         <p>{{ item.detail | escape }}</p>
         <p class="education-dates">{{ item.dates | escape }}</p>

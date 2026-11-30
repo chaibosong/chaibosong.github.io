@@ -1,23 +1,31 @@
 - logo: assets/img/institutions/zhejiang-university.png
   institution: Zhejiang University
+  department: College of Computer Science and Technology
+  department_url: https://www.cs.zju.edu.cn/
   dates: Sep 2023 – Present
-  detail: Ph.D. Candidate, College of Computer Science and Technology
+  detail: Ph.D. Candidate
   note: Supervised by Qian Zheng and Gang Pan
 
 - logo: assets/img/institutions/northwestern-polytechnical-university.png
   institution: Northwestern Polytechnical University
+  department: School of Software
+  department_url: https://ruanjian.nwpu.edu.cn/
   dates: Sep 2020 – Jun 2023
   detail: Master’s degree in Software Engineering
   note: Supervised by Xuan Nie
 
 - logo: assets/img/institutions/astar.png
   institution: Agency for Science, Technology and Research (A*STAR), Singapore
+  department: Institute for Infocomm Research (I²R)
+  department_url: https://www.a-star.edu.sg/i2r
   dates: Sep 2022 – Mar 2023
   detail: Research Assistant
   note: Supervised by Weimin Huang
 
 - logo: assets/img/institutions/lanzhou-university.png
   institution: Lanzhou University
+  department: School of Information Science and Engineering
+  department_url: https://xxxyen.lzu.edu.cn/
   dates: Sep 2015 – Jun 2019
   detail: Bachelor of Science
   note: Coursework in Applied Psychology as part of a dual-degree program
