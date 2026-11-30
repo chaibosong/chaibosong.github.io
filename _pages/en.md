@@ -7,7 +7,7 @@ lang: en
 ## Biography
 {: #about-me }
 
-I am **Bosong Chai**, a Ph.D. Candidate in the College of Computer Science and Technology at Zhejiang University. I conduct my research at the <strong class="lab-name">State Key Laboratory of Brain-Machine Intelligence</strong> under the joint supervision of Qian Zheng and Gang Pan. I received my master’s degree in Software Engineering from the School of Software at Northwestern Polytechnical University and my Bachelor of Science degree from the School of Information Science and Engineering at Lanzhou University. I also worked as a Research Assistant at the Institute for Infocomm Research (I²R), A*STAR, Singapore, under the supervision of Weimin Huang. My research interests include brain-inspired computing, large model post-training, spiking neural networks, and computer vision.
+I am **Bosong Chai**, a Ph.D. Candidate in the College of Computer Science and Technology at Zhejiang University. I conduct my research at the <strong class="lab-name">State Key Laboratory of Brain-Machine Intelligence</strong> under the joint supervision of Qian Zheng and Gang Pan. I received my master’s degree in Software Engineering from the School of Software at Northwestern Polytechnical University and my Bachelor of Science degree from the School of Information Science and Engineering at Lanzhou University. I also worked as a Research Assistant at the Institute for Infocomm Research (I²R), A*STAR, Singapore, under the supervision of Weimin Huang. My research interests include brain-inspired computing, large language model (LLM) post-training, spiking neural networks, and computer vision.
 
 ## News
 {: #news }
@@ -59,8 +59,8 @@ I am **Bosong Chai**, a Ph.D. Candidate in the College of Computer Science and T
 </div>
 
 <div class="award-entry">
-  <h3>National First Prize in the 17th “Challenge Cup” Special Track</h3>
-  <p>National College Students’ Extracurricular Academic Science and Technology Competition, “Jiebang Guashuai” Special Track.</p>
+  <h3>National First Prize in the 17th “Challenge Cup”</h3>
+  <p>National College Students’ Extracurricular Academic Science and Technology Competition — “Unveiling and Commanding” Special Competition.</p>
   <p>Project · Aoxiang Operations and Maintenance Management Software</p>
   <p class="award-meta"><time datetime="2021">2021</time> · Team member order <strong>1/4</strong> · <a href="https://news.nwpu.edu.cn/info/1002/81309.htm">Link</a></p>
 </div>
