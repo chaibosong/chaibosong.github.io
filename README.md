@@ -17,7 +17,7 @@
 
 添加动态时，在 `_data/news.yml` 顶部复制一个条目，填写日期、显示用日期和英文正文。正文支持 Markdown 链接。个人照片直接引用仓库顶层的 `20261120121755_85_441.jpg`，按原图比例完整显示。以后更换照片时，在 `_config.yml` 中修改图片路径和原始宽高。
 
-News 中的论文作者身份优先写 `Co-first author` 或 `Corresponding author`，不再重复作者位次；其他作者才写具体位次。硕士毕业动态为 June 2023；2023 年兰大黄河论坛动态按用户选择链接到中国甘肃网电脑版专题报道（来源：人民日报客户端甘肃频道），包含论坛现场照片。英文名称参照兰州大学资源环境学院[2024 届官方英文公告](https://geoscience.lzu.edu.cn/info/1102/7060.htm)中的 `Lanzhou University Young Scholars "Yellow River Forum"`，参加年份保留 2023；名称来源不作为 2023 年参会证明。
+News 中的论文作者身份优先写 `Co-first author` 或 `Corresponding author`，不再重复作者位次；其他作者才写具体位次。硕士毕业动态为 June 2023；2023 年兰大黄河论坛动态使用用户指定的[国际在线电脑版专题报道](https://news.cri.cn/n/20231215/d54d2729-ddf8-44e3-88f8-6df3e8a7b789.html)，包含论坛现场照片和参会人员合照。英文名称参照兰州大学资源环境学院[2024 届官方英文公告](https://geoscience.lzu.edu.cn/info/1102/7060.htm)中的 `Lanzhou University Young Scholars "Yellow River Forum"`，参加年份保留 2023；名称来源不作为 2023 年参会证明。
 
 ## 添加一篇论文
 
