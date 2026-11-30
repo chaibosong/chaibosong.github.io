@@ -138,13 +138,15 @@ main:
     image_height: 1963
 
   - title: "Feature enhancement based aero-engine lubricant consumption prediction: A BiTCN-BiGRU-attention approach"
-    authors: "Qifan Zhou, <strong>Bosong Chai</strong>, Yingqing Guo, Hao Wu, Kun Wang, Yun Ye"
+    authors: "Qifan Zhou<sup>*</sup>, <strong>Bosong Chai</strong><sup>*</sup>, Yingqing Guo, Hao Wu, Kun Wang, Yun Ye"
     conference: "Alexandria Engineering Journal, vol. 129, pp. 137–167 (2025)."
     conference_short: "AEJ"
     publication_date: "2025-10"
     url: "https://www.sciencedirect.com/science/article/pii/S1110016825007616"
     doi: "https://doi.org/10.1016/j.aej.2025.06.020"
     bibtex: "assets/files/zhou-lubricant-2025.bib"
+    # The paper's first-page footnote 1 identifies Qifan Zhou and Bosong Chai as equal contributors.
+    equal_contribution: true
     image: "assets/img/publications/lubricant-framework.jpg"
     image_alt: "Overall framework of the BiTCN-BiGRU-attention approach for aero-engine lubricant consumption prediction."
     image_caption: "Fig. 9. Overall framework of the proposed method."
