@@ -1,5 +1,6 @@
 {%- assign author = site.author -%}
 {%- assign ui = site.data.ui -%}
+{%- assign asset_version = site.time | date: '%s' -%}
 <!doctype html>
 <html lang="{{ site.lang | escape }}">
 <head>
@@ -11,8 +12,8 @@
   <link rel="icon" type="image/png" media="(prefers-color-scheme: dark)" href="assets/img/favicon-dark.png">
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/publications.css">
-  <link rel="stylesheet" href="assets/homepage.css">
-  <script src="assets/navigation.js" defer></script>
+  <link rel="stylesheet" href="assets/homepage.css?v={{ asset_version }}">
+  <script src="assets/navigation.js?v={{ asset_version }}" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#content">{{ ui.skip }}</a>
