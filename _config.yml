@@ -17,11 +17,11 @@ author:
   orcid: https://orcid.org/my-orcid?orcid=0000-0002-7554-0373
   cv:           # 例如 assets/files/cv.pdf
 
-# MapMyVisitors: use the recommended JavaScript widget issued for this homepage.
+# Live Flag Counter: only requests referred by this hostname are counted.
 visitors:
   hostname: chaibosong.github.io
-  script_url: "https://mapmyvisitors.com/map.js?d=gck9itB_AOkneih4VNfoHax2-GuU_43do6tlHwMEq3w&cl=ffffff&w=a"
-  statistics_url: https://mapmyvisitors.com/web/1c9rx
+  image_url: https://liveflagcounter.com/c/tK2060VI.png
+  statistics_url: https://liveflagcounter.com/stats/tK2060VI
 
 include:
   - _pages

@@ -1,23 +1,11 @@
-// Load the official JavaScript counter only on the public homepage.
-// The local preview is a static asset and never sends a counting request.
+// Keep the statistics link available if the counter image is blocked.
+// Counting is handled by the image provider, restricted to the public domain.
 (() => {
-  const widget = document.querySelector("[data-visitor-host]");
-  if (!widget || location.hostname !== widget.dataset.visitorHost) return;
-  const live = widget.querySelector(".visitor-map-live");
-  const note = widget.querySelector(".visitor-map-note");
-  const script = document.createElement("script");
-  script.id = "mapmyvisitors";
-  script.src = widget.dataset.visitorScript;
-  script.async = true;
-  script.addEventListener("error", () => {
-    live.hidden = true;
-    note.textContent = "Visitor map is temporarily unavailable.";
-    note.hidden = false;
-  }, {once: true});
-  widget.querySelector(".visitor-map-link").hidden = true;
-  note.hidden = true;
-  live.hidden = false;
-  live.appendChild(script);
+  const image = document.querySelector(".visitor-map-image");
+  if (!image) return;
+  const hideImage = () => { image.closest(".visitor-map-link").hidden = true; };
+  image.addEventListener("error", hideImage, {once: true});
+  if (image.complete && image.naturalWidth === 0) hideImage();
 })();
 
 (() => {

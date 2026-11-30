@@ -1,11 +1,10 @@
 {% assign visitors = site.visitors %}
-{% if visitors.script_url and visitors.statistics_url %}
-<div class="visitor-map" aria-labelledby="visitors" data-visitor-host="{{ visitors.hostname | escape }}" data-visitor-script="{{ visitors.script_url | escape }}">
+{% if visitors.image_url and visitors.statistics_url %}
+<div class="visitor-map" aria-labelledby="visitors">
   <h2 id="visitors">Visitors</h2>
-  <div class="visitor-map-live" hidden></div>
-  <a class="visitor-map-link" href="{{ visitors.statistics_url | escape }}" aria-label="View visitor statistics on MapMyVisitors">
-    <img src="assets/img/visitors-map-preview.png" alt="Preview of the visitor map" width="400" height="219" loading="lazy" decoding="async">
+  <a class="visitor-map-link" href="{{ visitors.statistics_url | escape }}" target="_blank" rel="noopener" aria-label="View visitor map and statistics">
+    <img class="visitor-map-image" src="{{ visitors.image_url | escape }}" alt="Visitor countries, unique visitors and pageviews" width="492" decoding="async" referrerpolicy="origin">
   </a>
-  <p class="visitor-map-note">Map preview · Live counting starts after publication.</p>
+  <p class="visitor-map-note"><a href="{{ visitors.statistics_url | escape }}" target="_blank" rel="noopener">View visitor map and statistics &rarr;</a></p>
 </div>
 {% endif %}

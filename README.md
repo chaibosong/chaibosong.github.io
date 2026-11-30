@@ -11,7 +11,7 @@
 | 教育经历、研究助理经历和单位标志 | `_data/education.yml` |
 | 署名、单位、照片、邮箱、简历、Google Scholar 和 ORCID 链接 | `_config.yml` |
 | Google Scholar 引用次数、h-index、i10-index 快照 | `_data/research_metrics.yml` |
-| MapMyVisitors 访客地图脚本地址、统计页地址 | `_config.yml` 中的 `visitors` |
+| Live Flag Counter 访客组件、统计页地址 | `_config.yml` 中的 `visitors` |
 | 论文、架构图、PDF 和代码链接 | `_data/publications.yml` |
 | 已授权专利、发明人、授权公告号、首次公开日期和授权日期 | `_data/patents.yml` |
 | 期刊、会议类型和有出处的分区、等级、影响因子 | `_data/venue_metrics.yml` |
@@ -55,7 +55,11 @@ main:
 
 ## 本地预览和发布
 
-访客地图使用 MapMyVisitors 后台推荐的 JavaScript 组件，统计页为 `https://mapmyvisitors.com/web/1c9rx`。脚本和统计页地址保存在 `_config.yml` 的 `visitors.script_url`、`visitors.statistics_url`。本地预览使用 `assets/img/visitors-map-preview.png` 这一官方地图快照，不向统计服务发送计数请求；发布后仅在 `chaibosong.github.io` 域名下加载官方脚本。不再同时加载远程 `map.png`，以免重复计数。访客计数从接入后开始，不代表上线以来的全部历史流量。地区由服务商根据访问者的公网 IP 定位；代理出口、IP 数据库覆盖和统计延迟可能影响结果，已有 Unknown 记录不会由主页代码自动补全。
+访客统计使用 **Live Flag Counter**，只接入一个图片计数器。主页显示访问国家、独立访客数和浏览量；点击下方链接可查看世界地图、访问时间和统计详情：[统计页面](https://liveflagcounter.com/stats/tK2060VI)。图片和统计页地址保存在 `_config.yml` 的 `visitors.image_url`、`visitors.statistics_url`。即使图片加载失败，统计详情链接仍会显示。
+
+服务端设置为仅统计来源域名 `chaibosong.github.io`，本地预览显示同一组件但不增加公开站点的计数。页面通过图片原生加载统计，不依赖第三方 JavaScript，也不重复加载计数请求。计数方式为每位访问者只计一次，另行累计浏览量；统计时区为 Asia/Shanghai。新记录从 2026-11-30 切换时开始，旧服务的历史记录没有合并。
+
+国家由服务商根据访问者的公网 IP 识别；使用代理时显示的是代理出口所在国家，并不代表访客的实际位置。本方案展示国家级统计，不提供精确城市定位。[管理入口](https://liveflagcounter.com/edit/tK2060VI)需要创建时生成的私人编辑密钥；不要将密钥加入源码仓库。
 
 双击 `_site/index.html` 可以查看已经生成的主页。要在修改源码时同步预览，在装有 Ruby 和 Bundler 的电脑上，从本文件夹运行 `bundle install`，再运行 `bundle exec jekyll serve`，打开终端显示的本地网址。
 
