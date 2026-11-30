@@ -176,3 +176,9 @@ main:
     url: "https://xayd.cbpt.cnki.net/portal/journal/portal/client/paper/d64b1f7499feb520a00ca0c87f0b5507"
     doi: "https://doi.org/10.13682/j.issn.2095-6533.2023.01.011"
     bibtex: "assets/files/zhang-xupt-2023.bib"
+    image: "assets/img/publications/xupt-framework.jpeg"
+    image_alt: "Overall network architecture for data fusion object detection, with image and bird's-eye-view feature fusion and detection heads."
+    image_caption: "Fig. 7. Overall network architecture and processing pipeline."
+    image_source: "https://doi.org/10.13682/j.issn.2095-6533.2023.01.011"
+    image_width: 1273
+    image_height: 661
