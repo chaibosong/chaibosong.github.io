@@ -17,10 +17,10 @@ author:
   orcid: https://orcid.org/my-orcid?orcid=0000-0002-7554-0373
   cv:           # 例如 assets/files/cv.pdf
 
-# MapMyVisitors: fill these with the widget issued for this homepage.
+# MapMyVisitors: use the recommended JavaScript widget issued for this homepage.
 visitors:
   hostname: chaibosong.github.io
-  map_image_url: "https://mapmyvisitors.com/map.png?d=gck9itB_AOkneih4VNfoHax2-GuU_43do6tlHwMEq3w&cl=ffffff&w=400"
+  script_url: "https://mapmyvisitors.com/map.js?d=gck9itB_AOkneih4VNfoHax2-GuU_43do6tlHwMEq3w&cl=ffffff&w=a"
   statistics_url: https://mapmyvisitors.com/web/1c9rx
 
 include:

@@ -1,17 +1,23 @@
-// Load the visitor counter only on the public homepage, never during local preview.
+// Load the official JavaScript counter only on the public homepage.
+// The local preview is a static asset and never sends a counting request.
 (() => {
   const widget = document.querySelector("[data-visitor-host]");
   if (!widget || location.hostname !== widget.dataset.visitorHost) return;
-  const image = widget.querySelector("img[data-src]");
-  image.addEventListener("error", () => {
-    widget.querySelector(".visitor-map-link").hidden = true;
-    const note = widget.querySelector(".visitor-map-note");
+  const live = widget.querySelector(".visitor-map-live");
+  const note = widget.querySelector(".visitor-map-note");
+  const script = document.createElement("script");
+  script.id = "mapmyvisitors";
+  script.src = widget.dataset.visitorScript;
+  script.async = true;
+  script.addEventListener("error", () => {
+    live.hidden = true;
     note.textContent = "Visitor map is temporarily unavailable.";
     note.hidden = false;
   }, {once: true});
-  image.src = image.dataset.src;
-  widget.querySelector(".visitor-map-link").hidden = false;
-  widget.querySelector(".visitor-map-note").hidden = true;
+  widget.querySelector(".visitor-map-link").hidden = true;
+  note.hidden = true;
+  live.hidden = false;
+  live.appendChild(script);
 })();
 
 (() => {

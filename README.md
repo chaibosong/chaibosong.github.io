@@ -11,7 +11,7 @@
 | 教育经历、研究助理经历和单位标志 | `_data/education.yml` |
 | 署名、单位、照片、邮箱、简历、Google Scholar 和 ORCID 链接 | `_config.yml` |
 | Google Scholar 引用次数、h-index、i10-index 快照 | `_data/research_metrics.yml` |
-| MapMyVisitors 访客地图图片地址、统计页地址 | `_config.yml` 中的 `visitors` |
+| MapMyVisitors 访客地图脚本地址、统计页地址 | `_config.yml` 中的 `visitors` |
 | 论文、架构图、PDF 和代码链接 | `_data/publications.yml` |
 | 已授权专利、发明人、授权公告号、首次公开日期和授权日期 | `_data/patents.yml` |
 | 期刊、会议类型和有出处的分区、等级、影响因子 | `_data/venue_metrics.yml` |
@@ -55,7 +55,7 @@ main:
 
 ## 本地预览和发布
 
-访客地图使用与参考主页相同的 MapMyVisitors，已为 `https://chaibosong.github.io/` 创建独立地图，统计页为 `https://mapmyvisitors.com/web/1c9rx`。图片和统计页地址保存在 `_config.yml` 的 `visitors.map_image_url`、`visitors.statistics_url`。本地预览使用 `assets/img/visitors-map-preview.png` 这一官方地图快照，不向统计服务发送计数请求；发布后仅在 `chaibosong.github.io` 域名下加载实时地图。访客计数从接入后开始，不代表上线以来的全部历史流量。
+访客地图使用 MapMyVisitors 后台推荐的 JavaScript 组件，统计页为 `https://mapmyvisitors.com/web/1c9rx`。脚本和统计页地址保存在 `_config.yml` 的 `visitors.script_url`、`visitors.statistics_url`。本地预览使用 `assets/img/visitors-map-preview.png` 这一官方地图快照，不向统计服务发送计数请求；发布后仅在 `chaibosong.github.io` 域名下加载官方脚本。不再同时加载远程 `map.png`，以免重复计数。访客计数从接入后开始，不代表上线以来的全部历史流量。地区由服务商根据访问者的公网 IP 定位；代理出口、IP 数据库覆盖和统计延迟可能影响结果，已有 Unknown 记录不会由主页代码自动补全。
 
 双击 `_site/index.html` 可以查看已经生成的主页。要在修改源码时同步预览，在装有 Ruby 和 Bundler 的电脑上，从本文件夹运行 `bundle install`，再运行 `bundle exec jekyll serve`，打开终端显示的本地网址。
 
