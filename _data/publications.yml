@@ -36,15 +36,14 @@ main:
     image_height: 1008
 
   - title: "A two-stage degradation-aware model for coupled early degradation onset detection and remaining useful life prediction of aero-engines"
-    authors: "Qifan Zhou<sup>*</sup>, Xiongfei Liu<sup>*</sup>, Chenchao Tang, Yingqing Guo, <strong>Bosong Chai</strong><sup>†</sup>"
+    authors: "Qifan Zhou, Xiongfei Liu, Chenchao Tang, Yingqing Guo, <strong>Bosong Chai</strong><sup>†</sup>"
     conference: "Advanced Engineering Informatics, vol. 75, article 104855 (2026)."
     conference_short: "AEI"
     publication_date: "2026-10"
     url: "https://www.sciencedirect.com/science/article/pii/S1474034626005471"
     doi: "https://doi.org/10.1016/j.aei.2026.104855"
     bibtex: "assets/files/zhou-aei-2026.bib"
-    # Author roles: https://api.openalex.org/works/W7162848729?select=authorships,corresponding_author_ids
-    equal_contribution: true
+    # Only highlight Bosong Chai's corresponding authorship on this homepage.
     notes: "† Corresponding author."
     image: "assets/img/publications/aei-framework.jpg"
     image_alt: "The authors’ framework for estimating the remaining useful life of an aero-engine from sensor measurements."
