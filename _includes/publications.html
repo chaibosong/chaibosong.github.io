@@ -1,5 +1,5 @@
 {% assign ui = site.data.ui %}
-{% assign papers = site.data.publications.main %}
+{% assign papers = site.data.publications.main | sort: 'publication_date' | reverse %}
 {% assign metrics = site.data.venue_metrics %}
 {% assign conference_entries = "" %}
 {% assign journal_entries = "" %}
@@ -71,13 +71,17 @@
   {% if conference_entries != empty %}
   <div class="publication-group">
     <h3 id="conference-papers" class="publication-group-title">Conference Papers</h3>
-    <ol class="bibliography" aria-labelledby="conference-papers">{{ conference_entries }}</ol>
+    <div class="publication-panel" role="region" aria-labelledby="conference-papers" tabindex="0">
+      <ol class="bibliography" aria-labelledby="conference-papers">{{ conference_entries }}</ol>
+    </div>
   </div>
   {% endif %}
   {% if journal_entries != empty %}
   <div class="publication-group">
     <h3 id="journal-articles" class="publication-group-title">Journal Articles</h3>
-    <ol class="bibliography" aria-labelledby="journal-articles">{{ journal_entries }}</ol>
+    <div class="publication-panel" role="region" aria-labelledby="journal-articles" tabindex="0">
+      <ol class="bibliography" aria-labelledby="journal-articles">{{ journal_entries }}</ol>
+    </div>
   </div>
   {% endif %}
   {% if other_entries != empty %}

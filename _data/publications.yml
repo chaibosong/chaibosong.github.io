@@ -1,9 +1,11 @@
 # Add each publication as a new item under main.
+# publication_date uses the cited volume/proceedings date; keep unknown months/days omitted.
 main:
   - title: "Beyond Chain-of-Thought: Rewrite as a Universal Interface for Generative Multimodal Embeddings"
     authors: "Peixi Wu, Ke Mei, Feipeng Ma, <strong>Bosong Chai</strong>, Zhibin Lan, Chenxi Zhao, Shannan Yan, Jie Chen, Zhangchi Hu, Yansong Peng, Bo Lin, Junjie Zhou, Dacheng Yin, Tianyi Wang, Fengyun Rao, Jing Lv, Hebei Li, Xiaoyan Sun"
     conference: "Proceedings of the 34th ACM International Conference on Multimedia (ACM MM), pp. 11652–11661 (2026)."
     conference_short: "ACM MM"
+    publication_date: "2026-11-10"
     url: "https://doi.org/10.1145/3767308.3835070"
     pdf: "https://arxiv.org/pdf/2604.22280"
     code: "https://github.com/PeppaWu/RIME"
@@ -20,6 +22,7 @@ main:
     authors: "Peixi Wu, Biao Yang, Feipeng Ma, <strong>Bosong Chai</strong>, Bo Lin, Wei Yuan, Fan Yang, Tingting Gao, Hebei Li, Xiaoyan Sun"
     conference: "Findings of the Association for Computational Linguistics: EMNLP 2026, pp. 21317–21329 (2026)."
     conference_short: "Findings"
+    publication_date: "2026-10"
     url: "https://aclanthology.org/2026.findings-emnlp.1008/"
     pdf: "https://aclanthology.org/2026.findings-emnlp.1008.pdf"
     code: "https://github.com/PeppaWu/LaME"
@@ -36,6 +39,7 @@ main:
     authors: "Qifan Zhou<sup>*</sup>, Xiongfei Liu<sup>*</sup>, Chenchao Tang, Yingqing Guo, <strong>Bosong Chai</strong><sup>†</sup>"
     conference: "Advanced Engineering Informatics, vol. 75, article 104855 (2026)."
     conference_short: "AEI"
+    publication_date: "2026-10"
     url: "https://www.sciencedirect.com/science/article/pii/S1474034626005471"
     doi: "https://doi.org/10.1016/j.aei.2026.104855"
     bibtex: "assets/files/zhou-aei-2026.bib"
@@ -54,6 +58,7 @@ main:
     authors: "Gengfeng Zheng, Xin Zhang, Quan Zhang, Wei Pan, <strong>Bosong Chai</strong>, Qingsong Yao"
     conference: "Journal of Beijing University of Aeronautics and Astronautics, online first, April 2, 2026 (<strong class='language-note'>in Chinese</strong>)."
     conference_short: "J. BUAA"
+    publication_date: "2026-04-02"
     url: "https://bhxb.buaa.edu.cn/bhzk/cn/article/doi/10.13700/j.bh.1001-5965.2025.0548"
     pdf: "https://bhxb.buaa.edu.cn/bhzk/cn/article/pdf/preview/10.13700/j.bh.1001-5965.2025.0548.pdf"
     doi: "https://doi.org/10.13700/j.bh.1001-5965.2025.0548"
@@ -65,10 +70,37 @@ main:
     image_width: 988
     image_height: 548
 
+  - title: "Relation-Fused Attention in Knowledge Graphs For Recommendation"
+    authors: "Huanyi Cai, Wangyu Wu, <strong>Bosong Chai</strong>, Yafeng Zhang"
+    conference: "31st International Conference on Neural Information Processing (ICONIP 2024), Communications in Computer and Information Science, vol. 2283, pp. 285–299 (2026)."
+    conference_short: "ICONIP"
+    publication_date: "2026"
+    url: "https://link.springer.com/chapter/10.1007/978-981-96-6951-6_20"
+    doi: "https://doi.org/10.1007/978-981-96-6951-6_20"
+    bibtex: "assets/files/cai-iconip-2026.bib"
+
+  - title: "Multimodal mechanical wear fault diagnosis: Fusion of signal characterization and image information"
+    authors: "Qifan Zhou<sup>*</sup>, <strong>Bosong Chai</strong><sup>*</sup>, Yingqing Guo, Teng Li, Shan Zhou, Kun Wang, Yun Ye"
+    conference: "Results in Engineering, vol. 28, article 107204 (2025)."
+    conference_short: "Results Eng."
+    publication_date: "2025-12"
+    url: "https://www.sciencedirect.com/science/article/pii/S2590123025032591"
+    doi: "https://doi.org/10.1016/j.rineng.2025.107204"
+    pdf: "https://www.sciencedirect.com/science/article/pii/S2590123025032591/pdf"
+    bibtex: "assets/files/zhou-wear-2025.bib"
+    equal_contribution: true
+    image: "assets/img/publications/wear-framework.jpg"
+    image_alt: "Dual-channel mechanical wear fault diagnosis architecture combining signal characterization and image information."
+    image_caption: "Fig. 13. An algorithmic architecture for mechanical wear fault diagnosis based on dual-channel multimodal information fusion."
+    image_source: "https://ars.els-cdn.com/content/image/1-s2.0-S2590123025032591-gr13_lrg.jpg"
+    image_width: 4007
+    image_height: 2791
+
   - title: "Efficient Spiking Point Mamba for Point Cloud Analysis"
     authors: "Peixi Wu<sup>*</sup>, <strong>Bosong Chai</strong><sup>*</sup>, Menghua Zheng, Wei Li, Zhangchi Hu, Jie Chen, Zheyu Zhang, Hebei Li, Xiaoyan Sun"
     conference: "Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV), pp. 26393–26403 (2025)."
     conference_short: "ICCV"
+    publication_date: "2025-10-19"
     url: "https://openaccess.thecvf.com/content/ICCV2025/html/Wu_Efficient_Spiking_Point_Mamba_for_Point_Cloud_Analysis_ICCV_2025_paper.html"
     pdf: "https://openaccess.thecvf.com/content/ICCV2025/papers/Wu_Efficient_Spiking_Point_Mamba_for_Point_Cloud_Analysis_ICCV_2025_paper.pdf"
     code: "https://github.com/PeppaWu/SPM"
@@ -86,6 +118,7 @@ main:
     authors: "Qifan Zhou<sup>*</sup>, <strong>Bosong Chai</strong><sup>*</sup>, Chenchao Tang, Yingqing Guo, Kun Wang, Wangyu Wu, Boqian Cao, Yun Ye"
     conference: "Complex & Intelligent Systems, vol. 11, no. 10, article 425 (2025)."
     conference_short: "C&IS"
+    publication_date: "2025-10"
     url: "https://link.springer.com/article/10.1007/s40747-025-02061-x"
     doi: "https://doi.org/10.1007/s40747-025-02061-x"
     pdf: "https://link.springer.com/content/pdf/10.1007/s40747-025-02061-x.pdf"
@@ -99,10 +132,26 @@ main:
     image_width: 2032
     image_height: 1963
 
+  - title: "Feature enhancement based aero-engine lubricant consumption prediction: A BiTCN-BiGRU-attention approach"
+    authors: "Qifan Zhou, <strong>Bosong Chai</strong>, Yingqing Guo, Hao Wu, Kun Wang, Yun Ye"
+    conference: "Alexandria Engineering Journal, vol. 129, pp. 137–167 (2025)."
+    conference_short: "AEJ"
+    publication_date: "2025-10"
+    url: "https://www.sciencedirect.com/science/article/pii/S1110016825007616"
+    doi: "https://doi.org/10.1016/j.aej.2025.06.020"
+    bibtex: "assets/files/zhou-lubricant-2025.bib"
+    image: "assets/img/publications/lubricant-framework.jpg"
+    image_alt: "Overall framework of the BiTCN-BiGRU-attention approach for aero-engine lubricant consumption prediction."
+    image_caption: "Fig. 9. Overall framework of the proposed method."
+    image_source: "https://ars.els-cdn.com/content/image/1-s2.0-S1110016825007616-gr9_lrg.jpg"
+    image_width: 3493
+    image_height: 1782
+
   - title: "Spiking Point Transformer for Point Cloud Classification"
     authors: "Peixi Wu<sup>*</sup>, <strong>Bosong Chai</strong><sup>*</sup>, Hebei Li, Menghua Zheng, Yansong Peng, Zeyu Wang, Xuan Nie, Yueyi Zhang, Xiaoyan Sun"
     conference: "Proceedings of the AAAI Conference on Artificial Intelligence, vol. 39, no. 20, pp. 21563–21571 (2025)."
     conference_short: "AAAI"
+    publication_date: "2025-04-11"
     url: "https://ojs.aaai.org/index.php/AAAI/article/view/35459"
     pdf: "https://ojs.aaai.org/index.php/AAAI/article/download/35459/37614"
     doi: "https://doi.org/10.1609/aaai.v39i20.35459"
@@ -120,6 +169,7 @@ main:
     authors: "Xuan Nie, <strong>Bosong Chai</strong>, Kun Zhang, Chen Liu, Zhongxian Li, Rennian Huang, Qianru Wei, Minggang Huang, Weimin Huang"
     conference: "Biomedical Signal Processing and Control, vol. 99, article 106880 (2025)."
     conference_short: "BSPC"
+    publication_date: "2025-01"
     url: "https://www.sciencedirect.com/science/article/pii/S1746809424009388"
     doi: "https://doi.org/10.1016/j.bspc.2024.106880"
     bibtex: "assets/files/nie-bspc-2025.bib"
@@ -134,6 +184,7 @@ main:
     authors: "Longquan Yan, Ruixiang Yan, <strong>Bosong Chai</strong>, Guohua Geng, Pengbo Zhou, Jian Gao"
     conference: "Pattern Recognition, vol. 156, article 110810 (2024)."
     conference_short: "PR"
+    publication_date: "2024-12"
     url: "https://www.sciencedirect.com/science/article/pii/S0031320324005612"
     doi: "https://doi.org/10.1016/j.patcog.2024.110810"
     bibtex: "assets/files/yan-pr-2024.bib"
@@ -148,6 +199,7 @@ main:
     authors: "<strong>Bosong Chai</strong>, Qian Zheng, Xuan Nie, Jianchao Jia, Gang Pan"
     conference: "IEEE International Conference on Cybernetics and Intelligent Systems and IEEE International Conference on Robotics, Automation and Mechatronics (CIS-RAM), pp. 386–391 (2024)."
     conference_short: "CIS-RAM"
+    publication_date: "2024-08-08"
     url: "https://ieeexplore.ieee.org/abstract/document/10673131/"
     doi: "https://doi.org/10.1109/CIS-RAM61939.2024.10673131"
     bibtex: "assets/files/chai-cis-ram-2024.bib"
@@ -158,6 +210,7 @@ main:
     authors: "<strong>Bosong Chai</strong>, Xuan Nie, Qifan Zhou, Xingyu Zhou"
     conference: "IEEE Sensors Journal, vol. 24, no. 12, pp. 20143–20153 (2024)."
     conference_short: "Sensors J."
+    publication_date: "2024-06-15"
     url: "https://ieeexplore.ieee.org/abstract/document/10517355/"
     doi: "https://doi.org/10.1109/JSEN.2024.3393750"
     bibtex: "assets/files/chai-sensors-2024.bib"
@@ -168,11 +221,45 @@ main:
     image_width: 660
     image_height: 295
 
+  - title: "PDDS: A software for the early diagnosis of Parkinson’s disease from MRI and DaT scan images using detection and segmentation algorithms"
+    authors: "Tewodros Megabiaw Tassew, Nie Xuan, <strong>Bosong Chai</strong>"
+    conference: "Biomedical Signal Processing and Control, vol. 86, part A, article 105140 (2023)."
+    conference_short: "BSPC"
+    publication_date: "2023-09"
+    url: "https://www.sciencedirect.com/science/article/pii/S1746809423005736"
+    doi: "https://doi.org/10.1016/j.bspc.2023.105140"
+    bibtex: "assets/files/tassew-pdds-2023.bib"
+    image: "assets/img/publications/pdds-framework.jpg"
+    image_alt: "Detection-network architecture used in PDDS, with the backbone, multi-scale prediction heads, and basic components."
+    image_caption: "Fig. 10. Detection-network architecture."
+    image_source: "https://ars.els-cdn.com/content/image/1-s2.0-S1746809423005736-gr10_lrg.jpg"
+    image_width: 3150
+    image_height: 3533
+
+  - title: "Learning enhanced features and inferring twice for fine-grained image classification"
+    authors: "Xuan Nie, <strong>Bosong Chai</strong>, Luyao Wang, Qiyu Liao, Min Xu"
+    conference: "Multimedia Tools and Applications, vol. 82, no. 10, pp. 14799–14813 (2023)."
+    conference_short: "MTAP"
+    publication_date: "2023-04"
+    url: "https://link.springer.com/article/10.1007/s11042-022-13619-z"
+    doi: "https://doi.org/10.1007/s11042-022-13619-z"
+    pdf: "https://opus.lib.uts.edu.au/bitstream/10453/169630/2/Learning%20enhanced%20features%20and%20inferring%20twice%20for%20fine-grained%20image%20classification.pdf"
+    code: "https://github.com/boxyao/Forcing-Network"
+    bibtex: "assets/files/nie-mtap-2023.bib"
+    image: "assets/img/publications/finegrained-framework.jpeg"
+    image_alt: "Overview of F-Net, showing feature extraction and the original and forcing branches."
+    image_caption: "Fig. 1. Overview of F-Net."
+    image_source: "https://link.springer.com/article/10.1007/s11042-022-13619-z/figures/1"
+    image_license: "https://creativecommons.org/licenses/by/4.0/"
+    image_width: 1441
+    image_height: 540
+
   - title: "Data fusion object detection network based on bidirectional feature pyramid"
     title_zh: "基于双向特征金字塔的数据融合目标检测网络"
     authors: "Haojun Zhang, Jianfeng Guo, Jinzhong Zhang, <strong>Bosong Chai</strong>, Shimeng Hou, Xuecheng Zhang"
     conference: "Journal of Xi’an University of Posts and Telecommunications, vol. 28, no. 1, pp. 92–103 (2023, <strong class='language-note'>in Chinese</strong>)."
     conference_short: "J. XUPT"
+    publication_date: "2023-01-10"
     url: "https://xayd.cbpt.cnki.net/portal/journal/portal/client/paper/d64b1f7499feb520a00ca0c87f0b5507"
     doi: "https://doi.org/10.13682/j.issn.2095-6533.2023.01.011"
     bibtex: "assets/files/zhang-xupt-2023.bib"

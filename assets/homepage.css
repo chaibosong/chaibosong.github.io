@@ -81,7 +81,7 @@ header h1 { margin-bottom: .45rem; overflow-wrap: anywhere; }
   gap: 0 .65rem;
   margin-top: .5rem;
 }
-a:focus-visible, section:focus-visible, .news-panel:focus-visible { outline: 2px solid #14689a; outline-offset: 3px; }
+a:focus-visible, section:focus-visible, .news-panel:focus-visible, .publication-panel:focus-visible { outline: 2px solid #14689a; outline-offset: 3px; }
 .skip-link { position: absolute; left: 1rem; top: -6rem; z-index: 1; padding: .5rem 1rem; background: #fff; }
 .skip-link:focus { top: .5rem; }
 #content h2 { line-height: 1.25; }
@@ -148,6 +148,26 @@ a:focus-visible, section:focus-visible, .news-panel:focus-visible { outline: 2px
 .education-lab-logo { display: block; width: 3rem; height: 3rem; object-fit: contain; border-radius: .25rem; background: #fff; }
 .education-list .education-lab-name { margin: 0; line-height: 1.35; }
 .publication-group + .publication-group { margin-top: 2rem; }
+.publication-panel {
+  --scroll-thumb: #758b9e;
+  --scroll-track: #edf1f5;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-gutter: stable;
+  scrollbar-color: var(--scroll-thumb) var(--scroll-track);
+  scrollbar-width: thin;
+  padding: .35rem .85rem .5rem .4rem;
+  scroll-padding-top: .35rem;
+}
+.publication-panel:has(> .bibliography > li:nth-child(6)) { max-height: var(--publication-panel-height, 80rem); }
+.publication-panel > ol.bibliography { display: flow-root; margin: 0; }
+.publication-panel > ol.bibliography > li { margin-bottom: 0; }
+.publication-panel::-webkit-scrollbar { width: 8px; }
+.publication-panel::-webkit-scrollbar-track { background: var(--scroll-track); }
+.publication-panel::-webkit-scrollbar-thumb { background: var(--scroll-thumb); border-radius: 5px; }
+@supports selector(::-webkit-scrollbar) {
+  .publication-panel { scrollbar-width: auto; scrollbar-color: auto; }
+}
 .publication-group-title {
   margin: 0 0 1.25rem;
   padding-bottom: .45rem;
@@ -259,7 +279,7 @@ a:focus-visible, section:focus-visible, .news-panel:focus-visible { outline: 2px
   .publications .title a { color: #75c6ed; }
   .publication-group-title { color: #cad2df; border-color: #394351; }
   .education-dates, .news-list time, .patent-meta, .award-meta { color: #b8c4d1; }
-  .news-panel { --scroll-thumb: #92a6ba; --scroll-track: #343b48; }
+  .news-panel, .publication-panel { --scroll-thumb: #92a6ba; --scroll-track: #343b48; }
   .skip-link { background: #20212b; }
   .venue-tag.kind-journal { background: #213d37; color: #b4eadc; }
   .venue-tag.kind-conference { background: #26384d; color: #c2dcfd; }
@@ -272,4 +292,5 @@ a:focus-visible, section:focus-visible, .news-panel:focus-visible { outline: 2px
   .section-index { display: none; }
   .skip-link { display: none; }
   .news-panel { max-height: none; overflow: visible; }
+  .publication-panel, .publication-panel:has(> .bibliography > li:nth-child(6)) { max-height: none; overflow: visible; padding: 0; }
 }

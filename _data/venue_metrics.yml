@@ -21,6 +21,35 @@ venues:
     ccf_page: 47
   Findings:
     kind: Conference
+  ICONIP:
+    kind: Conference
+    ccf: C
+    ccf_page: 60
+  "Results Eng.":
+    kind: Journal
+    index: ESCI
+    cas_zone: 2
+    cas_subject: "Engineering & Technology"
+    cas_source: "https://jztm.xhu.edu.cn/_t125/80/b9/c1263a229561/page.htm"
+    jif: "9.4"
+    jif_source: "https://libguides.lib.hku.hk/c.php?g=766195&p=5502329"
+    jcr:
+      - {quartile: Q1, subject: "Engineering, Multidisciplinary", page: 331}
+  AEJ:
+    kind: Journal
+    index: SCIE
+    cas_zone: 2
+    cas_subject: "Engineering & Technology"
+    cas_source: "https://www.hfnu.edu.cn/info/1047/361643.htm"
+    jif: "6.4"
+    jif_source: "https://libguides.lib.hku.hk/c.php?g=766195&p=5502329"
+    jcr:
+      - {quartile: Q1, subject: "Engineering, Multidisciplinary", page: 326}
+  MTAP:
+    kind: Journal
+    index: EI
+    ccf: C
+    ccf_page: 46
   AEI:
     kind: Journal
     index: SCIE
