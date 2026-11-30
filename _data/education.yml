@@ -4,6 +4,11 @@
   department_url: https://www.cs.zju.edu.cn/
   dates: Sep 2023 – Present
   detail: Ph.D. Candidate
+  laboratory:
+    name: State Key Laboratory of Brain-Machine Intelligence
+    logo: assets/img/institutions/brain-machine-intelligence.jpg
+    url: https://mp.weixin.qq.com/s/-pjCWR3Wt9EQZstEzkSHPw
+    logo_source: https://wx.qlogo.cn/mmhead/vDwntJFbiafvgUk014HGs76PmmOyUOAN9jL7sdo5eubjAPVwAhQF9zKjja01NAmicAGyaFXyrF6ro/0
   note: Supervised by Qian Zheng and Gang Pan
 
 - logo: assets/img/institutions/northwestern-polytechnical-university.png

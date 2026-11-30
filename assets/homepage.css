@@ -143,6 +143,9 @@ a:focus-visible, section:focus-visible, .news-panel:focus-visible { outline: 2px
 .education-meta { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 1rem; }
 .education-note { font-size: .95rem; }
 .education-dates { color: #536474; font-size: .94rem; font-variant-numeric: tabular-nums; }
+.education-lab { display: grid; grid-template-columns: 3rem minmax(0, 1fr); align-items: center; gap: .65rem; margin: .45rem 0; }
+.education-lab-logo { display: block; width: 3rem; height: 3rem; object-fit: contain; border-radius: .25rem; background: #fff; }
+.education-list .education-lab-name { margin: 0; line-height: 1.35; }
 .publication-group + .publication-group { margin-top: 2rem; }
 .publication-group-title {
   margin: 0 0 1.25rem;

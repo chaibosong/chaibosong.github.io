@@ -11,6 +11,12 @@
         <p>{{ item.detail | escape }}</p>
         <p class="education-dates">{{ item.dates | escape }}</p>
       </div>
+      {% if item.laboratory %}
+      <div class="education-lab">
+        <img class="education-lab-logo" src="{{ item.laboratory.logo | escape }}" alt="Logo of {{ item.laboratory.name | escape }}" width="48" height="48">
+        <p class="education-lab-name"><a class="lab-name" href="{{ item.laboratory.url | escape }}" title="Official laboratory WeChat">{{ item.laboratory.name | escape }}</a></p>
+      </div>
+      {% endif %}
       {% if item.note %}<p class="education-note">{{ item.note | escape }}</p>{% endif %}
     </div>
   </li>

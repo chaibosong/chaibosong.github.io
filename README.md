@@ -58,3 +58,5 @@ SPM 架构图取自 Wu、Chai 等人在 ICCV 2025 发表的论文第 3 页 Figur
 其余框架图的原文链接和图号保存在每篇论文的 `image_source` 与 `image_caption` 中。Zhou、Chai 等人的机械故障诊断论文使用出版社 PDF 内的原始 Figure 12，作者以 CC BY 4.0 授权发表。[Springer 原图](https://link.springer.com/article/10.1007/s40747-025-02061-x/figures/12) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 教育经历中的标志保存在 `assets/img/institutions/`。三所学校的校标图来自学术机构标志资料页，A*STAR 图形来自机构官网。[浙江大学校标](https://www.urongda.com/logos/4133010335) · [西北工业大学校标](https://www.urongda.com/logos/4161010699) · [兰州大学校标](https://www.urongda.com/logos/4162010730) · [A*STAR 机构标志](https://www.a-star.edu.sg/about)
+
+浙大博士条目中的 `laboratory` 保存博士阶段所属实验室信息，并显示在同一条教育经历内。脑机智能全国重点实验室 logo 使用其[官方微信公众号文章](https://mp.weixin.qq.com/s/-pjCWR3Wt9EQZstEzkSHPw)中的账号头像原图，保存为 `assets/img/institutions/brain-machine-intelligence.jpg`，未裁剪或重绘；原图地址记录在 `logo_source` 字段。
