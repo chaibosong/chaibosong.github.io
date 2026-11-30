@@ -34,14 +34,9 @@ I am **Bosong Chai** (柴博松, born 1996), a fourth-year Ph.D. Candidate in th
 {: #award }
 
 <div class="award-entry">
-  <h3>Second Place, CVPR 2024 V3Det Challenge</h3>
-  <p>Open Vocabulary Object Detection Track</p>
-  <p class="award-meta"><time datetime="2024">2024</time> · Team TCSVT · Team member order <strong>2/7</strong> · <a href="https://arxiv.org/pdf/2406.11739#page=2">Link</a></p>
-</div>
-
-<div class="award-entry">
-  <h3>Third Place, CVPR 2024 V3Det Challenge</h3>
-  <p>Vast Vocabulary Object Detection Track</p>
+  <h3>CVPR 2024 V3Det Challenge</h3>
+  <p><strong>Second Place</strong> · Open Vocabulary Object Detection Track</p>
+  <p><strong>Third Place</strong> · Vast Vocabulary Object Detection Track</p>
   <p class="award-meta"><time datetime="2024">2024</time> · Team TCSVT · Team member order <strong>2/7</strong> · <a href="https://arxiv.org/pdf/2406.11739#page=2">Link</a></p>
 </div>
 
