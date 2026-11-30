@@ -34,8 +34,20 @@ I am **Bosong Chai** (柴博松, born 1996), a fourth-year Ph.D. Candidate in th
 {: #award }
 
 <div class="award-entry">
-  <h3>National First Prize, 17th “Challenge Cup”</h3>
+  <h3>Second Place, CVPR 2024 V3Det Challenge</h3>
+  <p>Open Vocabulary Object Detection Track</p>
+  <p class="award-meta"><time datetime="2024">2024</time> · Team TCSVT · Team member order <strong>2/7</strong> · <a href="https://arxiv.org/pdf/2406.11739#page=2">Link</a></p>
+</div>
+
+<div class="award-entry">
+  <h3>Third Place, CVPR 2024 V3Det Challenge</h3>
+  <p>Vast Vocabulary Object Detection Track</p>
+  <p class="award-meta"><time datetime="2024">2024</time> · Team TCSVT · Team member order <strong>2/7</strong> · <a href="https://arxiv.org/pdf/2406.11739#page=2">Link</a></p>
+</div>
+
+<div class="award-entry">
+  <h3>National First Prize in the 17th “Challenge Cup” Special Track</h3>
   <p>National College Students’ Extracurricular Academic Science and Technology Competition, “Jiebang Guashuai” Special Track.</p>
   <p>Project · Aoxiang Operations and Maintenance Management Software</p>
-  <p class="award-meta"><a href="https://news.nwpu.edu.cn/info/1002/78907.htm"><time datetime="2021">2021</time></a> · Team member order <strong>1/4</strong> · <a href="https://news.nwpu.edu.cn/info/1002/81309.htm">University report</a></p>
+  <p class="award-meta"><time datetime="2021">2021</time> · Team member order <strong>1/4</strong> · <a href="https://news.nwpu.edu.cn/info/1002/81309.htm">Link</a></p>
 </div>
