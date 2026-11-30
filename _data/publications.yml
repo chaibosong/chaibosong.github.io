@@ -78,6 +78,12 @@ main:
     url: "https://link.springer.com/chapter/10.1007/978-981-96-6951-6_20"
     doi: "https://doi.org/10.1007/978-981-96-6951-6_20"
     bibtex: "assets/files/cai-iconip-2026.bib"
+    image: "assets/img/publications/rfakg-framework.png"
+    image_alt: "The RFA-KG model architecture, including heterogeneous propagation, knowledge-aware attention gating, cross-compressed elastic networks, and prediction."
+    image_caption: "Fig. 1. The RFA-KG model architecture."
+    image_source: "https://link.springer.com/chapter/10.1007/978-981-96-6951-6_20"
+    image_width: 2016
+    image_height: 1140
 
   - title: "Multimodal mechanical wear fault diagnosis: Fusion of signal characterization and image information"
     authors: "Qifan Zhou<sup>*</sup>, <strong>Bosong Chai</strong><sup>*</sup>, Yingqing Guo, Teng Li, Shan Zhou, Kun Wang, Yun Ye"

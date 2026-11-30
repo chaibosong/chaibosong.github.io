@@ -17,7 +17,7 @@
 
 添加动态时，在 `_data/news.yml` 顶部复制一个条目，填写日期、显示用日期和英文正文。正文支持 Markdown 链接。个人照片直接引用仓库顶层的 `20261120121755_85_441.jpg`，按原图比例完整显示。以后更换照片时，在 `_config.yml` 中修改图片路径和原始宽高。
 
-News 中的论文作者身份优先写 `Co-first author` 或 `Corresponding author`，不再重复作者位次；其他作者才写具体位次。硕士毕业动态为 June 2023；2023 年兰大黄河论坛动态链接到国际在线该届论坛的专题报道，包含现场照片及参会人员合照，不使用综合年度回顾替代。
+News 中的论文作者身份优先写 `Co-first author` 或 `Corresponding author`，不再重复作者位次；其他作者才写具体位次。硕士毕业动态为 June 2023；2023 年兰大黄河论坛动态按用户选择链接到中国甘肃网电脑版专题报道（来源：人民日报客户端甘肃频道），包含论坛现场照片。英文名称参照兰州大学资源环境学院[2024 届官方英文公告](https://geoscience.lzu.edu.cn/info/1102/7060.htm)中的 `Lanzhou University Young Scholars "Yellow River Forum"`，参加年份保留 2023；名称来源不作为 2023 年参会证明。
 
 ## 添加一篇论文
 
@@ -33,7 +33,7 @@ Conference Papers 和 Journal Articles 分别使用右侧滚动条，窗口高�
 
 新增期刊指标沿用同一年度口径。Results in Engineering 的收录类型按 2026 年发布的 JCR 表记为 ESCI；该刊与 Alexandria Engineering Journal 的 2025 JIF 分别为 9.4、6.4，来源为[香港大学图书馆](https://libguides.lib.hku.hk/c.php?g=766195&p=5502329)。Multimedia Tools and Applications 仅显示已核对的 EI 和 CCF C，未套用旧年的 JIF/JCR 数据。
 
-Relation-Fused Attention 一文的出版社正式引用年为 2026，会议名称为 ICONIP 2024，首次上线日期为 2025-07-07；BibTeX 保留三者的区别。当前未取得可核对的原文框架图，未使用其他图片替代。
+Relation-Fused Attention 一文的出版社正式引用年为 2026，会议名称为 ICONIP 2024，首次上线日期为 2025-07-07；BibTeX 保留三者的区别。框架图使用用户提供 PDF 第 4 页（印刷页 288）Fig. 1，直接以 432 dpi 渲染原始矢量图区域为 2016 × 1140 PNG，保留完整模块与标签；页面不显示图注。
 
 CIS-RAM 的 `CAA B` 对应中国自动化学会推荐国际学术会议 B 类，见 2024 年目录第 13 页。[中国自动化学会推荐学术会议目录](https://www.caa.org.cn/Uploads/image/file/20260129/20260129160146_77907.pdf#page=13)
 
