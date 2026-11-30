@@ -59,7 +59,9 @@ main:
 
 服务端设置为仅统计来源域名 `chaibosong.github.io`，本地预览不增加公开站点的计数。页面只发送一次计数图片请求，不依赖第三方 JavaScript。计数方式为每位访问者只计一次，另行累计浏览量；统计时区为 Asia/Shanghai。新记录从 2026-11-30 切换时开始，旧服务的历史记录没有合并。
 
-地图使用真实的国家级汇总快照。`.github/workflows/pages.yml` 在每次推送、手动运行及每小时第 17 分钟调用 `scripts/update_visitors.py`，读取公开统计 API 后重新部署。GitHub 定时任务可能延迟；页面显示快照日期，并提供实时统计入口。本地预览与线上均读取 `assets/visitor-stats.json`；本地联网时还会加载线上最新快照，离线时保留本地地图。需要手动更新本地快照时运行 `python scripts/update_visitors.py`，再构建主页。公开仓库长期无活动时 GitHub 可能停用定时任务，可在 Actions 中重新启用。
+地图直接读取实时国家级汇总数据：打开页面后先等待计数图片加载，再请求最新统计；页面处于可见状态时每 30 秒刷新一次，切回页面时也会刷新。API 位于 `https://bosong-visitor-stats.mysticpelican16.chatgpt.site/api/visitors`，只转发公开的国家汇总，使用 `no-store`，不传递访客 IP、Cookie 或登录信息。接口源码保存在 `C:/Users/HP/Desktop/gpt/homepage-visitor-api`，由 Sites 托管；电脑关机不影响。读取汇总不增加浏览量，本地与线上读取同一个接口。
+
+地图下方显示最近成功读取数据的具体时间。接口暂时不可用时保留有效数据并显示 `Last available update`，不会把旧数据标成最新。`assets/visitor-stats.json` 和内嵌地图仅作为备用快照；GitHub Actions 每小时更新该快照。需要更新本地备用快照时运行 `python scripts/update_visitors.py`，再构建主页。新加坡由于在简化地图中没有轮廓，以国家位置圆点表示。
 
 国家由服务商根据访问者的公网 IP 识别；使用代理时显示的是代理出口所在国家，并不代表访客的实际位置。本方案展示国家级统计，不提供精确城市定位。[管理入口](https://liveflagcounter.com/edit/tK2060VI)需要创建时生成的私人编辑密钥；不要将密钥加入源码仓库。
 

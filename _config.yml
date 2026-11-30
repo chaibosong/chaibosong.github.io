@@ -23,6 +23,7 @@ visitors:
   image_url: https://liveflagcounter.com/c/tK2060VI.png
   statistics_url: https://liveflagcounter.com/stats/tK2060VI
   snapshot_url: https://chaibosong.github.io/assets/visitor-stats.json
+  api_url: https://bosong-visitor-stats.mysticpelican16.chatgpt.site/api/visitors
 
 include:
   - _pages

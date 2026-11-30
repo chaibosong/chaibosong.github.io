@@ -107,6 +107,7 @@ a:focus-visible, section:focus-visible, .news-panel:focus-visible, .publication-
 .visitor-country { fill: #d5e1e8; stroke: #fff; stroke-width: .75; stroke-linejoin: round; }
 .visitor-country.is-visited { fill: #168b8b; }
 .visitor-country.is-visited:hover { fill: #086a70; }
+.visitor-country-marker:not(.is-visited) { visibility: hidden; }
 .visitor-map-summary { display: flex; justify-content: center; flex-wrap: wrap; gap: .4rem 1.65rem; margin-top: .7rem; padding-top: .7rem; border-top: 1px solid #e0e9ed; color: #61717d; font-size: .9rem; font-variant-numeric: tabular-nums; }
 .visitor-map-summary strong { color: #173b55; font-weight: 600; }
 .visitor-map-note { margin: .7rem 0 0; color: #7a8893; font-size: .78rem; }

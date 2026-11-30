@@ -1,7 +1,7 @@
 {% assign visitors = site.visitors %}
 {% if visitors.image_url and visitors.statistics_url %}
 {% assign stats = site.data.visitor_stats %}
-<div class="visitor-map" aria-labelledby="visitors" data-visitor-snapshot="{{ visitors.snapshot_url | escape }}">
+<div class="visitor-map" aria-labelledby="visitors" data-visitor-api="{{ visitors.api_url | escape }}" data-visitor-snapshot="{{ visitors.snapshot_url | escape }}" data-visitor-state="saved">
   <h2 id="visitors">Visitors</h2>
   <div class="visitor-map-card">
     <svg class="visitor-world" viewBox="0 0 {{ site.data.world_map.width }} {{ site.data.world_map.height }}" role="img" aria-labelledby="visitor-world-title visitor-world-desc">
@@ -11,6 +11,8 @@
       {% assign code = entry[0] %}{% assign shape = entry[1] %}{% assign country = stats.countries | where: "code", code | first %}
       <path class="visitor-country{% if country.visitors > 0 %} is-visited{% endif %}" data-country="{{ code }}" data-name="{{ shape.name | escape }}" d="{{ shape.path }}"><title>{{ shape.name | escape }}{% if country.visitors > 0 %} · {{ country.visitors }} visitor{% if country.visitors != 1 %}s{% endif %}{% endif %}</title></path>
       {% endfor %}
+      {% assign singapore = stats.countries | where: "code", "SG" | first %}
+      <circle class="visitor-country visitor-country-marker{% if singapore.visitors > 0 %} is-visited{% endif %}" data-country="SG" data-name="Singapore" cx="680.92" cy="281.51" r="3.5"><title>Singapore{% if singapore.visitors > 0 %} · {{ singapore.visitors }} visitor{% if singapore.visitors != 1 %}s{% endif %}{% endif %}</title></circle>
     </svg>
     <div class="visitor-map-summary" aria-label="Visitor totals">
       <span><strong data-visitor-total="visitors">{{ stats.totals.visitors }}</strong> <span data-visitor-label="visitors">visitor{% if stats.totals.visitors != 1 %}s{% endif %}</span></span>
@@ -18,7 +20,7 @@
       <span><strong data-visitor-total="countries">{{ stats.totals.countries }}</strong> <span data-visitor-label="countries">countr{% if stats.totals.countries == 1 %}y{% else %}ies{% endif %}</span></span>
     </div>
   </div>
-  <p class="visitor-map-note"><span class="visitor-map-updated">Map updated <time datetime="{{ stats.updated_at }}">{{ stats.updated_at | date: "%b %-d, %Y" }}</time></span><span aria-hidden="true"> · </span><a href="{{ visitors.statistics_url | escape }}" target="_blank" rel="noopener">Live statistics &rarr;</a></p>
+  <p class="visitor-map-note"><span class="visitor-map-updated"><span data-visitor-status>Saved update</span> <time datetime="{{ stats.updated_at }}">{{ stats.updated_at | date: "%b %-d, %Y %H:%M UTC" }}</time></span><span aria-hidden="true"> · </span><a href="{{ visitors.statistics_url | escape }}" target="_blank" rel="noopener">Live statistics &rarr;</a></p>
   <img class="visitor-counter-beacon" src="{{ visitors.image_url | escape }}" alt="" width="1" height="1" aria-hidden="true" referrerpolicy="origin">
 </div>
 {% endif %}
