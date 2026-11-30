@@ -38,8 +38,8 @@
       {% if author.github or author.scholar or author.orcid or author.cv %}
       <nav class="profile-links" aria-label="{{ ui.profile_links }}">
         {% if author.github %}<a href="https://github.com/{{ author.github | escape }}">GitHub</a>{% endif %}
-        {% if author.scholar %}<a href="{{ author.scholar | escape }}">Google Scholar</a>{% endif %}
-        {% if author.orcid %}<a href="{{ author.orcid | escape }}" aria-label="ORCID profile">ORCID</a>{% endif %}
+        {% if author.scholar %}<a href="{{ author.scholar | escape }}"><img class="profile-link-icon" src="assets/img/icons/google-scholar.png" alt="" aria-hidden="true" width="20" height="20"><span>Google Scholar</span></a>{% endif %}
+        {% if author.orcid %}<a href="{{ author.orcid | escape }}" aria-label="ORCID profile"><img class="profile-link-icon" src="assets/img/icons/orcid.svg" alt="" aria-hidden="true" width="20" height="20"><span>ORCID</span></a>{% endif %}
         {% if author.cv %}<a href="{{ author.cv | escape }}">{{ ui.cv }}</a>{% endif %}
       </nav>
       {% endif %}

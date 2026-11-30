@@ -78,8 +78,21 @@ header h1 { margin-bottom: .45rem; overflow-wrap: anywhere; }
   flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  gap: 0 .65rem;
+  gap: .35rem .85rem;
   margin-top: .5rem;
+}
+.profile-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  white-space: nowrap;
+}
+.profile-link-icon {
+  display: block;
+  width: 1.25rem;
+  height: 1.25rem;
+  flex: 0 0 1.25rem;
+  object-fit: contain;
 }
 a:focus-visible, section:focus-visible, .news-panel:focus-visible, .publication-panel:focus-visible { outline: 2px solid #14689a; outline-offset: 3px; }
 .skip-link { position: absolute; left: 1rem; top: -6rem; z-index: 1; padding: .5rem 1rem; background: #fff; }
