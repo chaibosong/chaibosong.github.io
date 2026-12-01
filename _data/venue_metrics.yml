@@ -4,6 +4,13 @@ ccf_year: 2026
 ccf_catalogue: "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F"
 jcr_table: "https://uefiscdi.gov.ro/resource-832709-JCR-2025.iunie-2026.site.pdf"
 venues:
+  IJPRAI:
+    kind: Journal
+    index: SCIE
+    ccf: C
+    ccf_page: 55
+    jcr:
+      - {quartile: Q4, subject: "Computer Science, Artificial Intelligence", page: 151}
   RESS:
     kind: Journal
     index: SCIE

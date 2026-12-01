@@ -92,6 +92,12 @@ main:
     url: https://dl.acm.org/doi/10.1145/3707172.3707185
     doi: https://doi.org/10.1145/3707172.3707185
     bibtex: assets/files/nie-icbsp-2024.bib
+    image: assets/img/publications/icbsp-2024-framework.png
+    image_alt: Architecture of MPK-MA-Faster RCNN for coronary plaque detection, combining medical prior knowledge with mixed attention units.
+    image_caption: 'Fig. 5. Structure of the Coronary Plaque Detection and Recognition Network Based on Medical Prior Knowledge and Mixed Attention Unit.'
+    image_source: https://dl.acm.org/doi/pdf/10.1145/3707172.3707185#page=5
+    image_width: 1171
+    image_height: 565
   - title: 'DiffX: Guide Your Layout to Cross-Modal Generative Modeling'
     authors: Zeyu Wang, Jingyu Lin, Yifei Qian, Yi Huang, Shicen Tian, <strong>Bosong Chai</strong>, Juncan Deng, Qu Yang, Lan Du, Cunjian Chen, Kejie Huang
     conference: arXiv:2407.15488 (2024).
@@ -386,3 +392,12 @@ main:
     image_source: "https://doi.org/10.13682/j.issn.2095-6533.2023.01.011"
     image_width: 1273
     image_height: 661
+
+  - title: "Remote Sensing Image Instance Segmentation Based on Attention Balanced Feature Pyramid"
+    authors: "Xuan Nie, Hailin Wang, <strong>Bosong Chai</strong>, Mengyang Duan"
+    conference: "International Journal of Pattern Recognition and Artificial Intelligence, vol. 37, no. 1, article 2254020 (2023)."
+    conference_short: "IJPRAI"
+    publication_date: "2023-01"
+    url: "https://www.worldscientific.com/doi/10.1142/S0218001422540209"
+    doi: "https://doi.org/10.1142/S0218001422540209"
+    bibtex: "assets/files/nie-ijprai-2023.bib"
