@@ -119,6 +119,8 @@ SPM 架构图取自 Wu、Chai 等人在 ICCV 2025 发表的论文第 3 页 Figur
 
 其余框架图的原文链接和图号保存在每篇论文的 `image_source` 与 `image_caption` 中。Zhou、Chai 等人的机械故障诊断论文使用出版社 PDF 内的原始 Figure 12，作者以 CC BY 4.0 授权发表。[Springer 原图](https://link.springer.com/article/10.1007/s40747-025-02061-x/figures/12) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
+IJPRAI 遥感实例分割论文使用用户提供 PDF 第 7 页（印刷页 2254020-7）的 Fig. 2「Structure of BFP–BAM」。`assets/img/publications/ijprai-2023-framework.jpeg` 为从 PDF 直接提取的 2835 × 871 原始嵌入图片，完整保留图中模块与文字；页面不显示图注，点击缩略图可查看原图。原 PDF 留在本地，不随网站发布。[论文 DOI](https://doi.org/10.1142/S0218001422540209)
+
 《基于双向特征金字塔的数据融合目标检测网络》使用用户提供的论文 PDF 第 6 页（期刊第 97 页）图 7「整体网络结构及处理示意图」。`assets/img/publications/xupt-framework.jpeg` 是从 PDF 直接提取的 1273 × 661 原始嵌入图片，未重绘；网页不显示图注。[论文 DOI](https://doi.org/10.13682/j.issn.2095-6533.2023.01.011)
 
 新增磨损诊断论文使用原文 Fig. 13，润滑油消耗预测论文使用 Fig. 9，PDDS 使用 Fig. 10 检测网络架构；均保存出版社提供的原始图片。细粒度图像分类论文使用原文 Fig. 1（F-Net 总体框架），从作者机构库 PDF 直接提取，原文以 CC BY 4.0 发表。各图来源、尺寸和图号已记录在 `_data/publications.yml` 中。

@@ -34,6 +34,7 @@ exclude:
   - Gemfile.lock
   - "978-981-96-6951-6_20.pdf"
   - "3707172.3707185.pdf"
+  - "remote-sensing-image-instance-segmentation-based-on-attention-balanced-feature-pyramid.pdf"
   - vendor/
   - scripts/
 markdown: kramdown

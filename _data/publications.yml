@@ -401,3 +401,9 @@ main:
     url: "https://www.worldscientific.com/doi/10.1142/S0218001422540209"
     doi: "https://doi.org/10.1142/S0218001422540209"
     bibtex: "assets/files/nie-ijprai-2023.bib"
+    image: "assets/img/publications/ijprai-2023-framework.jpeg"
+    image_alt: "Attention balanced feature pyramid architecture with multi-level feature integration, refinement, and the BAM attention module."
+    image_caption: "Fig. 2. Structure of BFP–BAM."
+    image_source: "https://doi.org/10.1142/S0218001422540209"
+    image_width: 2835
+    image_height: 871
