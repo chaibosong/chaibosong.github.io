@@ -29,7 +29,7 @@ News 中的论文作者身份优先写 `Co-first author` 或 `Corresponding auth
 
 共同第一作者姓名后加 `<sup>*</sup>`，在该条目填写 `equal_contribution: true`，页面会统一显示 *\* Equal contribution.*。通讯作者用 † 单独标注。
 
-论文的 `conference_short` 对应 `_data/venue_metrics.yml` 里的期刊或会议简称。页面按该条目的 `kind: Conference` 或 `kind: Journal` 自动归入 Conference Papers 或 Journal Articles。点击论文旁的指标标签可以打开对应来源。目前采用 2025 年中科院大类分区、2025 年 JIF 和 JCR 学科分区，以及 2026 年发布的 CCF 第七版目录。
+论文的 `conference_short` 对应 `_data/venue_metrics.yml` 里的期刊或会议简称。页面按该条目的 `kind: Conference` 或 `kind: Journal` 自动归入 Conference Papers 或 Journal Articles。点击论文旁的指标标签可以打开对应来源。目前采用 2025 年中科院大类分区、2025 年 JIF 和 JCR 学科分区，以及 2026 年发布的 CCF 第七版目录。按本人要求，中文期刊不标影响因子；没有最新年度 JIF 的期刊不使用历史值补位。
 
 论文在各类别内按 `publication_date` 从新到旧自动排序。优先填正式卷期或论文集日期（带引号的 `YYYY-MM-DD`、`YYYY-MM` 或 `YYYY`）；尚未编入卷期的网络首发论文填网络首发日期，不补造未知月份。ICONIP 2024 的论文集引用年份为 2026，因此按 2026 排序。
 
@@ -37,11 +37,31 @@ Conference Papers 和 Journal Articles 分别使用右侧滚动条，窗口高�
 
 预印本设置 `preprint: true`，并用 `publication_type: Journal` 或 `publication_type: Conference` 决定所在栏目。页面只显示独立的 `Preprint` 标签，不给未正式发表的预印本套用期刊分区或会议等级。2026-12-01 新增 DiffX（期刊栏）与 VaME（会议栏）；已有的 LaME 正式会议条目保持不变。
 
-2026-12-01 新增论文的作者身份已核对：LDNF（RESS）、数据再生与 TTT（Sensors）、先验—后验混合专家寿命预测（Neurocomputing）的首页均明确标注 Qifan Zhou 与 Bosong Chai 贡献相同，因此两人姓名后标 `*` 并显示 `Equal contribution`。ICBSP 冠脉斑块论文由本人确认非共一；CoroJA、DiffX、VaME 原文均未将 Bosong Chai 标为共一。ICBSP 的作者、页码和日期来自 ACM 登记的 Crossref 元数据（DOI `10.1145/3707172.3707185`）；目前出版方入口需人机验证，尚未取得原文框架图，没有使用其他论文或绘制图片代替。
+2026-12-01 新增论文的作者身份已核对：LDNF（RESS）、数据再生与 TTT（Sensors）、先验—后验混合专家寿命预测（Neurocomputing）的首页均明确标注 Qifan Zhou 与 Bosong Chai 贡献相同，因此两人姓名后标 `*` 并显示 `Equal contribution`。ICBSP 冠脉斑块论文由本人确认非共一；CoroJA、DiffX、VaME 原文均未将 Bosong Chai 标为共一。ICBSP 的作者、页码和日期来自 ACM 登记的 Crossref 元数据（DOI `10.1145/3707172.3707185`）；框架图已从本人提供的 `3707172.3707185.pdf` 第 5 页直接提取 Fig. 5，保留原图 1171 × 565 像素，不显示图注，原 PDF 不随网站发布。
 
 新增原图分别使用 LDNF 的 Fig. 1（[UCL 接收稿](https://discovery.ucl.ac.uk/id/eprint/10230040/)，PDF 第 8 页）、Neurocomputing 的 Fig. 10（[香港理工大学机构库](https://ira.lib.polyu.edu.hk/handle/10397/120840)，PDF 第 8 页）、[CoroJA 的 Fig. 7](https://latamt.ieeer9.org/index.php/transactions/article/view/9889)（PDF 第 5 页）、[Sensors 的 Fig. 11](https://www.mdpi.com/1424-8220/25/12/3745)、[DiffX v5 的 Fig. 4](https://arxiv.org/abs/2407.15488) 和 [VaME v2 的 Fig. 2](https://arxiv.org/abs/2609.33402)（后两篇均在 PDF 第 4 页）。论文中原有文字与模块完整保留，页面不显示图注。LDNF 已分配到 RESS 第 277 卷、Part 2（2027 年 1 月），按出版社正式卷期年写为 2027。
 
-新增期刊指标沿用同一年度口径。Results in Engineering 的收录类型按 2026 年发布的 JCR 表记为 ESCI；该刊与 Alexandria Engineering Journal 的 2025 JIF 分别为 9.4、6.4，来源为[香港大学图书馆](https://libguides.lib.hku.hk/c.php?g=766195&p=5502329)。Multimedia Tools and Applications 仅显示已核对的 EI 和 CCF C，未套用旧年的 JIF/JCR 数据。
+2026-12-01 已逐篇查验全部 25 条论文：13 篇展示核实后的 2025 年 JIF；MTAP 的 1 篇论文因没有最新年度 JIF 而不标注；2 篇中文期刊按本人要求不标注影响因子；7 篇正式会议论文和 2 篇预印本不适用期刊 JIF。所有影响因子使用相同的金色标签，位置统一放在分区标签之后。
+
+| 期刊 | 已核实的影响因子 | 数据年份与来源 |
+| --- | --- | --- |
+| Reliability Engineering & System Safety | JIF 13.7 | 2025 · [Elsevier](https://shop.elsevier.com/journals/reliability-engineering-and-system-safety/0951-8320) |
+| Advanced Engineering Informatics | JIF 11.5 | 2025 · [Elsevier](https://shop.elsevier.com/journals/advanced-engineering-informatics/1474-0346) |
+| Results in Engineering | JIF 9.4 | 2025 · [香港大学图书馆](https://libguides.lib.hku.hk/c.php?g=766195&p=5502329) |
+| Pattern Recognition | JIF 9.1 | 2025 · [Elsevier](https://shop.elsevier.com/journals/pattern-recognition/0031-3203) |
+| Neurocomputing | JIF 6.7 | 2025 · [Elsevier](https://shop.elsevier.com/journals/neurocomputing/0925-2312) |
+| Alexandria Engineering Journal | JIF 6.4 | 2025 · [香港大学图书馆](https://libguides.lib.hku.hk/c.php?g=766195&p=5502329) |
+| Biomedical Signal Processing and Control（两篇） | JIF 5.7 | 2025 · [Elsevier](https://shop.elsevier.com/journals/biomedical-signal-processing-and-control/1746-8094) |
+| Complex & Intelligent Systems | JIF 4.5 | 2025 · [Springer Nature](https://link.springer.com/journal/40747) |
+| IEEE Sensors Journal | JIF 4.5 | 2025 · [IEEE 2026 年期刊表，第 2 页](https://open.ieee.org/wp-content/uploads/IEEE-Title-List-September-2026-CAPES.pdf#page=2) |
+| Sensors | JIF 4.0 | 2025 · [MDPI](https://www.mdpi.com/journal/sensors/imprint) |
+| IEEE Latin America Transactions | JIF 1.6 | 2025 · [期刊官网](https://latamt.ieeer9.org/index.php/transactions/about) |
+| International Journal of Pattern Recognition and Artificial Intelligence | JIF 0.9 | 2025 · [BioxBio 年度表](https://www.bioxbio.com/journal/INT-J-PATTERN-RECOGN) |
+| Multimedia Tools and Applications | 不标注 | 无最新年度 JIF；保留 EI、CCF C |
+| 北京航空航天大学学报 | 不标注 | 按本人要求，中文期刊不展示影响因子 |
+| 西安邮电大学学报 | 不标注 | 按本人要求，中文期刊不展示影响因子 |
+
+Results in Engineering 的收录类型按 2026 年发布的 JCR 表记为 ESCI。Multimedia Tools and Applications 的 3.0 是 2023 年历史 JIF；[图书馆移除记录](https://lib.hrbmu.edu.cn/__local/0/DB/41/CC17CF2F9C4E600D93B0C0AE4CC_DE8150FC_7A8CD.pdf#page=3)与[历史检索证明](https://lib.nbt.edu.cn/subject/indexed/paper_print.php?sid=7401&son=if&whatdb=scie)可用于查证。按本人要求，主页不显示其历史 JIF 或旧 JCR 分区。
 
 Relation-Fused Attention 一文的出版社正式引用年为 2026，会议名称为 ICONIP 2024，首次上线日期为 2025-07-07；BibTeX 保留三者的区别。框架图使用用户提供 PDF 第 4 页（印刷页 288）Fig. 1，直接以 432 dpi 渲染原始矢量图区域为 2016 × 1140 PNG，保留完整模块与标签；页面不显示图注。
 

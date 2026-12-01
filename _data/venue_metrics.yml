@@ -1,5 +1,6 @@
 cas_year: 2025
 jcr_year: 2025
+checked_on: "2026-12-01"
 ccf_year: 2026
 ccf_catalogue: "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F"
 jcr_table: "https://uefiscdi.gov.ro/resource-832709-JCR-2025.iunie-2026.site.pdf"
@@ -9,6 +10,11 @@ venues:
     index: SCIE
     ccf: C
     ccf_page: 55
+    cas_zone: 4
+    cas_subject: "Computer Science"
+    cas_source: "https://topj.lib.whu.edu.cn/show.asp?cat=zk&id=3856"
+    jif: "0.9"
+    jif_source: "https://www.bioxbio.com/journal/INT-J-PATTERN-RECOGN"
     jcr:
       - {quartile: Q4, subject: "Computer Science, Artificial Intelligence", page: 151}
   RESS:
@@ -37,6 +43,11 @@ venues:
   "IEEE LATAM":
     kind: Journal
     index: SCIE
+    cas_zone: 4
+    cas_subject: "Engineering & Technology"
+    cas_source: "https://topj.lib.whu.edu.cn/show.asp?cat=sci&id=6318"
+    jif: "1.6"
+    jif_source: "https://latamt.ieeer9.org/index.php/transactions/about"
     jcr:
       - {quartile: Q3, subject: "Computer Science, Information Systems", page: 164}
       - {quartile: Q4, subject: "Engineering, Electrical & Electronic", page: 301}
