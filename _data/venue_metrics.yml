@@ -4,6 +4,48 @@ ccf_year: 2026
 ccf_catalogue: "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F"
 jcr_table: "https://uefiscdi.gov.ro/resource-832709-JCR-2025.iunie-2026.site.pdf"
 venues:
+  RESS:
+    kind: Journal
+    index: SCIE
+    cas_zone: 1
+    cas_subject: "Engineering & Technology"
+    cas_source: "https://info.zzuli.edu.cn/_t2315/2025/1223/c13428a343639/page.htm"
+    jif: "13.7"
+    jif_source: "https://shop.elsevier.com/journals/reliability-engineering-and-system-safety/0951-8320"
+    jcr:
+      - {quartile: Q1, subject: "Engineering, Industrial", page: 316}
+      - {quartile: Q1, subject: "Operations Research & Management Science", page: 704}
+  Neurocomputing:
+    kind: Journal
+    index: SCIE
+    ccf: C
+    ccf_page: 56
+    cas_zone: 2
+    cas_subject: "Computer Science"
+    cas_source: "https://news.nau.edu.cn/_t231/2025/1226/c5799a152790/page.psp"
+    jif: "6.7"
+    jif_source: "https://shop.elsevier.com/journals/neurocomputing/0925-2312"
+    jcr:
+      - {quartile: Q1, subject: "Computer Science, Artificial Intelligence", page: 154}
+  "IEEE LATAM":
+    kind: Journal
+    index: SCIE
+    jcr:
+      - {quartile: Q3, subject: "Computer Science, Information Systems", page: 164}
+      - {quartile: Q4, subject: "Engineering, Electrical & Electronic", page: 301}
+  Sensors:
+    kind: Journal
+    index: SCIE
+    cas_zone: 3
+    cas_source: "https://sece.sysu.edu.cn/szll/js/zngz/1373321.htm"
+    jif: "4.0"
+    jif_source: "https://www.mdpi.com/journal/sensors/imprint"
+    jcr:
+      - {quartile: Q2, subject: "Chemistry, Analytical", page: 109}
+      - {quartile: Q2, subject: "Engineering, Electrical & Electronic", page: 309}
+      - {quartile: Q2, subject: "Instruments & Instrumentation", page: 480}
+  ICBSP:
+    kind: Conference
   "J. BUAA":
     kind: Journal
     index: EI

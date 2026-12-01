@@ -1,6 +1,116 @@
 # Add each publication as a new item under main.
 # publication_date uses the cited volume/proceedings date; keep unknown months/days omitted.
 main:
+  - title: Latent diffusion neural fields for zero-shot and uncertainty-aware bearing remaining useful life prediction
+    authors: Qifan Zhou<sup>*</sup>, <strong>Bosong Chai</strong><sup>*</sup>, Chenchao Tang, Yingqing Guo, Yun Ye
+    conference: Reliability Engineering & System Safety, vol. 277, part 2, article 113042 (2027).
+    conference_short: RESS
+    publication_date: 2027-01
+    url: https://www.sciencedirect.com/science/article/pii/S0951832026008513
+    doi: https://doi.org/10.1016/j.ress.2026.113042
+    pdf: https://discovery.ucl.ac.uk/id/eprint/10230040/1/Manuscript-R2-Clean.pdf
+    bibtex: assets/files/zhou-ldnf-2027.bib
+    equal_contribution: true
+    image: assets/img/publications/ldnf-framework.png
+    image_alt: LDNF framework combining coordinate neural fields, latent diffusion, and posterior-guided sampling for bearing remaining useful life prediction.
+    image_caption: Fig. 1. LDNF framework.
+    image_source: https://discovery.ucl.ac.uk/id/eprint/10230040/1/Manuscript-R2-Clean.pdf#page=8
+    image_license: https://creativecommons.org/licenses/by/4.0/
+    image_width: 1602
+    image_height: 1125
+  - title: 'VaME: Exploring Variational Latent Reasoning for Multimodal Embeddings'
+    authors: Peixi Wu, Mingzhou Jiang, Feipeng Ma, Biao Yang, Yunhao Zhou, Wei Yuan, <strong>Bosong Chai</strong>, Huizu Lin, Jie Chen, Zhangchi Hu, Fan Yang, Wenwu Ou, Hebei Li, Xiaoyan Sun
+    conference: arXiv:2609.33402 (2026).
+    conference_short: arXiv
+    publication_type: Conference
+    preprint: true
+    publication_date: '2026-09-27'
+    url: https://arxiv.org/abs/2609.33402
+    pdf: https://arxiv.org/pdf/2609.33402
+    doi: https://doi.org/10.48550/arXiv.2609.33402
+    bibtex: assets/files/wu-vame-2026.bib
+    image: assets/img/publications/vame-framework.png
+    image_alt: VaME framework showing latent supervised fine-tuning and latent reinforcement learning with variational latent reasoning and semantic decoding rewards.
+    image_caption: Fig. 2. Overview of the VaME framework.
+    image_source: https://arxiv.org/pdf/2609.33402v2#page=4
+    image_width: 1200
+    image_height: 1152
+  - title: A mixture-of-experts prior-posterior fusion framework for predicting the remaining useful life of aerospace high-speed bearings
+    authors: Qifan Zhou<sup>*</sup>, <strong>Bosong Chai</strong><sup>*</sup>, Yu Li, Chenchao Tang, Yingqing Guo, Yun Ye
+    conference: Neurocomputing, vol. 670, article 132601 (2026).
+    conference_short: Neurocomputing
+    publication_date: '2026-03-14'
+    url: https://www.sciencedirect.com/science/article/pii/S0925231225032734
+    doi: https://doi.org/10.1016/j.neucom.2025.132601
+    pdf: https://ira.lib.polyu.edu.hk/bitstream/10397/120840/1/1-s2.0-S0925231225032734-main.pdf
+    bibtex: assets/files/zhou-moe-rul-2026.bib
+    equal_contribution: true
+    image: assets/img/publications/moe-rul-framework.jpeg
+    image_alt: Prior-posterior framework for bearing RUL prediction, with a prior degradation model and a mixture of TFT and ICB-ASB-N-BEATS experts.
+    image_caption: Fig. 10. Hybrid prior-posterior framework for aerospace high-speed bearing RUL prediction.
+    image_source: https://ira.lib.polyu.edu.hk/bitstream/10397/120840/1/1-s2.0-S0925231225032734-main.pdf#page=8
+    image_license: https://creativecommons.org/licenses/by/4.0/
+    image_width: 1536
+    image_height: 1438
+  - title: 'CoroJA_RetinaNet: A Multiscale Attention-Guided Framework for Automated Coronary Plaque Detection in CTA Images'
+    authors: Xuan Nie, Teng Li, Yinan Yuan, Zichen Yan, Yiwen Liu, Guangpu Zhou, <strong>Bosong Chai</strong>
+    conference: IEEE Latin America Transactions, vol. 23, no. 12, pp. 1152–1162 (2025).
+    conference_short: IEEE LATAM
+    publication_date: 2025-12
+    url: https://latamt.ieeer9.org/index.php/transactions/article/view/9889
+    doi: https://doi.org/10.1109/TLA.2025.11231214
+    pdf: https://latamt.ieeer9.org/index.php/transactions/article/download/9889/2964/129526
+    bibtex: assets/files/nie-coroja-2025.bib
+    image: assets/img/publications/coroja-framework.png
+    image_alt: CoroJA_RetinaNet network architecture with a ResNet50 backbone, an improved feature pyramid, joint spatial-channel attention, and detection subnets.
+    image_caption: Fig. 7. The structure of CoroJA_RetinaNet.
+    image_source: https://latamt.ieeer9.org/index.php/transactions/article/download/9889/2964/129526#page=5
+    image_width: 1551
+    image_height: 777
+  - title: Research on a Multi-Dimensional Information Fusion Mechanical Wear Fault-Diagnosis Algorithm Based on Data Regeneration
+    authors: Qifan Zhou<sup>*</sup>, <strong>Bosong Chai</strong><sup>*</sup>, Kunwen Ran, Yingqing Guo, Shan Zhou, Wangyu Wu, Kun Wang, Yao Ni
+    conference: Sensors, vol. 25, no. 12, article 3745 (2025).
+    conference_short: Sensors
+    publication_date: '2025-06-15'
+    url: https://www.mdpi.com/1424-8220/25/12/3745
+    doi: https://doi.org/10.3390/s25123745
+    pdf: https://www.mdpi.com/1424-8220/25/12/3745/pdf
+    bibtex: assets/files/zhou-sensors-regeneration-2025.bib
+    equal_contribution: true
+    image: assets/img/publications/sensors-regeneration-framework.png
+    image_alt: Mechanical wear fault-diagnosis framework combining diffusion-based data regeneration with test-time training.
+    image_caption: Fig. 11. Implementation architecture combining the diffusion model and TTT.
+    image_source: https://mdpi-res.com/sensors/sensors-25-03745/article_deploy/html/images/sensors-25-03745-g011.png
+    image_license: https://creativecommons.org/licenses/by/4.0/
+    image_width: 4238
+    image_height: 2811
+  - title: A coronary plaque detection and identification method based on medical prior knowledge and hybrid attention unit
+    authors: Xuan Nie, <strong>Bosong Chai</strong>, Yinan Yuan, Yuhan Zhu, Rennian Huang
+    conference: Proceedings of the 2024 9th International Conference on Biomedical Imaging, Signal Processing (ICBSP), pp. 84–91 (2024).
+    conference_short: ICBSP
+    publication_date: '2024-10-18'
+    url: https://dl.acm.org/doi/10.1145/3707172.3707185
+    doi: https://doi.org/10.1145/3707172.3707185
+    bibtex: assets/files/nie-icbsp-2024.bib
+  - title: 'DiffX: Guide Your Layout to Cross-Modal Generative Modeling'
+    authors: Zeyu Wang, Jingyu Lin, Yifei Qian, Yi Huang, Shicen Tian, <strong>Bosong Chai</strong>, Juncan Deng, Qu Yang, Lan Du, Cunjian Chen, Kejie Huang
+    conference: arXiv:2407.15488 (2024).
+    conference_short: arXiv
+    publication_type: Journal
+    preprint: true
+    publication_date: '2024-07-22'
+    url: https://arxiv.org/abs/2407.15488
+    pdf: https://arxiv.org/pdf/2407.15488
+    doi: https://doi.org/10.48550/arXiv.2407.15488
+    code: https://github.com/zeyuwang-zju/DiffX
+    bibtex: assets/files/wang-diffx-2024.bib
+    image: assets/img/publications/diffx-framework.png
+    image_alt: DiffX workflow for layout-guided cross-modal generation, including the joint-modality embedder, modality-shared latent space, and DiffX U-Net.
+    image_caption: Fig. 4. Workflow of DiffX for cross-modal generation.
+    image_source: https://arxiv.org/pdf/2407.15488v5#page=4
+    image_width: 1551
+    image_height: 612
+
   - title: "Beyond Chain-of-Thought: Rewrite as a Universal Interface for Generative Multimodal Embeddings"
     authors: "Peixi Wu, Ke Mei, Feipeng Ma, <strong>Bosong Chai</strong>, Zhibin Lan, Chenxi Zhao, Shannan Yan, Jie Chen, Zhangchi Hu, Yansong Peng, Bo Lin, Junjie Zhou, Dacheng Yin, Tianyi Wang, Fengyun Rao, Jing Lv, Hebei Li, Xiaoyan Sun"
     conference: "Proceedings of the 34th ACM International Conference on Multimedia (ACM MM), pp. 11652–11661 (2026)."

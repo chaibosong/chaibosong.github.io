@@ -257,6 +257,7 @@ a:focus-visible, section:focus-visible, .news-panel:focus-visible, .publication-
 }
 .venue-tag.kind-journal { background: #e4f3ef; color: #195a51; }
 .venue-tag.kind-conference { background: #e8f0fa; color: #284f7e; }
+.venue-tag.status-preprint { background: #f1eafa; color: #67418a; }
 .venue-tag.grade { background: #f3eafa; color: #693a82; }
 .venue-tag.cas { background: #ededfa; color: #4a4483; }
 .venue-tag.quartile { background: #eaf3e5; color: #365a2d; }
@@ -320,6 +321,7 @@ a:focus-visible, section:focus-visible, .news-panel:focus-visible, .publication-
   .skip-link { background: #20212b; }
   .venue-tag.kind-journal { background: #213d37; color: #b4eadc; }
   .venue-tag.kind-conference { background: #26384d; color: #c2dcfd; }
+  .venue-tag.status-preprint { background: #3b2d49; color: #e5caff; }
   .venue-tag.grade { background: #3c2d46; color: #edd1fd; }
   .venue-tag.cas { background: #32354f; color: #d7d5ff; }
   .venue-tag.quartile { background: #293d2c; color: #c9e8be; }

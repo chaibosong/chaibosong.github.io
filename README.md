@@ -35,6 +35,12 @@ News 中的论文作者身份优先写 `Co-first author` 或 `Corresponding auth
 
 Conference Papers 和 Journal Articles 分别使用右侧滚动条，窗口高度按各自前五篇论文的实际高度计算；Patents 完整展开。新增论文后会自动重新计算。
 
+预印本设置 `preprint: true`，并用 `publication_type: Journal` 或 `publication_type: Conference` 决定所在栏目。页面只显示独立的 `Preprint` 标签，不给未正式发表的预印本套用期刊分区或会议等级。2026-12-01 新增 DiffX（期刊栏）与 VaME（会议栏）；已有的 LaME 正式会议条目保持不变。
+
+2026-12-01 新增论文的作者身份已核对：LDNF（RESS）、数据再生与 TTT（Sensors）、先验—后验混合专家寿命预测（Neurocomputing）的首页均明确标注 Qifan Zhou 与 Bosong Chai 贡献相同，因此两人姓名后标 `*` 并显示 `Equal contribution`。ICBSP 冠脉斑块论文由本人确认非共一；CoroJA、DiffX、VaME 原文均未将 Bosong Chai 标为共一。ICBSP 的作者、页码和日期来自 ACM 登记的 Crossref 元数据（DOI `10.1145/3707172.3707185`）；目前出版方入口需人机验证，尚未取得原文框架图，没有使用其他论文或绘制图片代替。
+
+新增原图分别使用 LDNF 的 Fig. 1（[UCL 接收稿](https://discovery.ucl.ac.uk/id/eprint/10230040/)，PDF 第 8 页）、Neurocomputing 的 Fig. 10（[香港理工大学机构库](https://ira.lib.polyu.edu.hk/handle/10397/120840)，PDF 第 8 页）、[CoroJA 的 Fig. 7](https://latamt.ieeer9.org/index.php/transactions/article/view/9889)（PDF 第 5 页）、[Sensors 的 Fig. 11](https://www.mdpi.com/1424-8220/25/12/3745)、[DiffX v5 的 Fig. 4](https://arxiv.org/abs/2407.15488) 和 [VaME v2 的 Fig. 2](https://arxiv.org/abs/2609.33402)（后两篇均在 PDF 第 4 页）。论文中原有文字与模块完整保留，页面不显示图注。LDNF 已分配到 RESS 第 277 卷、Part 2（2027 年 1 月），按出版社正式卷期年写为 2027。
+
 新增期刊指标沿用同一年度口径。Results in Engineering 的收录类型按 2026 年发布的 JCR 表记为 ESCI；该刊与 Alexandria Engineering Journal 的 2025 JIF 分别为 9.4、6.4，来源为[香港大学图书馆](https://libguides.lib.hku.hk/c.php?g=766195&p=5502329)。Multimedia Tools and Applications 仅显示已核对的 EI 和 CCF C，未套用旧年的 JIF/JCR 数据。
 
 Relation-Fused Attention 一文的出版社正式引用年为 2026，会议名称为 ICONIP 2024，首次上线日期为 2025-07-07；BibTeX 保留三者的区别。框架图使用用户提供 PDF 第 4 页（印刷页 288）Fig. 1，直接以 432 dpi 渲染原始矢量图区域为 2016 × 1140 PNG，保留完整模块与标签；页面不显示图注。
